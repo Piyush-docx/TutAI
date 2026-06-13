@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "जैसा सवाल वैसा जवाब",
+    "chapter_number": 2,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c2_001",
+      "title": "हास्य-व्यंग्य कहानी — विशेषताएँ",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for हास्य-व्यंग्य कहानी — विशेषताएँ.",
+          "key_concept": "हास्य-व्यंग्य कहानी — विशेषताएँ"
+        }
+      ],
+      "learning_objectives": [
+        "हास्य-व्यंग्य कहानी — विशेषताएँ को समझना",
+        "हास्य-व्यंग्य कहानी — विशेषताएँ से जुड़े प्रश्नों के उत्तर देना",
+        "हास्य-व्यंग्य कहानी — विशेषताएँ को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for हास्य-व्यंग्य कहानी — विशेषताएँ",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "हास्य-व्यंग्य कहानी",
+          "meaning": "हास्य-व्यंग्य कहानी — विशेषताएँ से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "हास्य-व्यंग्य कहानी — विशेषताएँ को समझना कठिन है।",
+          "correct": "हास्य-व्यंग्य कहानी — विशेषताएँ को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c2_002",
+      "title": "अकबर-बीरबल और चतुराई की परंपरा",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for अकबर-बीरबल और चतुराई की परंपरा.",
+          "key_concept": "अकबर-बीरबल और चतुराई की परंपरा"
+        }
+      ],
+      "learning_objectives": [
+        "अकबर-बीरबल और चतुराई की परंपरा को समझना",
+        "अकबर-बीरबल और चतुराई की परंपरा से जुड़े प्रश्नों के उत्तर देना",
+        "अकबर-बीरबल और चतुराई की परंपरा को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for अकबर-बीरबल और चतुराई की परंपरा",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "अकबर-बीरबल और चतुराई",
+          "meaning": "अकबर-बीरबल और चतुराई की परंपरा से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "अकबर-बीरबल और चतुराई की परंपरा को समझना कठिन है।",
+          "correct": "अकबर-बीरबल और चतुराई की परंपरा को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c2_003",
+      "title": "सवाल और जवाब — तर्क और बुद्धि",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for सवाल और जवाब — तर्क और बुद्धि.",
+          "key_concept": "सवाल और जवाब — तर्क और बुद्धि"
+        }
+      ],
+      "learning_objectives": [
+        "सवाल और जवाब — तर्क और बुद्धि को समझना",
+        "सवाल और जवाब — तर्क और बुद्धि से जुड़े प्रश्नों के उत्तर देना",
+        "सवाल और जवाब — तर्क और बुद्धि को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for सवाल और जवाब — तर्क और बुद्धि",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "सवाल और जवाब",
+          "meaning": "सवाल और जवाब — तर्क और बुद्धि से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "सवाल और जवाब — तर्क और बुद्धि को समझना कठिन है।",
+          "correct": "सवाल और जवाब — तर्क और बुद्धि को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c2_004",
+      "title": "हास्य भाषा — शब्द-खेल और मुहावरे",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for हास्य भाषा — शब्द-खेल और मुहावरे.",
+          "key_concept": "हास्य भाषा — शब्द-खेल और मुहावरे"
+        }
+      ],
+      "learning_objectives": [
+        "हास्य भाषा — शब्द-खेल और मुहावरे को समझना",
+        "हास्य भाषा — शब्द-खेल और मुहावरे से जुड़े प्रश्नों के उत्तर देना",
+        "हास्य भाषा — शब्द-खेल और मुहावरे को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for हास्य भाषा — शब्द-खेल और मुहावरे",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "हास्य भाषा",
+          "meaning": "हास्य भाषा — शब्द-खेल और मुहावरे से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "हास्य भाषा — शब्द-खेल और मुहावरे को समझना कठिन है।",
+          "correct": "हास्य भाषा — शब्द-खेल और मुहावरे को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c2_005",
+      "title": "मूल्य — चतुराई और विनम्रता",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मूल्य — चतुराई और विनम्रता.",
+          "key_concept": "मूल्य — चतुराई और विनम्रता"
+        }
+      ],
+      "learning_objectives": [
+        "मूल्य — चतुराई और विनम्रता को समझना",
+        "मूल्य — चतुराई और विनम्रता से जुड़े प्रश्नों के उत्तर देना",
+        "मूल्य — चतुराई और विनम्रता को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मूल्य — चतुराई और विनम्रता",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मूल्य",
+          "meaning": "मूल्य — चतुराई और विनम्रता से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मूल्य — चतुराई और विनम्रता को समझना कठिन है।",
+          "correct": "मूल्य — चतुराई और विनम्रता को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

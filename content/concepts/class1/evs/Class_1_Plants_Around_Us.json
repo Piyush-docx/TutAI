@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Plants Around Us",
+    "chapter_number": 2,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_pa_001",
+      "title": "Parts of a Plant",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A plant has several parts, each with a special job. The roots hold the plant in the soil and drink up water. The stem carries water and food to all parts. The leaves make food using sunlight. The flower makes seeds, and the fruit holds and protects the seeds.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look at a mango tree: the roots are under the soil, the trunk is the thick stem, the green leaves make food, the yellow flowers bloom in summer, and the green mangoes are the fruits that grow from the flowers.",
+          "key_concept": "Each part of a plant has a specific, important job"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Pull out a small weed from a pot (carefully). Lay it on paper. Point to: roots (the hairy ends at the bottom), stem (the middle stalk), leaves (the flat green parts). You can see all the main parts of a real plant!",
+          "key_concept": "Observing a real plant is the best way to learn its parts"
+        }
+      ],
+      "learning_objectives": [
+        "Name the main parts of a plant: roots, stem, leaves, flower, fruit",
+        "State the function of each part",
+        "Identify plant parts on a drawing or real plant"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which part of a plant absorbs water from the soil? A) Leaf B) Flower C) Root D) Fruit",
+          "answer": "C) Root",
+          "explanation": "Roots grow underground and absorb water and minerals from the soil for the plant."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Leaves use ___ from the sun to make food for the plant.",
+          "answer": "sunlight / light",
+          "explanation": "Leaves are like solar panels — they trap sunlight and use it (along with water and air) to make food."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A plant's leaves are turning yellow and falling off. Which part might not be working properly?",
+          "answer": "The roots may not be absorbing enough water, or there is not enough sunlight for the leaves",
+          "explanation": "Yellow leaves often mean the plant lacks water (root problem) or sunlight (leaf problem)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "root", "meaning": "the part of the plant that grows underground and absorbs water"},
+        {"word": "stem", "meaning": "the main stalk of a plant that supports it and carries water upward"},
+        {"word": "leaf", "meaning": "the flat green part of a plant that makes food using sunlight"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Roots are not important because we cannot see them.",
+          "correct": "Roots are essential — without them, the plant cannot get water or stay fixed in the ground."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_pa_002",
+      "title": "Types of Plants — Trees, Shrubs, and Herbs",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Plants come in many sizes. Trees are very tall with thick, hard trunks — like a mango or neem tree. Shrubs are medium-sized, bushy plants with many stems — like rose or henna. Herbs are small, soft plants — like mint, coriander, or tulsi. We use all three types in our daily life.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In a school garden: the big banyan tree in the corner is a tree. The rose bushes along the path are shrubs. The small tulsi pot near the entrance is an herb. Three types, three sizes — all are plants!",
+          "key_concept": "Plants are classified by size and stem type: trees, shrubs, herbs"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Go outside and spot: one tree (tall, hard trunk), one shrub (bushy, medium height), and one herb (small and soft). Draw each one. Label them: tree, shrub, herb. Write one use for each.",
+          "key_concept": "Observing and classifying plants builds scientific thinking"
+        }
+      ],
+      "learning_objectives": [
+        "Distinguish between trees, shrubs, and herbs by their size and structure",
+        "Give one example of each type",
+        "Name one use of a tree, shrub, and herb"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is an example of an herb? A) Banyan tree B) Rose bush C) Mint D) Coconut tree",
+          "answer": "C) Mint",
+          "explanation": "Mint is a small, soft plant — an herb. Banyan and coconut are trees. Rose is a shrub."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Trees have a thick, hard ___ that does not bend easily.",
+          "answer": "trunk / stem",
+          "explanation": "The thick, woody stem of a tree is called a trunk. It makes the tree strong and tall."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Give one example each of: (a) a tree used for shade (b) a shrub used for flowers (c) a herb used in cooking.",
+          "answer": "(a) Banyan or neem (b) Rose or hibiscus (c) Coriander, mint, or tulsi",
+          "explanation": "Trees provide shade, shrubs give flowers for decoration, and herbs are used as spices and medicines."
+        }
+      ],
+      "vocabulary": [
+        {"word": "tree", "meaning": "a tall, large plant with a thick, hard trunk"},
+        {"word": "shrub", "meaning": "a medium-sized bushy plant with many soft stems"},
+        {"word": "herb", "meaning": "a small, soft plant often used for cooking or medicine"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only trees are real plants.",
+          "correct": "Trees, shrubs, and herbs are all plants. Size and stem type differ, but all are living plants."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_pa_003",
+      "title": "Plants Give Us Food",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Plants give us many things to eat. We eat different parts of different plants — roots (carrot, radish), stems (sugarcane), leaves (spinach, cabbage), flowers (cauliflower, broccoli), fruits (mango, banana), and seeds (rice, wheat, lentils). Plants are the main source of food for humans and animals.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look at today's meal: rice (seeds of the rice plant), dal (seeds/lentils), spinach sabzi (leaves), and a banana for dessert (fruit). Your whole meal came from plants!",
+          "key_concept": "We eat roots, stems, leaves, flowers, fruits, and seeds of plants"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make a chart with 6 columns: Roots, Stems, Leaves, Flowers, Fruits, Seeds. Fill in one food item for each column. Use vegetables and fruits you know from your kitchen.",
+          "key_concept": "Sorting foods by plant part builds classification skills"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least one food that comes from each part of a plant",
+        "Understand that plants are the primary source of most food",
+        "Classify common foods by which plant part they come from"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "We eat the ___ of the carrot plant. A) Leaf B) Flower C) Root D) Seed",
+          "answer": "C) Root",
+          "explanation": "The carrot we eat is the root of the carrot plant — it grows underground."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Rice and wheat are the ___ of their plants.",
+          "answer": "seeds",
+          "explanation": "The grains of rice and wheat are seeds — the part of the plant that can grow into a new plant."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name one vegetable we eat that is: (a) a leaf (b) a fruit (c) a flower",
+          "answer": "(a) Spinach / cabbage / lettuce (b) Tomato / brinjal / capsicum (c) Cauliflower / broccoli",
+          "explanation": "Spinach = leaf, tomato = fruit (has seeds inside), cauliflower = flower head."
+        }
+      ],
+      "vocabulary": [
+        {"word": "fruit", "meaning": "the part of a plant that contains seeds — like mango, banana, tomato"},
+        {"word": "seed", "meaning": "the part of a plant that can grow into a new plant — like rice, wheat, or a mango stone"},
+        {"word": "vegetable", "meaning": "a plant or part of a plant we eat — could be a root, stem, leaf, or flower"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only fruits from trees are edible plant parts.",
+          "correct": "We eat every part of plants — roots, stems, leaves, flowers, fruits, and seeds. All are food."
+        }
+      ]
+    }
+  ]
+}

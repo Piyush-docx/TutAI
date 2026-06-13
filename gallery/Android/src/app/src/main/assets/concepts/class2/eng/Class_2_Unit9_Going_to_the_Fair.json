@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 9 — Going to the Fair",
+    "chapter_number": 9,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u9_001",
+      "title": "Question Words — Who, What, Where, When, Why, How",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Question words (interrogatives) start questions. Who — about a person. What — about a thing or idea. Where — about a place. When — about time. Why — about a reason. How — about manner or quantity. Questions end with a question mark (?). Yes/No questions use auxiliary verbs (Do, Does, Is, Are, Can, Will) at the start. Wh-questions use question words at the start.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A journalist uses all question words in one interview: 'WHO are you? WHAT happened? WHERE were you? WHEN did it occur? WHY did it happen? HOW did you respond?' These six questions gather ALL the information needed for a complete news story — they are called the 'five Ws and one H'. Every news article, police report, and scientific investigation is built on answers to these six questions.",
+          "key_concept": "The five Ws and one H are the framework for all information gathering — journalists, scientists, doctors, and detectives all use them"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Question journalists: read a short paragraph about a fair. Working in pairs, write one question for EACH question word (who, what, where, when, why, how) that can be answered from the paragraph. Compare questions across pairs — do different pairs ask different questions? Whose questions are most interesting?",
+          "key_concept": "Generating questions from a text is harder than answering them — it develops active comprehension and critical thinking"
+        }
+      ],
+      "learning_objectives": [
+        "Use the 6 question words correctly in questions about a text",
+        "Answer questions using complete sentences (not one-word answers)",
+        "Distinguish between Wh-questions and Yes/No questions"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which question word asks about a reason? A) Who B) Where C) Why D) How",
+          "answer": "C) Why",
+          "explanation": "'Why' asks for a reason or cause. 'Who' = person, 'Where' = place, 'How' = manner or quantity."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "'___ is your name?' '___ do you live?' '___ does the fair begin?' '___ did you like at the fair?'",
+          "answer": "What; Where; When; What",
+          "explanation": "Name → What. Place to live → Where. Time of beginning → When. Thing liked → What. (Note: both name and favourite use 'What'.)"
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write 5 questions (using 5 different question words) that you would ask a friend who went to a fair without you.",
+          "answer": "Examples: 'WHO went with you to the fair? WHAT rides did you try? WHERE was the fair held? WHEN did it close? HOW much did a ticket cost?' (Any 5 questions using 5 different question words about a fair are correct.)",
+          "explanation": "Using all 5 question words gathers comprehensive information — this is why journalists always use all five."
+        }
+      ],
+      "vocabulary": [
+        {"word": "interrogative", "meaning": "a word or sentence that asks a question — who, what, where, when, why, how"},
+        {"word": "question mark", "meaning": "the punctuation mark (?) placed at the end of every question"},
+        {"word": "five Ws and one H", "meaning": "the journalist's checklist: Who, What, Where, When, Why, How — the six questions that gather complete information"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "'How many' and 'how much' use 'what' (as in 'What is the number?').",
+          "correct": "'How many' (countable: how many apples?) and 'how much' (uncountable: how much water?) both use 'how'. 'What' is for identifying things, not quantities."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u9_002",
+      "title": "Describing a Scene — Using All Senses",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "A scene description captures a place using all five senses: sight (what do you see?), sound (what do you hear?), smell (what do you smell?), touch (what do you feel?), and taste (what do you taste or expect to taste?). Most beginners only use sight — but sounds, smells, and textures make descriptions feel real and immediate. Good descriptive writing makes the reader feel present.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A food journalist describing a mela: 'The fairground blazes with coloured lights (sight). Vendors call out over the thumping dhol (sound). The sweet smell of jalebis frying in hot oil drifts across the crowd (smell). Children press through the crushing warmth of bodies (touch). The first bite of candyfloss — cotton-soft sweetness (taste).' Five sentences, five senses — the reader is transported to the fair. The best travel writing, food writing, and fiction all use multi-sensory description.",
+          "key_concept": "Multi-sensory description creates immersion — the reader is transported to the scene rather than just informed about it"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sensory chart: draw 5 columns (See, Hear, Smell, Feel, Taste). For your school canteen, fill in at least 2 items per column. Then write one sentence per sense using your chart. Read your description to a partner — can they identify the place from the description alone without you saying 'canteen'?",
+          "key_concept": "If the place is identifiable from sensory description alone, the description is specific and vivid enough"
+        }
+      ],
+      "learning_objectives": [
+        "Write a scene description using at least 3 of the 5 senses",
+        "Use precise adjectives and vivid verbs for each sensory detail",
+        "Organise a description from one sense to another (not random)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence uses a sense other than sight? A) The stalls were brightly coloured B) The dhol drums beat loudly in the crowd C) Hundreds of people wore festive clothes D) Paper lanterns hung from every stall",
+          "answer": "B) The dhol drums beat loudly in the crowd",
+          "explanation": "'Beat loudly' describes SOUND. All other sentences describe what you would SEE. Good descriptions need more than visual details."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Complete with sensory details: At the fair, I saw ___. I heard ___. The air smelled of ___. The ground felt ___ under my feet.",
+          "answer": "Any logical sensory details: colourful rides/crowds; music/children's laughter; fried food/flowers/incense; dusty/warm/crowded.",
+          "explanation": "Each blank targets a different sense. The variety of senses creates a complete picture."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write a 5-sentence description of a market or fair using one sentence per sense (sight, sound, smell, touch, taste). Make each sentence as vivid as possible.",
+          "answer": "Example: 'Bright silk saris hung like flags in every colour from the stalls. Vendors shouted prices over the ringing bells of passing cycles. The sharp, sweet smell of fresh sugarcane juice mixed with the smoke of chaat being fried. My elbow touched the rough bark of the banyan tree I leaned against. The first sip of cold nimbu pani stung my dry throat with lemon and salt.' (Any 5 vivid sensory sentences are correct.)",
+          "explanation": "One sentence per sense, each using a specific, precise detail — not generic words like 'nice' or 'good'."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sensory detail", "meaning": "a description that appeals to one of the five senses — sight, sound, smell, touch, taste"},
+        {"word": "immersive", "meaning": "so detailed and vivid that the reader feels present in the scene being described"},
+        {"word": "vivid", "meaning": "producing strong, clear mental images — the opposite of vague or generic description"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Description means writing a lot of sentences about what you see.",
+          "correct": "Description means engaging ALL senses, not just sight. Most amateur writers only use visual details — adding sound, smell, touch, and taste makes descriptions far more powerful."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u9_003",
+      "title": "Vocabulary Building — Contextual Meaning of Words",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Many words have different meanings depending on context. 'Fair' can mean: a fair/mela (event), fair skin (colour), fair treatment (just). 'Light' can mean: not heavy, or bright. Context — the words and sentences around an unfamiliar word — usually reveals its meaning. Strategies: look for definition clues, example clues, contrast clues, and common sense clues from surrounding sentences.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A dictionary lists meanings, but context determines which one applies. 'He set a new record' vs 'She played a vinyl record' — 'record' means different things. 'The bank was closed' — was it a river bank or a money bank? A student reading the news needs context skills: 'India topped the batting order' — 'order' here is not instructions, it is sequence. Context-reading is how fluent readers handle unfamiliar words without a dictionary.",
+          "key_concept": "Context usually reveals word meaning — looking around a word is often faster and more accurate than looking it up"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Word detective: given a sentence with an underlined word, write what you think it means using ONLY the surrounding text as evidence. Example: 'The acrobat balanced on the narrow rope, arms spread, not trembling.' What does 'acrobat' mean? Clue: balances on rope, spreads arms. Now check a dictionary — were you right?",
+          "key_concept": "Attempting meaning before checking the dictionary trains context-reading — and students are often correct, which builds confidence"
+        }
+      ],
+      "learning_objectives": [
+        "Use context clues to determine the meaning of unfamiliar words",
+        "Recognise that many words have multiple meanings and context determines the correct one",
+        "Build vocabulary by recording new words with their context sentences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In 'The fair was full of rides, games, and food stalls', 'fair' means: A) just and equal B) a public event with entertainment C) light in colour D) average quality",
+          "answer": "B) a public event with entertainment",
+          "explanation": "Context clue: 'rides, games, and food stalls' — these things happen at a public event (mela). The surrounding words tell you which meaning of 'fair' is being used."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In 'The bat flew out of the cave at dusk', 'bat' refers to ___. In 'He gripped the bat and faced the bowler', 'bat' refers to ___.",
+          "answer": "An animal (flying mammal); a cricket bat (sports equipment)",
+          "explanation": "Context determines meaning: 'cave + dusk' → animal bat. 'Gripped + bowler' → sports bat."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Read: 'The vendor's voice was hoarse from calling out all day. He drank water and his voice became clearer.' Using only context, what does 'hoarse' mean?",
+          "answer": "Hoarse means rough, harsh, or difficult to produce — the opposite of clear. Context clues: 'from calling out all day' (cause = overuse), 'became clearer' after drinking water (contrast = hoarse is the opposite of clear).",
+          "explanation": "Context clue types used: cause (overuse of voice) and contrast (became clearer = was not clear before). Both point to hoarse = rough/strained voice."
+        }
+      ],
+      "vocabulary": [
+        {"word": "context", "meaning": "the words and sentences surrounding a word that help reveal its meaning"},
+        {"word": "context clue", "meaning": "information near an unfamiliar word that helps determine its meaning — definitions, examples, or contrasts"},
+        {"word": "multiple meanings", "meaning": "when one word has more than one different meaning — fair, light, bank, bat all have multiple meanings"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "If you don't know a word, you must look it up in a dictionary.",
+          "correct": "Context clues in the surrounding text often reveal meaning faster and more accurately than a dictionary. Skilled readers use context first — a dictionary is a fallback, not the first step."
+        }
+      ]
+    }
+  ]
+}

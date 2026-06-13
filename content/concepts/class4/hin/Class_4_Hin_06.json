@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "नाव बनाओ नाव बनाओ",
+    "chapter_number": 6,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c6_001",
+      "title": "कविता का लय और तुक — छंद-बोध",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कविता का लय और तुक — छंद-बोध.",
+          "key_concept": "कविता का लय और तुक — छंद-बोध"
+        }
+      ],
+      "learning_objectives": [
+        "कविता का लय और तुक — छंद-बोध को समझना",
+        "कविता का लय और तुक — छंद-बोध से जुड़े प्रश्नों के उत्तर देना",
+        "कविता का लय और तुक — छंद-बोध को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कविता का लय और तुक — छंद-बोध",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कविता का लय और तुक",
+          "meaning": "कविता का लय और तुक — छंद-बोध से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कविता का लय और तुक — छंद-बोध को समझना कठिन है।",
+          "correct": "कविता का लय और तुक — छंद-बोध को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c6_002",
+      "title": "बारिश और मौसम — प्रकृति का आनंद",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for बारिश और मौसम — प्रकृति का आनंद.",
+          "key_concept": "बारिश और मौसम — प्रकृति का आनंद"
+        }
+      ],
+      "learning_objectives": [
+        "बारिश और मौसम — प्रकृति का आनंद को समझना",
+        "बारिश और मौसम — प्रकृति का आनंद से जुड़े प्रश्नों के उत्तर देना",
+        "बारिश और मौसम — प्रकृति का आनंद को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for बारिश और मौसम — प्रकृति का आनंद",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "बारिश और मौसम",
+          "meaning": "बारिश और मौसम — प्रकृति का आनंद से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "बारिश और मौसम — प्रकृति का आनंद को समझना कठिन है।",
+          "correct": "बारिश और मौसम — प्रकृति का आनंद को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c6_003",
+      "title": "कागज़ और बचपन — रचनात्मकता",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कागज़ और बचपन — रचनात्मकता.",
+          "key_concept": "कागज़ और बचपन — रचनात्मकता"
+        }
+      ],
+      "learning_objectives": [
+        "कागज़ और बचपन — रचनात्मकता को समझना",
+        "कागज़ और बचपन — रचनात्मकता से जुड़े प्रश्नों के उत्तर देना",
+        "कागज़ और बचपन — रचनात्मकता को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कागज़ और बचपन — रचनात्मकता",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कागज़ और बचपन",
+          "meaning": "कागज़ और बचपन — रचनात्मकता से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कागज़ और बचपन — रचनात्मकता को समझना कठिन है।",
+          "correct": "कागज़ और बचपन — रचनात्मकता को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c6_004",
+      "title": "क्रिया-शब्द — आदेश और अनुरोध की भाषा",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for क्रिया-शब्द — आदेश और अनुरोध की भाषा.",
+          "key_concept": "क्रिया-शब्द — आदेश और अनुरोध की भाषा"
+        }
+      ],
+      "learning_objectives": [
+        "क्रिया-शब्द — आदेश और अनुरोध की भाषा को समझना",
+        "क्रिया-शब्द — आदेश और अनुरोध की भाषा से जुड़े प्रश्नों के उत्तर देना",
+        "क्रिया-शब्द — आदेश और अनुरोध की भाषा को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for क्रिया-शब्द — आदेश और अनुरोध की भाषा",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "क्रिया-शब्द",
+          "meaning": "क्रिया-शब्द — आदेश और अनुरोध की भाषा से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "क्रिया-शब्द — आदेश और अनुरोध की भाषा को समझना कठिन है।",
+          "correct": "क्रिया-शब्द — आदेश और अनुरोध की भाषा को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c6_005",
+      "title": "कविता को नाटक में बदलना — अभिव्यक्ति",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कविता को नाटक में बदलना — अभिव्यक्ति.",
+          "key_concept": "कविता को नाटक में बदलना — अभिव्यक्ति"
+        }
+      ],
+      "learning_objectives": [
+        "कविता को नाटक में बदलना — अभिव्यक्ति को समझना",
+        "कविता को नाटक में बदलना — अभिव्यक्ति से जुड़े प्रश्नों के उत्तर देना",
+        "कविता को नाटक में बदलना — अभिव्यक्ति को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कविता को नाटक में बदलना — अभिव्यक्ति",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कविता को नाटक में बदलना",
+          "meaning": "कविता को नाटक में बदलना — अभिव्यक्ति से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कविता को नाटक में बदलना — अभिव्यक्ति को समझना कठिन है।",
+          "correct": "कविता को नाटक में बदलना — अभिव्यक्ति को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

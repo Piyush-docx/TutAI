@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "सुनीता की पहिया कुर्सी",
+    "chapter_number": 12,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c12_001",
+      "title": "दिव्यांगता और समावेश — सम्मान की दृष्टि",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for दिव्यांगता और समावेश — सम्मान की दृष्टि.",
+          "key_concept": "दिव्यांगता और समावेश — सम्मान की दृष्टि"
+        }
+      ],
+      "learning_objectives": [
+        "दिव्यांगता और समावेश — सम्मान की दृष्टि को समझना",
+        "दिव्यांगता और समावेश — सम्मान की दृष्टि से जुड़े प्रश्नों के उत्तर देना",
+        "दिव्यांगता और समावेश — सम्मान की दृष्टि को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for दिव्यांगता और समावेश — सम्मान की दृष्टि",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "दिव्यांगता और समावेश",
+          "meaning": "दिव्यांगता और समावेश — सम्मान की दृष्टि से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "दिव्यांगता और समावेश — सम्मान की दृष्टि को समझना कठिन है।",
+          "correct": "दिव्यांगता और समावेश — सम्मान की दृष्टि को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c12_002",
+      "title": "सुनीता का साहस और आत्मविश्वास",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for सुनीता का साहस और आत्मविश्वास.",
+          "key_concept": "सुनीता का साहस और आत्मविश्वास"
+        }
+      ],
+      "learning_objectives": [
+        "सुनीता का साहस और आत्मविश्वास को समझना",
+        "सुनीता का साहस और आत्मविश्वास से जुड़े प्रश्नों के उत्तर देना",
+        "सुनीता का साहस और आत्मविश्वास को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for सुनीता का साहस और आत्मविश्वास",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "सुनीता का साहस और आत",
+          "meaning": "सुनीता का साहस और आत्मविश्वास से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "सुनीता का साहस और आत्मविश्वास को समझना कठिन है।",
+          "correct": "सुनीता का साहस और आत्मविश्वास को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c12_003",
+      "title": "समाज की ज़िम्मेदारी — सबके लिए सुविधा",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for समाज की ज़िम्मेदारी — सबके लिए सुविधा.",
+          "key_concept": "समाज की ज़िम्मेदारी — सबके लिए सुविधा"
+        }
+      ],
+      "learning_objectives": [
+        "समाज की ज़िम्मेदारी — सबके लिए सुविधा को समझना",
+        "समाज की ज़िम्मेदारी — सबके लिए सुविधा से जुड़े प्रश्नों के उत्तर देना",
+        "समाज की ज़िम्मेदारी — सबके लिए सुविधा को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for समाज की ज़िम्मेदारी — सबके लिए सुविधा",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "समाज की ज़िम्मेदारी",
+          "meaning": "समाज की ज़िम्मेदारी — सबके लिए सुविधा से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "समाज की ज़िम्मेदारी — सबके लिए सुविधा को समझना कठिन है।",
+          "correct": "समाज की ज़िम्मेदारी — सबके लिए सुविधा को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c12_004",
+      "title": "संवेदनशील भाषा — सम्मानजनक शब्द",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for संवेदनशील भाषा — सम्मानजनक शब्द.",
+          "key_concept": "संवेदनशील भाषा — सम्मानजनक शब्द"
+        }
+      ],
+      "learning_objectives": [
+        "संवेदनशील भाषा — सम्मानजनक शब्द को समझना",
+        "संवेदनशील भाषा — सम्मानजनक शब्द से जुड़े प्रश्नों के उत्तर देना",
+        "संवेदनशील भाषा — सम्मानजनक शब्द को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for संवेदनशील भाषा — सम्मानजनक शब्द",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "संवेदनशील भाषा",
+          "meaning": "संवेदनशील भाषा — सम्मानजनक शब्द से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "संवेदनशील भाषा — सम्मानजनक शब्द को समझना कठिन है।",
+          "correct": "संवेदनशील भाषा — सम्मानजनक शब्द को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c12_005",
+      "title": "मूल्य — हिम्मत, दोस्ती, और समानता",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मूल्य — हिम्मत, दोस्ती, और समानता.",
+          "key_concept": "मूल्य — हिम्मत, दोस्ती, और समानता"
+        }
+      ],
+      "learning_objectives": [
+        "मूल्य — हिम्मत, दोस्ती, और समानता को समझना",
+        "मूल्य — हिम्मत, दोस्ती, और समानता से जुड़े प्रश्नों के उत्तर देना",
+        "मूल्य — हिम्मत, दोस्ती, और समानता को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मूल्य — हिम्मत, दोस्ती, और समानता",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मूल्य",
+          "meaning": "मूल्य — हिम्मत, दोस्ती, और समानता से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मूल्य — हिम्मत, दोस्ती, और समानता को समझना कठिन है।",
+          "correct": "मूल्य — हिम्मत, दोस्ती, और समानता को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

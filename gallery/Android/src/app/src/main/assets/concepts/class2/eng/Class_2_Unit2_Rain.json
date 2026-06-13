@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 2 — Rain",
+    "chapter_number": 2,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u2_001",
+      "title": "Verbs — Action Words",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A verb is an action word — it tells what the subject does. Examples: run, jump, eat, sing, rain, fall, splash. Every complete sentence must have a verb. State verbs describe being rather than doing: is, am, are, was, were. These are called 'being verbs' or linking verbs.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Watch rain fall on a window. Describe what happens using verbs: drops fall, streams trickle, the window mists, children run inside, umbrellas open, puddles form. Every single event in nature — a storm, a cricket match, a market day — can only be described using verbs. Sports commentary is almost entirely verbs: 'Kohli drives, the ball races to the boundary, the crowd roars.'",
+          "key_concept": "Verbs are the engine of language — without verbs nothing happens in a sentence; with strong verbs, writing comes alive"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Verb charades: one student acts out a verb (jumping, sleeping, cooking, reading). Others write the verb they see. Then compare: did everyone write the same verb? Discussion: why might different people write different verbs for the same action (e.g., 'walking' vs 'strolling' vs 'marching')?",
+          "key_concept": "Different verbs for similar actions carry different meaning — precise verb choice makes writing vivid and specific"
+        }
+      ],
+      "learning_objectives": [
+        "Identify verbs (action and state) in sentences",
+        "Use the correct verb form for singular and plural subjects",
+        "Replace weak verbs with precise, vivid verbs in writing"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is the verb in: 'The rain splashes on the roof.'? A) rain B) splashes C) roof D) The",
+          "answer": "B) splashes",
+          "explanation": "'Rain' is the subject (noun). 'Splashes' is what the rain does — it is the verb (action word)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The frog ___ (jump/jumps) into the pond. The frogs ___ (jump/jumps) into the pond.",
+          "answer": "jumps (singular subject: the frog); jump (plural subject: the frogs)",
+          "explanation": "Subject-verb agreement: singular subject (frog) takes -s on the verb (jumps). Plural subject (frogs) uses the base form (jump)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Replace the weak verb 'went' in each sentence with a precise verb: (a) 'She went to the stage.' (b) 'He went away from the danger.' (c) 'The water went down the drain.'",
+          "answer": "(a) walked/marched/strode/ran to the stage. (b) fled/escaped/retreated from the danger. (c) flowed/gushed/trickled down the drain.",
+          "explanation": "Precise verbs tell HOW something happens — they make writing more interesting and accurate than general words like 'went', 'said', or 'did'."
+        }
+      ],
+      "vocabulary": [
+        {"word": "verb", "meaning": "a word that expresses an action or state of being — the most essential word in any sentence"},
+        {"word": "action verb", "meaning": "a verb that describes physical or mental action — run, think, eat, dream"},
+        {"word": "subject-verb agreement", "meaning": "the grammatical rule that a singular subject takes a singular verb and a plural subject takes a plural verb"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only physical action words are verbs.",
+          "correct": "Mental actions (think, believe, know, feel) and state verbs (is, am, are, seems, appears) are also verbs. Not all verbs describe visible physical actions."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u2_002",
+      "title": "Adjectives — Describing Words",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "An adjective describes or modifies a noun. It answers: What kind? (heavy rain, cold wind). How many? (three clouds, few drops). Which one? (this umbrella, that puddle). Adjectives make writing precise and vivid. They can come before a noun ('a bright rainbow') or after a linking verb ('the sky is clear').",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's Meteorological Department describes rain in precise adjective-based categories: light rain (0.1–2.4 mm/hour), moderate (2.5–7.5 mm), heavy (7.6–64.4 mm), very heavy (64.5–115.5 mm), extremely heavy (>115.5 mm). These adjectives matter — 'heavy rain' triggers flood warnings; 'light rain' does not. Adjectives in weather reports can determine whether schools close and whether farmers harvest their crops.",
+          "key_concept": "Adjectives carry information that changes decisions — vague description (big rain) is less useful than precise description (extremely heavy rain)"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Describe the same object using exactly 5 different adjectives: your school bag. Focus on size, colour, material, condition, and weight. Then compare with a classmate: are your adjectives the same? Different adjectives — different descriptions — of the SAME object shows how adjectives create perspective.",
+          "key_concept": "Choosing different adjectives creates a different picture in the reader's mind — adjective selection is a creative decision"
+        }
+      ],
+      "learning_objectives": [
+        "Identify adjectives in sentences and state what noun they modify",
+        "Use adjectives of quality, quantity, and number correctly",
+        "Write sentences with appropriate adjectives that add precise meaning"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is the adjective in: 'The heavy clouds brought cool rain.'? A) clouds B) heavy C) brought D) rain",
+          "answer": "B) heavy",
+          "explanation": "Heavy describes the clouds (what kind of clouds?) — it is an adjective. 'Cool' also describes rain — both are adjectives in this sentence."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Add an adjective to make each noun more specific: a ___ rainbow; the ___ puddle; three ___ frogs.",
+          "answer": "Any logical adjective: a bright/colourful rainbow; the muddy/deep puddle; three tiny/green frogs.",
+          "explanation": "Any adjective that gives more information about the noun is correct. 'Bright rainbow' is more vivid than just 'rainbow'."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Improve this dull sentence using adjectives: 'A girl walked in rain.' Add at least 3 adjectives to create a vivid picture.",
+          "answer": "Example: 'A small, frightened girl walked in the cold, heavy rain.' Or: 'A brave, barefoot girl skipped in the warm, gentle rain.'",
+          "explanation": "Adjectives let the reader see the scene. Two writers using different adjectives for the same event create completely different stories."
+        }
+      ],
+      "vocabulary": [
+        {"word": "adjective", "meaning": "a word that describes or modifies a noun — it answers what kind, how many, or which one"},
+        {"word": "modify", "meaning": "to describe, limit, or give more information about another word"},
+        {"word": "vivid", "meaning": "producing strong, clear images in the mind — vivid writing uses precise adjectives and verbs"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Adjectives only come directly before a noun.",
+          "correct": "Adjectives can come after linking verbs too: 'The sky IS clear.' 'The rain FEELS heavy.' 'The frog LOOKS green.' In these sentences, clear, heavy, and green are adjectives describing the noun through the linking verb."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u2_003",
+      "title": "Poetry — Rhyme and Rhythm",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Poetry uses rhyme (words that end with the same sound: rain/again, sky/high) and rhythm (a musical beat created by stressed and unstressed syllables). Poetry often describes feelings and images using fewer words than prose. Reading poetry aloud reveals its music. Some famous Indian English poems: Rabindranath Tagore's works, Sarojini Naidu's 'The Coromandel Fishers', and countless folk rhymes.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The Indian national anthem 'Jana Gana Mana' (originally in Bengali by Rabindranath Tagore) has rhythm — each line has a consistent beat that makes it singable. 'Rain, rain, go away' is a rhyming poem every Indian child knows. Rhythm and rhyme are not decoration — they make language memorable. Songs, mantras, prayers, and film lyrics all use poetic techniques to make words stick in memory.",
+          "key_concept": "Rhyme and rhythm make language memorable — this is why mantras, national anthems, and advertising jingles all use them"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Find the rhyme scheme: read the poem 'Rain' from Marigold 2. Mark the last word of each line. Which lines rhyme? Label them A, B, A, B or A, A, B, B etc. Then write a 4-line rain poem of your own using an ABAB or AABB rhyme scheme.",
+          "key_concept": "Identifying rhyme schemes analytically and then writing original rhymes builds both analytical reading and creative writing simultaneously"
+        }
+      ],
+      "learning_objectives": [
+        "Identify rhyming pairs in a poem",
+        "Describe the rhythm of a poem by clapping along while reading",
+        "Write a simple 4-line poem using an AABB rhyme scheme"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which pair of words RHYME? A) cloud/crowd B) rain/reign C) drop/draw D) wet/hit",
+          "answer": "B) rain/reign",
+          "explanation": "Rain and reign sound identical (both pronounced 'rayn') — perfect rhyme depends on SOUND, not spelling. Cloud/crowd have different vowel sounds."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Complete the rhyme: 'Pitter patter, drops of rain / Falling down the _____ pane / Drip drip drip the whole long day / Please dear clouds, just go ___.'",
+          "answer": "window pane; away",
+          "explanation": "Rhyme scheme: rain/pane (AA), day/away (BB). The missing words must rhyme with the previous line."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write a 4-line poem about the monsoon using AABB rhyme scheme (lines 1 and 2 rhyme; lines 3 and 4 rhyme). Use at least 2 adjectives.",
+          "answer": "Example: 'The dark clouds gather in the grey, grey sky / Heavy drops of rain begin to fly / Children run inside with laughing shout / The happy frogs all start to jump about.' (Any original poem with AABB rhyme is correct.)",
+          "explanation": "AABB means: line 1 rhymes with line 2 (sky/fly), line 3 rhymes with line 4 (shout/about). This is the most common rhyme scheme for short poems."
+        }
+      ],
+      "vocabulary": [
+        {"word": "rhyme", "meaning": "the repetition of similar sounds, usually at the end of lines in a poem — rain and plain rhyme"},
+        {"word": "rhythm", "meaning": "the pattern of stressed and unstressed syllables in poetry that creates a musical beat"},
+        {"word": "stanza", "meaning": "a group of lines in a poem — like a paragraph in prose (also called a verse)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All poems must rhyme.",
+          "correct": "Many poems do not rhyme — free verse poetry has no rhyme scheme. Tagore's English translations rarely rhyme. What makes something a poem is often rhythm, imagery, and compression of meaning, not rhyme."
+        }
+      ]
+    }
+  ]
+}

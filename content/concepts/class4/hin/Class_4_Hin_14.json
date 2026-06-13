@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "मुफ़्त ही मुफ़्त",
+    "chapter_number": 14,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c14_001",
+      "title": "हास्य कविता — शब्द-खेल और व्यंग्य",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for हास्य कविता — शब्द-खेल और व्यंग्य.",
+          "key_concept": "हास्य कविता — शब्द-खेल और व्यंग्य"
+        }
+      ],
+      "learning_objectives": [
+        "हास्य कविता — शब्द-खेल और व्यंग्य को समझना",
+        "हास्य कविता — शब्द-खेल और व्यंग्य से जुड़े प्रश्नों के उत्तर देना",
+        "हास्य कविता — शब्द-खेल और व्यंग्य को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for हास्य कविता — शब्द-खेल और व्यंग्य",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "हास्य कविता",
+          "meaning": "हास्य कविता — शब्द-खेल और व्यंग्य से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "हास्य कविता — शब्द-खेल और व्यंग्य को समझना कठिन है।",
+          "correct": "हास्य कविता — शब्द-खेल और व्यंग्य को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c14_002",
+      "title": "लालच और उसके परिणाम — नैतिक पाठ",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for लालच और उसके परिणाम — नैतिक पाठ.",
+          "key_concept": "लालच और उसके परिणाम — नैतिक पाठ"
+        }
+      ],
+      "learning_objectives": [
+        "लालच और उसके परिणाम — नैतिक पाठ को समझना",
+        "लालच और उसके परिणाम — नैतिक पाठ से जुड़े प्रश्नों के उत्तर देना",
+        "लालच और उसके परिणाम — नैतिक पाठ को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for लालच और उसके परिणाम — नैतिक पाठ",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "लालच और उसके परिणाम",
+          "meaning": "लालच और उसके परिणाम — नैतिक पाठ से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "लालच और उसके परिणाम — नैतिक पाठ को समझना कठिन है।",
+          "correct": "लालच और उसके परिणाम — नैतिक पाठ को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c14_003",
+      "title": "विज्ञापन और भ्रामक दावे — समझदारी",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for विज्ञापन और भ्रामक दावे — समझदारी.",
+          "key_concept": "विज्ञापन और भ्रामक दावे — समझदारी"
+        }
+      ],
+      "learning_objectives": [
+        "विज्ञापन और भ्रामक दावे — समझदारी को समझना",
+        "विज्ञापन और भ्रामक दावे — समझदारी से जुड़े प्रश्नों के उत्तर देना",
+        "विज्ञापन और भ्रामक दावे — समझदारी को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for विज्ञापन और भ्रामक दावे — समझदारी",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "विज्ञापन और भ्रामक दावे",
+          "meaning": "विज्ञापन और भ्रामक दावे — समझदारी से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "विज्ञापन और भ्रामक दावे — समझदारी को समझना कठिन है।",
+          "correct": "विज्ञापन और भ्रामक दावे — समझदारी को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c14_004",
+      "title": "कविता में संख्या और गणना — मज़ेदार गणित",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कविता में संख्या और गणना — मज़ेदार गणित.",
+          "key_concept": "कविता में संख्या और गणना — मज़ेदार गणित"
+        }
+      ],
+      "learning_objectives": [
+        "कविता में संख्या और गणना — मज़ेदार गणित को समझना",
+        "कविता में संख्या और गणना — मज़ेदार गणित से जुड़े प्रश्नों के उत्तर देना",
+        "कविता में संख्या और गणना — मज़ेदार गणित को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कविता में संख्या और गणना — मज़ेदार गणित",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कविता में संख्या और गणना",
+          "meaning": "कविता में संख्या और गणना — मज़ेदार गणित से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कविता में संख्या और गणना — मज़ेदार गणित को समझना कठिन है।",
+          "correct": "कविता में संख्या और गणना — मज़ेदार गणित को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c14_005",
+      "title": "मूल्य — लालच बुरी बला",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मूल्य — लालच बुरी बला.",
+          "key_concept": "मूल्य — लालच बुरी बला"
+        }
+      ],
+      "learning_objectives": [
+        "मूल्य — लालच बुरी बला को समझना",
+        "मूल्य — लालच बुरी बला से जुड़े प्रश्नों के उत्तर देना",
+        "मूल्य — लालच बुरी बला को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मूल्य — लालच बुरी बला",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मूल्य",
+          "meaning": "मूल्य — लालच बुरी बला से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मूल्य — लालच बुरी बला को समझना कठिन है।",
+          "correct": "मूल्य — लालच बुरी बला को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

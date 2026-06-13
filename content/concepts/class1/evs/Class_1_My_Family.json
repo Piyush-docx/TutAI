@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "My Family",
+    "chapter_number": 1,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_mf_001",
+      "title": "Members of My Family",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A family is a group of people who live together and care for each other. Every family has different members — mother, father, brother, sister, grandparents, and others. Each member has a special role and helps the family in different ways.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In Riya's family: her father goes to work, her mother cooks and teaches her, her grandmother tells stories, her grandfather waters the plants, and her little brother plays with her. Each person does something special for the family.",
+          "key_concept": "Every family member has a role and contributes to the family"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a picture of your family. Write each person's name below their picture. Count how many people are in your family. Is it a small family (2–3 people) or a big family (many people)?",
+          "key_concept": "Families can be small or large — all are special"
+        }
+      ],
+      "learning_objectives": [
+        "Name the members of their own family",
+        "Understand that different families have different members",
+        "Recognise the roles different family members play"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Who is the mother of your mother called? A) Aunt B) Grandmother C) Sister D) Cousin",
+          "answer": "B) Grandmother",
+          "explanation": "Your mother's mother is your grandmother — she is an elder member of your family."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A family where grandparents, parents, and children all live together is called a ___ family.",
+          "answer": "joint",
+          "explanation": "When many generations live together — grandparents, parents, children — it is a joint family."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two things your mother or father does to take care of you every day.",
+          "answer": "Any two correct answers, e.g. cooks food, sends to school, helps with homework, gives medicines when sick",
+          "explanation": "Parents take care of children in many ways — cooking, teaching, keeping them safe and healthy."
+        }
+      ],
+      "vocabulary": [
+        {"word": "family", "meaning": "a group of people who are related and care for each other"},
+        {"word": "member", "meaning": "one person who belongs to a group"},
+        {"word": "grandparent", "meaning": "the parent of your mother or father — grandmother or grandfather"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All families look the same.",
+          "correct": "Families come in many shapes and sizes. Some have many members, some have few — all are equally good."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_mf_002",
+      "title": "How We Help Each Other",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Family members help each other every day. Helping at home is important — even children can do small tasks like keeping their room tidy, watering plants, or helping to lay the table. When everyone helps, the family is happy.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Arjun helps by putting his school bag in the right place, folding his clothes, and feeding the family dog. His sister helps by watering the plants. His parents cook food and earn money. Everybody helps — everybody matters.",
+          "key_concept": "Even small acts of help make the family work well together"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make a 'helping chart' for one week. Each day, write or draw one thing you did to help at home. At the end of the week, count your helping acts. Which day did you help the most?",
+          "key_concept": "Tracking our helpful actions makes us aware and responsible"
+        }
+      ],
+      "learning_objectives": [
+        "Identify ways family members help each other",
+        "List two or three ways they personally help at home",
+        "Understand that helping is a responsibility, not just a chore"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is a way a child can help at home? A) Making a mess B) Keeping toys in their place C) Wasting water D) Fighting with siblings",
+          "answer": "B) Keeping toys in their place",
+          "explanation": "Keeping toys tidy is a helpful act. It keeps the home clean and saves time for everyone."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "When everyone in a family helps, the home becomes a ___ place.",
+          "answer": "happy / clean / better",
+          "explanation": "Sharing work makes the home cleaner, less stressful, and happier for everyone."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your grandmother is tired. What are two things you could do to help her?",
+          "answer": "Any two: bring her water, sit with her, help carry something light, not make noise, get her medicines",
+          "explanation": "Helping an elderly family member shows care and love — small acts matter a lot."
+        }
+      ],
+      "vocabulary": [
+        {"word": "help", "meaning": "to do something useful for someone else"},
+        {"word": "responsibility", "meaning": "a duty — something you are expected to do"},
+        {"word": "together", "meaning": "doing something as a group, not alone"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only grown-ups need to do the work at home.",
+          "correct": "Children can and should help at home too. Even small tasks like putting things away make a big difference."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_mf_003",
+      "title": "Our Home",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A home is the place where a family lives. Homes keep us safe, warm, and dry. Different families live in different kinds of homes — flats, houses, huts, or tents. Every home has different rooms for different purposes: bedroom, kitchen, bathroom, and living room.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Meena lives in a flat in a city. Her cousin lives in a mud house in a village. A tribal family might live in a bamboo hut. All of these are homes — they all give shelter and safety to the families inside them.",
+          "key_concept": "Homes come in many types — all provide shelter and safety"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw your home. Label the rooms: bedroom (where you sleep), kitchen (where food is cooked), bathroom (where you wash). Which room do you spend the most time in? Which room do you like best?",
+          "key_concept": "Different rooms in a home serve different purposes"
+        }
+      ],
+      "learning_objectives": [
+        "Name different types of homes people live in",
+        "Identify the rooms in a home and their uses",
+        "Understand that a home provides shelter and safety"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which room in a home is used for cooking? A) Bedroom B) Bathroom C) Kitchen D) Living room",
+          "answer": "C) Kitchen",
+          "explanation": "The kitchen is where food is cooked and sometimes eaten. It has a stove, utensils, and food items."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A home gives us ___ from rain, cold, and danger.",
+          "answer": "shelter / protection / safety",
+          "explanation": "Shelter means protection from weather and danger — the main purpose of any home."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two types of homes that people in India live in.",
+          "answer": "Any two: flat/apartment, house, hut, mud house, bamboo house, tent, bungalow",
+          "explanation": "India has great variety — people live in flats, houses, mud huts, bamboo shelters, and more."
+        }
+      ],
+      "vocabulary": [
+        {"word": "home", "meaning": "the place where a person or family lives"},
+        {"word": "shelter", "meaning": "protection from weather, danger, or harm"},
+        {"word": "room", "meaning": "a separate section inside a building used for a specific purpose"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only big houses made of bricks are real homes.",
+          "correct": "Any place where a family lives and feels safe is a home — regardless of its size or material."
+        }
+      ]
+    }
+  ]
+}

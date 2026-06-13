@@ -1,0 +1,53 @@
+{
+  "metadata": {"class": 3, "subject": "Math", "chapter": "Where to Look From", "chapter_number": 1, "curriculum": "NCERT Maths Magic Class 3 2024", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "math_class3_wtlf_001", "title": "Top View, Front View, and Side View", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Every 3D object looks different depending on from where you look at it. The TOP VIEW is what you see looking straight down (like a bird). The FRONT VIEW is seen from directly in front. The SIDE VIEW is from the left or right. Engineers and architects draw all three views to describe a building completely.",
+      "examples": [
+        {"type": "real_world", "text": "A cylindrical water tank: top view = circle (you see the round top); front view = rectangle (you see the height and width); side view = rectangle. Metro station architects draw top, front, and side views before building — the Delhi Metro used thousands of such engineering drawings.", "key_concept": "Different viewpoints of the same object give different 2D shapes"},
+        {"type": "activity_sequence", "text": "Place a pencil box on your desk. Draw what it looks like from: (1) directly above, (2) directly in front, (3) from the right side. Compare your three drawings.", "key_concept": "Practise identifying top, front, and side views of everyday objects"}
+      ],
+      "learning_objectives": ["Draw top, front, and side views of simple 3D objects", "Identify which view is shown in a diagram", "Understand why multiple views are needed to describe 3D shapes"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which view do you see when you look at a cube from directly above? A) Circle  B) Triangle  C) Square  D) Rectangle", "answer": "C) Square", "explanation": "A cube has equal square faces. Looking straight down at it, you see a square."},
+        {"type": "fill_in_blank", "question": "A cylinder seen from the top looks like a _____. From the front or side it looks like a _____.", "answer": "circle; rectangle", "explanation": "Top view of a cylinder = circle (you see the circular cap). Front/side view = rectangle (you see height × width)."},
+        {"type": "problem_solving", "question": "Draw the top view, front view, and side view of a book (cuboid shape). Label each drawing.", "answer": "Top view = rectangle (length × width). Front view = rectangle (length × height). Side view = rectangle (width × height).", "explanation": "A cuboid has three pairs of identical rectangular faces — each view shows one pair."}
+      ],
+      "vocabulary": [{"word": "top view", "meaning": "what an object looks like seen from directly above"}, {"word": "front view", "meaning": "what an object looks like seen from directly in front"}, {"word": "side view", "meaning": "what an object looks like seen from the left or right"}],
+      "misconceptions": [{"wrong": "The top view and front view of any object are always the same.", "correct": "Only for objects like a cube (all views are squares). For most objects — like a cylinder or a pencil box — the top view differs from the front and side views."}]
+    },
+    {
+      "id": "math_class3_wtlf_002", "title": "Reading Maps and Simple Plans", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "A map is a top view of a place drawn to scale. It uses symbols to represent real features, explained in a legend (key). A scale tells you the relationship between map distance and real distance. Simple plans (like a school plan) show rooms as labelled rectangles.",
+      "examples": [
+        {"type": "real_world", "text": "Google Maps is a digital map — it shows roads, buildings, and parks as seen from above. India's Survey of India (SOI) has been making maps since 1767. When you use the school fire exit plan, you're reading a simple map — the rectangles are rooms, lines are corridors.", "key_concept": "Maps use symbols, scale, and a legend to represent real places"},
+        {"type": "activity_sequence", "text": "Draw a map of your classroom: (1) Look from above (imagine). (2) Draw rectangles for desks, a square for the teacher's table, a rectangle for the blackboard. (3) Add a legend. (4) Use a scale (1 cm = 1 metre).", "key_concept": "Making a simple map involves deciding what symbols to use and what scale to apply"}
+      ],
+      "learning_objectives": ["Read a simple map using its legend", "Understand what scale means on a map", "Draw a simple plan of a room"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "On a map, the legend (key) is used to: A) Decorate the map  B) Explain what each symbol means  C) Show the map's age  D) Measure distances", "answer": "B) Explain what each symbol means", "explanation": "The legend is a guide — without it, you can't understand what any symbol on the map represents."},
+        {"type": "fill_in_blank", "question": "On a school map, a small rectangle labelled 'Library' means there is a _____ in that location. If the scale is 1 cm = 5 m and the map shows a corridor 4 cm long, the real corridor is _____ metres long.", "answer": "library building/room; 20 metres", "explanation": "4 cm × 5 m per cm = 20 m."},
+        {"type": "problem_solving", "question": "A map has scale 1 cm = 10 m. The map shows the distance from the school gate to the principal's office as 8 cm. What is the real distance?", "answer": "8 × 10 = 80 metres.", "explanation": "Map distance × scale = real distance. 8 cm × 10 m/cm = 80 m."}
+      ],
+      "vocabulary": [{"word": "map", "meaning": "a top-view drawing of a place, drawn to scale with symbols"}, {"word": "legend/key", "meaning": "a guide explaining what each symbol on a map means"}, {"word": "scale", "meaning": "the relationship between map distance and real distance, e.g. 1 cm = 10 m"}],
+      "misconceptions": [{"wrong": "A map is a picture of a place.", "correct": "A map is a scaled top-view diagram using symbols — not a photograph or painting. It shows relative positions and distances, not realistic images."}]
+    },
+    {
+      "id": "math_class3_wtlf_003", "title": "Directions — North, South, East, West", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "The four cardinal directions are North (N), South (S), East (E), and West (W). The sun rises in the East and sets in the West — a natural compass. On most maps, North is at the top. The four intermediate directions are NE, NW, SE, SW. A compass needle always points North.",
+      "examples": [
+        {"type": "real_world", "text": "Indian farmers traditionally used the sun and stars to navigate. The North Star (Pole Star / Dhruv Tara) always points North — sailors used it for centuries. The Konkan Railway was built from North to South along India's west coast. Mumbai is north of Goa — you travel south from Mumbai to reach Goa.", "key_concept": "Cardinal directions help us describe position and movement in the real world"},
+        {"type": "activity_sequence", "text": "Go outside in the morning. Face the rising sun — that is East. Stretch your arms: right arm = South, left arm = North, behind you = West. Confirm with a compass if available.", "key_concept": "Body orientation using the rising sun is a reliable real-world compass"}
+      ],
+      "learning_objectives": ["Name and identify the four cardinal directions", "Use directions to describe position", "Read simple directional instructions on a map"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "If you face North and turn right once (90°), you are now facing: A) South  B) West  C) East  D) North-East", "answer": "C) East", "explanation": "Turning right from North → East. Clockwise: N → E → S → W → N."},
+        {"type": "fill_in_blank", "question": "The sun rises in the _____ and sets in the _____. The direction opposite to North is _____.", "answer": "East; West; South", "explanation": "Basic direction facts — memorise these. Opposite pairs: N↔S and E↔W."},
+        {"type": "problem_solving", "question": "You are at school. The library is to the North and the playground is to the East. In which direction do you walk from the library to reach the playground?", "answer": "From library (North of school), walk South-East (or East then South) to reach playground (East of school).", "explanation": "Draw a rough sketch: school in centre, library above (North), playground to the right (East). Library to playground = South-East direction."}
+      ],
+      "vocabulary": [{"word": "cardinal directions", "meaning": "the four main directions: North, South, East, West"}, {"word": "compass", "meaning": "a tool with a magnetic needle that always points North"}, {"word": "intermediate directions", "meaning": "NE, NW, SE, SW — between the cardinal directions"}],
+      "misconceptions": [{"wrong": "The sun rises in the North.", "correct": "The sun always rises in the East and sets in the West. This is true everywhere on Earth (though the exact position shifts slightly with seasons, it is always Eastern)."}]
+    }
+  ]
+}

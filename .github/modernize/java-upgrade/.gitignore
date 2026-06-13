@@ -1,0 +1,9 @@
+
+content/raw_pdf/
+models/
+*.pdf
+*.litertlm
+.DS_Store
+__pycache__/
+*.pyc
+h.txt

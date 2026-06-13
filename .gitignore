@@ -1,0 +1,28 @@
+# ── Large binary / model files ────────────────────────────────────────────────
+models/
+content/raw_pdf/
+*.pdf
+*.litertlm
+*.tflite
+*.apk
+*.aab
+
+# ── Android build artifacts ───────────────────────────────────────────────────
+gallery/Android/src/app/build/
+gallery/Android/src/.gradle/
+gallery/Android/src/local.properties
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+
+# ── Claude Code local settings ────────────────────────────────────────────────
+.claude/settings.local.json
+
+# ── Scratch files ─────────────────────────────────────────────────────────────
+h.txt
+agent-skills/

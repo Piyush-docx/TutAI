@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Water — Sources and Uses",
+    "chapter_number": 6,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_wsu_001",
+      "title": "The Water Cycle — How Water Moves",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Water moves continuously between the Earth and sky in a cycle. The Sun heats water in rivers, lakes, and oceans → water evaporates (turns into water vapour, an invisible gas) → vapour rises and cools to form clouds (condensation) → clouds release water as rain or snow (precipitation) → rain fills rivers and soaks into the ground → and the cycle begins again. This endless cycle is called the water cycle.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The rain falling on your city today could be the same water that evaporated from the Indian Ocean last week, or from a lake in China a month ago. Water molecules are billions of years old and have cycled through oceans, clouds, rain, rivers, plants, animals — and possibly dinosaurs — before becoming the water you drink today.",
+          "key_concept": "The water cycle means water is never created or destroyed — it is continuously recycled on Earth"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw the water cycle with 4 steps: (1) Sun heats water → arrow up labelled 'Evaporation'. (2) Cloud forms → label 'Condensation'. (3) Rain falls → label 'Precipitation'. (4) Water collects in river/ground → arrow back to sun. Colour the sky, clouds, rain, and river.",
+          "key_concept": "Drawing the water cycle with labels makes an abstract process visual and memorable"
+        }
+      ],
+      "learning_objectives": [
+        "Describe the 4 stages of the water cycle in order",
+        "Define evaporation, condensation, and precipitation",
+        "Explain why the water cycle means Earth never 'runs out' of water overall"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "When water is heated by the Sun and turns into water vapour, the process is called: A) Condensation B) Precipitation C) Evaporation D) Irrigation",
+          "answer": "C) Evaporation",
+          "explanation": "Evaporation is when liquid water absorbs heat and turns into invisible water vapour — the first step of the water cycle."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "When water vapour in the air cools and forms tiny water droplets, clouds appear. This process is called ___.",
+          "answer": "condensation",
+          "explanation": "Condensation is the opposite of evaporation — vapour cools and becomes liquid again. Clouds are billions of tiny water droplets formed by condensation."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If the Sun suddenly stopped shining, how would the water cycle be affected? Explain two consequences.",
+          "answer": "No Sun means no evaporation — water would not rise from oceans and rivers. Without evaporation, no clouds form, so no rain falls. Rivers and groundwater would dry up, ending all life on Earth.",
+          "explanation": "The Sun is the energy source that drives the entire water cycle. Without solar energy, the cycle stops — demonstrating how interconnected Earth's systems are."
+        }
+      ],
+      "vocabulary": [
+        {"word": "evaporation", "meaning": "the process of liquid water turning into water vapour (gas) when heated"},
+        {"word": "condensation", "meaning": "the process of water vapour cooling and turning back into liquid water — forming clouds"},
+        {"word": "precipitation", "meaning": "water falling from clouds as rain, snow, sleet, or hail"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Clouds are made of steam.",
+          "correct": "Clouds are made of billions of tiny liquid water droplets (or ice crystals at high altitudes). Steam is water vapour — invisible. The white you see in clouds is liquid water reflecting light."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_wsu_002",
+      "title": "Sources of Water — Natural and Man-made",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Natural sources of water include rivers, lakes, ponds, springs, groundwater (wells), glaciers, and rainfall. Man-made sources include dams, reservoirs, canals, and water treatment plants. In cities, water from rivers or reservoirs is cleaned at treatment plants and then piped to homes. In villages, people may draw water from wells, hand pumps, or collect rainwater. Access to clean water is a basic human right — yet many people in India still lack it.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The water in your tap in a city like Mumbai comes from Tansa and Vihar lakes — dams built to collect rainwater. It travels through massive pipes to a water treatment plant where it is filtered, cleaned, and tested. Then it flows through underground pipes to your tap. In contrast, a farmer in rural Rajasthan may walk 5 km to collect water from a hand pump or wait for rainwater in a tanka (storage tank).",
+          "key_concept": "Water access is very unequal — urban and rural Indians have vastly different experiences of water availability"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Ask your parent or grandparent: 'Where does our water come from?' 'How was water collected in your village or town when you were young?' Record the answers. How has water access changed in one generation in your family?",
+          "key_concept": "Connecting the lesson to family history makes the concept personal and reveals how infrastructure has changed"
+        }
+      ],
+      "learning_objectives": [
+        "List 5 natural and 3 man-made sources of water",
+        "Describe how water reaches homes in a city (treatment → pipes → tap)",
+        "Understand that clean water access is unequal and many people lack it"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is a natural source of water? A) Dam B) Canal C) Reservoir D) Glacier",
+          "answer": "D) Glacier",
+          "explanation": "Glaciers are natural frozen water stores in mountains. Dams, canals, and reservoirs are all man-made structures built to store or channel water."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Water from rivers and lakes is cleaned at a ___ plant before it is sent to our homes through pipes.",
+          "answer": "water treatment",
+          "explanation": "Water treatment plants filter out dirt, kill bacteria with chlorine, and test water quality before it is distributed to homes."
+        },
+        {
+          "type": "problem_solving",
+          "question": "In many Indian villages, women walk several kilometres to collect water every day. How does this affect their lives? Suggest one solution.",
+          "answer": "Walking hours for water leaves less time for education, income, or rest. Women's health suffers from carrying heavy pots. Solutions: building local hand pumps, rainwater harvesting tanks, or laying water supply pipelines to the village.",
+          "explanation": "Water scarcity disproportionately burdens women in India — solving water access is also about gender equality and education opportunity."
+        }
+      ],
+      "vocabulary": [
+        {"word": "glacier", "meaning": "a large mass of slow-moving ice that stores freshwater — found in mountains"},
+        {"word": "groundwater", "meaning": "water stored underground in rock and soil layers — accessed through wells and borewells"},
+        {"word": "water treatment", "meaning": "the process of cleaning and purifying water to make it safe for drinking"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All water is clean and safe to drink.",
+          "correct": "Most water sources contain bacteria, sediment, and chemicals. Only treated or boiled water is safe to drink. Untreated water causes diseases like cholera, typhoid, and diarrhoea."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_wsu_003",
+      "title": "Water Conservation — Why Fresh Water is Precious",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Although 71% of Earth is covered with water, only 3% is fresh water — and most of that is locked in glaciers and ice caps. Less than 1% is available for humans to use. Population growth, pollution, and climate change are making fresh water scarcer every year. We must conserve water by fixing leaks, turning off taps, reusing water, and harvesting rainwater.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A dripping tap wastes about 20 litres per day — that is 7,300 litres per year from one tap! In Chennai, Bengaluru, and many Indian cities, severe water shortages have already occurred. In 2019, Chennai's reservoirs ran almost completely dry — millions of people received water by tanker trucks for months. This was not a distant future — it happened in a major Indian city within recent memory.",
+          "key_concept": "Water scarcity is not a future threat — it is happening in Indian cities and villages right now"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Conduct a 'Water Audit' at home for one day. Note every time water is used and estimate how much. Ask: Was this use necessary? Could less have been used? At the end of the day, identify the 2 biggest areas of waste and plan how to reduce them.",
+          "key_concept": "Measuring personal water use makes conservation concrete — you cannot manage what you do not measure"
+        }
+      ],
+      "learning_objectives": [
+        "Explain why fresh water is scarce despite most of Earth being covered in water",
+        "List at least 5 water conservation methods",
+        "Understand that water crises are already happening in India and connect to daily habits"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What percentage of Earth's water is fresh water available for human use? A) 71% B) 30% C) 3% D) Less than 1%",
+          "answer": "D) Less than 1%",
+          "explanation": "71% of Earth is water, but 97% is salty ocean water. Of the 3% fresh water, most is frozen in glaciers. Less than 1% is actually accessible in rivers, lakes, and groundwater."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Collecting rainwater from rooftops in tanks or pits is called ___.",
+          "answer": "rainwater harvesting",
+          "explanation": "Rainwater harvesting captures rain before it runs off — storing it for later use in gardens, toilets, or groundwater recharge. Many Indian states now make it mandatory for buildings."
+        },
+        {
+          "type": "problem_solving",
+          "question": "List 5 water-saving habits a Class 2 student can practise at home every day.",
+          "answer": "Any 5: turn off tap while brushing, take shorter showers, reuse vegetable washing water for plants, fix dripping taps immediately, use a bucket instead of a hose for washing bikes, drink only as much water as you will finish.",
+          "explanation": "Individual habits collectively make a huge difference — if every student in India adopted 5 water-saving habits, millions of litres would be saved daily."
+        }
+      ],
+      "vocabulary": [
+        {"word": "conservation", "meaning": "careful use and protection of a resource to prevent waste and ensure it lasts for the future"},
+        {"word": "rainwater harvesting", "meaning": "the practice of collecting and storing rainwater for future use"},
+        {"word": "water scarcity", "meaning": "a shortage of clean freshwater — when demand exceeds the available supply"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "India has plenty of water because it has many rivers — we do not need to conserve.",
+          "correct": "India is the world's most water-stressed large nation. Many rivers are polluted, seasonal (dry for months), or shrinking due to glacier melt. Groundwater is being pumped faster than it recharges — conservation is urgent."
+        }
+      ]
+    }
+  ]
+}

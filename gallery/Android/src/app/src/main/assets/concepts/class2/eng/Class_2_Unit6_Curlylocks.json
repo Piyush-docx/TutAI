@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 6 — Curlylocks and the Three Bears",
+    "chapter_number": 6,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u6_001",
+      "title": "Comparative and Superlative Adjectives",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Comparative adjectives compare TWO things: add -er (big → bigger, hot → hotter). Superlative adjectives compare THREE or more things: add -est (big → biggest, hot → hottest). For longer adjectives: use more/most (beautiful → more beautiful → most beautiful). Irregular: good → better → best; bad → worse → worst.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The three bears in the story make natural comparisons: Papa Bear's porridge is too HOT, Mama Bear's is too COLD, Baby Bear's is JUST RIGHT. This tells us Papa's bowl is hotter than Mama's, and Baby's is the coolest. India's temperature comparison: Chennai is HOTTER than Delhi in March, but Jaisalmer is the HOTTEST city in India (up to 50°C). Comparative and superlative forms describe the world's differences in scale.",
+          "key_concept": "Comparatives and superlatives describe relative differences — they are how we rank, compare, and choose between options"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Comparison tournament: compare 3 items from your pencil case (big pencil, medium pencil, small pencil): 'The blue pencil is longer than the red one. The yellow pencil is the longest of all.' Then do the same for 3 classmates' heights, 3 books by thickness, and 3 animals by size. Create a comparison table with columns: Adjective / Comparative / Superlative.",
+          "key_concept": "Generating comparisons from real objects with different sizes/qualities makes abstract grammar immediately observable and useful"
+        }
+      ],
+      "learning_objectives": [
+        "Form comparative adjectives by adding -er or using 'more'",
+        "Form superlative adjectives by adding -est or using 'most'",
+        "Use good/better/best and bad/worse/worst correctly"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is the superlative form of 'beautiful'? A) beautifuler B) more beautiful C) beautifulest D) most beautiful",
+          "answer": "D) most beautiful",
+          "explanation": "Long adjectives (3+ syllables) use 'most' for superlative, not -est. So: beautiful → more beautiful → most beautiful."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Fill in comparative and superlative: good → ___ → ___. bad → ___ → ___. tall → ___ → ___.",
+          "answer": "better → best; worse → worst; taller → tallest",
+          "explanation": "Good and bad are irregular. Tall follows regular -er/-est rules."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write 3 sentences comparing the three bears' chairs — small, medium, and large — using comparative and superlative forms of 'big' and 'comfortable'.",
+          "answer": "Papa Bear's chair is the biggest of all three. Mama Bear's chair is bigger than Baby Bear's. Baby Bear's chair is the most comfortable for Curlylocks.",
+          "explanation": "Big → bigger → biggest (short adjective, -er/-est). Comfortable → more comfortable → most comfortable (long adjective, more/most)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "comparative", "meaning": "the adjective form used to compare TWO things — bigger, hotter, more beautiful"},
+        {"word": "superlative", "meaning": "the adjective form used to compare THREE or more things — biggest, hottest, most beautiful"},
+        {"word": "irregular comparison", "meaning": "comparatives and superlatives that do not follow the -er/-est rule — good/better/best, bad/worse/worst"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You can always add -er and -est to any adjective.",
+          "correct": "Short adjectives (1-2 syllables) usually take -er/-est. Long adjectives (3+ syllables) use more/most. And some are irregular (good/better/best). Never say 'more bigger' or 'most tallest' — that is a double comparative/superlative error."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u6_002",
+      "title": "Conjunctions — Joining Words (and, but, or, because)",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Conjunctions join words, phrases, or sentences. 'And' adds information (Goldilocks and the bears). 'But' shows contrast (the porridge was hot, but she ate it). 'Or' shows choice (she can stay or leave). 'Because' gives reason (she ran because the bears came home). Conjunctions make writing flow — without them, sentences are choppy and disconnected.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's Constitution uses conjunctions throughout: 'We, the people of India, having solemnly resolved to constitute India into a Sovereign Socialist Secular Democratic Republic AND to secure to all its citizens Justice, Liberty, Equality...' That single 'AND' connects two massive ideas. A lawyer's argument: 'The defendant was present BUT had an alibi.' A doctor's note: 'Take medicine in the morning BECAUSE the side effects are worse at night.' Conjunctions are the logical glue of all formal writing.",
+          "key_concept": "Conjunctions show logical relationships — and (addition), but (contrast), or (choice), because (reason)"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sentence-joining challenge: take 8 pairs of short sentences. Join each pair using and, but, or, or because. Example: 'I was hungry. I ate lunch.' → 'I was hungry, so I ate lunch.' OR 'I ate lunch because I was hungry.' Compare your conjunctions with a classmate — could different conjunctions work? Which changes the meaning?",
+          "key_concept": "Different conjunctions show different logical relationships — choosing the right conjunction is a reasoning skill, not just a grammar rule"
+        }
+      ],
+      "learning_objectives": [
+        "Use 'and', 'but', 'or', and 'because' to join sentences correctly",
+        "Explain the logical relationship expressed by each conjunction",
+        "Identify conjunctions in a text and state what they connect"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Choose the correct conjunction: 'She was tired ___ she kept working.' A) and B) because C) but D) or",
+          "answer": "C) but",
+          "explanation": "'But' shows contrast — she was tired (one thing) but she kept working (unexpected opposite thing). 'Because' would suggest the tiredness caused the working, which is not the intended meaning."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Join these sentences: (a) 'It was cold. She wore a jacket.' → She wore a jacket ___ it was cold. (b) 'He wanted tea. He wanted coffee.' → He wanted tea ___ coffee.",
+          "answer": "(a) because; (b) or",
+          "explanation": "(a) Because shows the reason for wearing the jacket. (b) Or shows a choice between two options."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rewrite this choppy paragraph using conjunctions to join ideas: 'The bears left home. They went for a walk. Curlylocks came in. She was hungry. She tried the porridge. It was too hot. She tried the chairs. One broke.'",
+          "answer": "The bears left home and went for a walk. Curlylocks came in because she was hungry. She tried the porridge but it was too hot. She tried the chairs and one broke.",
+          "explanation": "Conjunctions connect related ideas and show their relationships. The rewritten version flows naturally; the original sounds like a list of unconnected facts."
+        }
+      ],
+      "vocabulary": [
+        {"word": "conjunction", "meaning": "a word that joins words, phrases, or sentences — and, but, or, because, so, when"},
+        {"word": "contrast", "meaning": "a difference between two things — 'but' expresses contrast"},
+        {"word": "clause", "meaning": "a group of words with a subject and verb — conjunctions often join two clauses"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You can start a sentence with 'and' or 'but'.",
+          "correct": "In formal writing, sentences traditionally do not begin with conjunctions. In practice, many modern writers do use 'And' or 'But' to begin sentences for effect. For Class 2 examinations, use conjunctions to join two parts of the SAME sentence."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u6_003",
+      "title": "Retelling a Story — Sequencing and Summarising",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Retelling means telling a story you have read in your own words, in the correct order. Key skills: (1) Remember the sequence of events (first, then, next, finally). (2) Include the most important events (summarise — not every detail). (3) Use your own words, not copying the text. Retelling tests true comprehension — you can only retell what you genuinely understood.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A lawyer retells events in court: 'First, the defendant entered the shop. Then, the alarm sounded. Next, he ran out.' A doctor summarises a patient's history: 'The patient first had a fever, then a rash appeared, and finally she came to the hospital.' News anchors retell events of the day. Retelling is a professional skill that requires understanding, selection, and clear sequencing.",
+          "key_concept": "Retelling is not memorisation — it is comprehension expressed in your own words, which proves you truly understood"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Six-panel comic: draw 6 boxes. In each box, draw one key event from Curlylocks and the Three Bears in order. Under each box, write 1 sentence describing that panel. This is a visual retelling — you select the 6 MOST important events, proving you know what matters.",
+          "key_concept": "Deciding which 6 events to include is a comprehension and summarising task — omitting unimportant details while keeping the key events"
+        }
+      ],
+      "learning_objectives": [
+        "Retell a story in the correct sequence using sequence words (first, then, next, finally)",
+        "Include only the key events in a retelling (summarise, not copy)",
+        "Write a 5-sentence story summary in own words"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In a retelling, which event comes FIRST? A) Curlylocks finds the chairs B) The bears go for a walk C) Curlylocks runs away D) The bears come home",
+          "answer": "B) The bears go for a walk",
+          "explanation": "The bears leave the house first, which allows Curlylocks to enter. Sequence: Bears leave → Curlylocks enters → tries porridge → tries chairs → sleeps → bears return → Curlylocks runs."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Complete the retelling using sequence words: '___ the three bears went for a walk. ___ Curlylocks entered the empty house. ___, she tried all three bowls of porridge. ___, the bears came home and she ran away.'",
+          "answer": "First; Then/Next; After that/Next; Finally",
+          "explanation": "Sequence words guide the reader through events in order. Different sequence words are possible — the key is chronological order."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write a 5-sentence summary of Curlylocks and the Three Bears in your own words. Include: who was in the story, what happened, and how it ended.",
+          "answer": "Example: 'Three bears left their house while their porridge cooled. A girl named Curlylocks came in and tried their food and chairs. She fell asleep in the smallest bear's bed. When the bears returned, they found her sleeping. Curlylocks woke up frightened and ran home.' (Any accurate 5-sentence summary in own words is correct.)",
+          "explanation": "A summary identifies the key characters, key events, and resolution in the fewest necessary sentences."
+        }
+      ],
+      "vocabulary": [
+        {"word": "retelling", "meaning": "telling a story you have read or heard in your own words"},
+        {"word": "summary", "meaning": "a short version of a longer text that includes only the main points"},
+        {"word": "sequence", "meaning": "the order in which events happen — first, then, next, finally"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A good retelling includes every detail from the story.",
+          "correct": "A retelling (and especially a summary) includes only the KEY events. Including every detail is copying, not retelling. The skill is deciding what is important enough to include."
+        }
+      ]
+    }
+  ]
+}

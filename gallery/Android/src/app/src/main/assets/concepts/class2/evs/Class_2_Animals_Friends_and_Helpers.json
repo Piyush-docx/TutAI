@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Animals — Friends and Helpers",
+    "chapter_number": 3,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_afh_001",
+      "title": "Domestic Animals and Their Uses",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Domestic animals are animals that live with humans and are cared for by them. They help humans in many ways. Cow and buffalo give milk; bullocks plough fields; horse and donkey carry loads; dog guards homes and helps in search-and-rescue; hen gives eggs; sheep gives wool; camel carries goods in deserts; elephant helps in forests. These animals have been human helpers for thousands of years.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In Ramesh's village: the family cow gives 10 litres of milk daily — enough to drink, make curd, and sell. The bullock ploughs 2 acres of field in a day. The dog Bholu barks at strangers and guards the house at night. Three animals, three completely different jobs — all helping the family survive and thrive.",
+          "key_concept": "Different domestic animals serve different purposes — together they form an ecosystem of human helpers"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Create a table: Animal | What it gives us | How it helps. Fill in rows for: Cow, Dog, Horse, Hen, Sheep, Camel, Elephant. Then circle the one animal whose products you used today.",
+          "key_concept": "Matching animals to their contributions builds systematic thinking about human-animal relationships"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 6 domestic animals and what each provides",
+        "Distinguish between animals kept for food products and animals kept for work",
+        "Understand that domestic animals need care — food, shelter, and medical attention"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which domestic animal provides wool for making warm clothes? A) Cow B) Hen C) Sheep D) Dog",
+          "answer": "C) Sheep",
+          "explanation": "Sheep's thick, curly coat is sheared (cut) once a year to collect wool. Wool is then spun into yarn and woven into warm clothing."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Bullocks are used in farming to ___ fields before crops are planted.",
+          "answer": "plough / till",
+          "explanation": "Bullocks pull the plough that turns over soil before sowing seeds — an essential step in traditional Indian farming."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A farmer has a cow, a dog, and a hen. Describe how each animal helps the farmer's family in a different way.",
+          "answer": "Cow: gives milk daily for food and income. Dog: guards the farm from thieves and wild animals at night. Hen: lays eggs that the family eats or sells at the market.",
+          "explanation": "Each animal contributes differently — no animal's role is more important than another's in the farmer's ecosystem."
+        }
+      ],
+      "vocabulary": [
+        {"word": "domestic animal", "meaning": "an animal that lives with and is cared for by humans — like cows, dogs, or hens"},
+        {"word": "plough", "meaning": "a farm tool pulled by bullocks or tractors to turn over soil before planting crops"},
+        {"word": "shear", "meaning": "to cut the wool from a sheep using large scissors"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Domestic animals can take care of themselves without human help.",
+          "correct": "Domestic animals depend on humans for food, shelter, water, and medical care. In return, they provide products and services. It is a two-way relationship."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_afh_002",
+      "title": "Wild Animals and Their Habitats",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Wild animals live in their natural habitats — forests, deserts, oceans, grasslands, and mountains. Each animal is perfectly suited to its habitat. Tigers have stripes for forest camouflage; camels store water in humps for deserts; fish have gills for water; polar bears have thick fur for cold regions. Wild animals find their own food and do not depend on humans.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The tiger's stripes make it nearly invisible among trees — it is a perfect hunting tool. The camel's hump stores fat (not water) and its wide flat feet prevent sinking in sand. The dolphin's streamlined body lets it swim at 60 km/h. Each animal's body features are solutions to the challenges of its habitat.",
+          "key_concept": "Every wild animal's physical features are adaptations to survive in its specific habitat"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Match each animal to its habitat: Tiger → ? | Camel → ? | Whale → ? | Penguin → ? | Eagle → ? (Habitats: forest, desert, ocean, polar regions, mountains). Then write one body feature that helps each animal survive there.",
+          "key_concept": "Matching animals to habitats and their adaptations builds ecological thinking"
+        }
+      ],
+      "learning_objectives": [
+        "Name 5 habitats and 2 animals from each",
+        "Describe one physical adaptation for 4 different wild animals",
+        "Explain why wild animals should not be kept as pets"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which feature helps a camel survive in the desert? A) Gills to breathe B) Wide flat feet and fat-storing hump C) Thick fur like a polar bear D) Webbed feet for swimming",
+          "answer": "B) Wide flat feet and fat-storing hump",
+          "explanation": "Wide feet prevent sinking in sand; the hump stores fat for energy. Camels can go without water for days."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A tiger's stripes help it hide among trees and bushes — this is called ___.",
+          "answer": "camouflage",
+          "explanation": "Camouflage means blending with the surroundings. Tiger stripes mimic light and shadow through forest vegetation, helping it hunt."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Why is it wrong to keep a lion or tiger as a pet at home?",
+          "answer": "Wild animals like lions need large territories to roam, hunt live prey, and live naturally. Keeping them in homes causes extreme stress, is dangerous for humans, and is illegal under wildlife protection laws.",
+          "explanation": "Wild animals have complex needs that no home can meet — they belong in their natural habitats or protected sanctuaries."
+        }
+      ],
+      "vocabulary": [
+        {"word": "habitat", "meaning": "the natural environment where an animal or plant normally lives and grows"},
+        {"word": "adaptation", "meaning": "a physical or behavioural feature that helps an animal survive in its environment"},
+        {"word": "camouflage", "meaning": "colours or patterns that help an animal blend with its surroundings to hide from predators or prey"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The camel's hump stores water.",
+          "correct": "The camel's hump stores fat, not water. The fat is used as an energy source. Camels conserve water very efficiently through other body mechanisms."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_afh_003",
+      "title": "Caring for Animals — Why and How",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Animals feel pain, hunger, thirst, and fear just as humans do. Caring for animals means giving pets food, water, shelter, and veterinary care. It also means not being cruel to stray animals, not littering in animal habitats, and supporting wildlife protection. Every child can be an animal protector by being kind, not throwing stones at animals, and reporting animal cruelty.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Naina found a stray dog with a hurt paw near her school. Instead of ignoring it, she told a teacher, and together they called an animal helpline. The dog was taken to a vet, treated, and later adopted. One act of kindness changed an animal's life. Every person — including Class 2 students — can make a difference.",
+          "key_concept": "Every person has the power to protect and care for animals — cruelty and kindness are both choices"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Think of 3 ways you can help animals this week without spending any money. Examples: leave water in a bowl outside for stray animals in summer, do not chase street dogs, do not throw stones at birds, avoid littering in parks. Write your 3 pledges and sign them.",
+          "key_concept": "Concrete action pledges build the habit of animal-kindness from a young age"
+        }
+      ],
+      "learning_objectives": [
+        "Explain 3 ways to care for a pet animal",
+        "Understand that wild animals should be protected in their habitats, not captured",
+        "Identify at least 2 acts of animal cruelty and explain why they are wrong"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What should you do if you see someone throwing stones at a stray dog? A) Join in B) Ignore it C) Tell an adult and ask them to stop D) Run away",
+          "answer": "C) Tell an adult and ask them to stop",
+          "explanation": "Animal cruelty is wrong and illegal. Reporting it to an adult is the responsible action — it protects the animal and discourages cruelty."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In summer, you can help stray animals by keeping a bowl of ___ outside your home.",
+          "answer": "water",
+          "explanation": "Stray animals often suffer from dehydration in summer. A small bowl of fresh water can save their lives."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your friend wants to buy a parrot and keep it in a cage. What would you tell them about whether this is a good idea?",
+          "answer": "Parrots are wild birds that need to fly freely, eat a varied diet, and live in social groups. Keeping them in cages causes stress and shortens their life. It is also illegal to capture wild parrots in India.",
+          "explanation": "Wild birds need freedom to fly, socialise, and behave naturally — a cage, however large, cannot provide a wild bird's needs."
+        }
+      ],
+      "vocabulary": [
+        {"word": "veterinarian (vet)", "meaning": "a doctor who treats animals"},
+        {"word": "cruelty", "meaning": "causing pain or suffering to another being intentionally"},
+        {"word": "wildlife protection", "meaning": "laws and actions that keep wild animals safe from hunting, capture, and habitat destruction"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Animals do not feel pain the way humans do.",
+          "correct": "Animals have nervous systems and feel pain, fear, and distress much like humans. Scientific research confirms that mammals, birds, and even fish experience pain."
+        }
+      ]
+    }
+  ]
+}

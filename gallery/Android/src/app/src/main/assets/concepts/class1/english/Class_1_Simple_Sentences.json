@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "English",
+    "chapter": "Simple Sentences",
+    "chapter_number": 4,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "english_class1_ss_001",
+      "title": "What is a Sentence?",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A sentence is a complete thought. It tells us something fully. A sentence has two main parts: who or what it is about (the subject) and what they do or are (the action or description). A sentence always starts with a capital letter and ends with a full stop.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "'The cat drinks milk.' — This is a complete sentence. It tells us WHO (the cat) and WHAT it does (drinks milk). Compare: 'The cat' — this is not a sentence; it doesn't tell us what the cat does.",
+          "key_concept": "A sentence is complete — it has a subject and tells us what happens"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Look at the two groups of words: (1) 'A big red ball.' (2) 'The dog runs fast.' Which is a sentence? (2), because it tells us what happens. (1) only describes something — it is not complete.",
+          "key_concept": "A sentence must express a complete thought — not just name or describe"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that a sentence expresses a complete thought",
+        "Identify whether a group of words is a sentence or not",
+        "Know that a sentence starts with a capital letter and ends with a full stop"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is a complete sentence? A) 'A little bird' B) 'The bird sings.' C) 'Sings happily bird'",
+          "answer": "B) 'The bird sings.'",
+          "explanation": "Option B tells us who (the bird) and what it does (sings). It is complete. A is just a phrase. C has wrong word order."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A sentence always begins with a ___ letter.",
+          "answer": "capital",
+          "explanation": "Every sentence starts with a capital (big) letter. For example: 'The sun shines.'"
+        },
+        {
+          "type": "problem_solving",
+          "question": "Make a sentence using these words: 'plays / Ravi / cricket'.",
+          "answer": "Ravi plays cricket.",
+          "explanation": "We put the subject (Ravi) first, then the action (plays), then the object (cricket). Capital R, full stop at the end."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sentence", "meaning": "a group of words that expresses a complete thought"},
+        {"word": "capital letter", "meaning": "a big letter used at the start of a sentence or a name"},
+        {"word": "full stop", "meaning": "the dot (.) placed at the end of a sentence"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Any group of words is a sentence.",
+          "correct": "A group of words is a sentence only if it expresses a complete thought with a subject and action."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_ss_002",
+      "title": "Naming Words — Nouns",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A noun is a naming word. It is the name of a person, place, animal, or thing. Every object around us has a noun: 'table', 'school', 'mother', 'mango', 'dog'. Nouns are the building blocks of sentences — they tell us WHO or WHAT the sentence is about.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look around: Chair, Fan, Window, Book, Teacher, School. All of these are nouns — names of things. 'Priya', 'Mumbai', 'Ganga' are also nouns — names of people and places.",
+          "key_concept": "Nouns are names — every person, place, animal, and thing has a noun"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Play noun spotting: 'The girl ate a mango under the tree.' Underline the nouns: girl, mango, tree. Three nouns in one sentence! Now try: 'A dog ran into the school.'",
+          "key_concept": "Nouns can be found in sentences by asking 'who?' or 'what?'"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that nouns are naming words for people, places, animals, and things",
+        "Identify nouns in a simple sentence",
+        "Write the name of common objects, animals, and people as nouns"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is a noun? A) Run B) Happy C) Flower",
+          "answer": "C) Flower",
+          "explanation": "Flower is the name of a thing — it is a noun. Run is an action word. Happy is a describing word."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In the sentence 'The boy kicked the ball', the nouns are ___ and ___.",
+          "answer": "boy, ball",
+          "explanation": "Boy is a person and ball is a thing — both are nouns. 'Kicked' is the action word."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write three nouns you can see right now in your classroom.",
+          "answer": "Any three correct items, e.g. desk, book, window",
+          "explanation": "Everything in the classroom has a name — a noun. Desk, book, window, pencil, fan, door are all nouns."
+        }
+      ],
+      "vocabulary": [
+        {"word": "noun", "meaning": "a naming word — the name of a person, place, animal, or thing"},
+        {"word": "person", "meaning": "a human being — teacher, mother, friend are nouns for persons"},
+        {"word": "object", "meaning": "any physical thing you can touch or see — table, pen, stone"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only special names like 'Priya' or 'Delhi' are nouns.",
+          "correct": "All naming words are nouns — 'girl', 'city', and 'dog' are just as much nouns as 'Priya', 'Delhi', and 'Tommy'."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_ss_003",
+      "title": "Action Words — Verbs",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A verb is an action word. It tells us what someone or something does. Without a verb, we cannot have a sentence. Words like 'run', 'eat', 'sleep', 'jump', 'sing', and 'write' are all verbs. Whenever something happens, a verb is describing it.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "'The frog jumps.' Jumps is the verb — it tells us what the frog does. 'The bird sings.' Sings is the verb. 'She reads a book.' Reads is the verb. All the doing and happening words are verbs.",
+          "key_concept": "Verbs are the action words — they tell us what happens in the sentence"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Act it out: Stand up, run on the spot, sit down, clap. Each thing you just did has a verb: stand, run, sit, clap. Verbs are things you can physically do — that's why they are called action words.",
+          "key_concept": "You can act out a verb — if you can do it, it's an action word"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that verbs are action words",
+        "Identify the verb in a simple sentence",
+        "Use common verbs (eat, run, sleep, play, write) in sentences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is a verb? A) Elephant B) Swims C) Blue",
+          "answer": "B) Swims",
+          "explanation": "Swims is an action — something that is done. Elephant is a noun. Blue is a describing word."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In 'The cat drinks milk', the verb (action word) is ___.",
+          "answer": "drinks",
+          "explanation": "Drinks tells us what the cat does — it is the action word, the verb."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Make a sentence for each verb: (1) sing (2) jump (3) eat",
+          "answer": "(1) The children sing a song. (2) The rabbit jumps over the fence. (3) I eat rice for lunch.",
+          "explanation": "Each sentence uses the verb to describe an action happening."
+        }
+      ],
+      "vocabulary": [
+        {"word": "verb", "meaning": "an action word — tells us what someone or something does"},
+        {"word": "action", "meaning": "something that is done — running, singing, eating are all actions"},
+        {"word": "doing word", "meaning": "another name for a verb — a word that tells us what someone is doing"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Verbs are only physical actions like running or jumping.",
+          "correct": "Verbs include thinking, feeling, and being too. 'She thinks', 'He loves', 'It is big' — thinks, loves, and is are all verbs."
+        }
+      ]
+    }
+  ]
+}

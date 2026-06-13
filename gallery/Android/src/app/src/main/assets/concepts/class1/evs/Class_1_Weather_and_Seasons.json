@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Weather and Seasons",
+    "chapter_number": 8,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_ws_001",
+      "title": "What is Weather?",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Weather is what the air outside is like on any given day. It can be sunny, cloudy, rainy, windy, hot, cold, or foggy. Weather changes from day to day and even from morning to evening. We look at the sky and feel the air to know the weather, and we dress accordingly.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "On Monday morning, the sky was cloudy and it rained — Priya took an umbrella to school. On Tuesday, the sky was clear, the sun shone, and it was hot — she wore a cotton dress. On Wednesday it was foggy and cold — she wore a sweater. Weather changed every day!",
+          "key_concept": "Weather describes the daily conditions outside — it can change every day"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Keep a weather diary for one week. Each morning, look outside and write: Sunny ☀, Cloudy ☁, Rainy 🌧, or Windy. At the end of the week, count how many days of each type. Which was most common?",
+          "key_concept": "Observing and recording weather builds scientific observation skills"
+        }
+      ],
+      "learning_objectives": [
+        "Describe the weather using words like sunny, cloudy, rainy, windy, hot, cold",
+        "Understand that weather changes daily",
+        "Connect weather to what we wear and do each day"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "On a rainy day, which would you carry to school? A) Sunglasses B) Umbrella C) Fan D) Blanket",
+          "answer": "B) Umbrella",
+          "explanation": "An umbrella protects us from rain. We carry it when the weather is wet and rainy."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Weather tells us what the ___ outside is like on a particular day.",
+          "answer": "air / sky / conditions",
+          "explanation": "Weather describes outdoor conditions — how hot, cold, wet, or windy the air is."
+        },
+        {
+          "type": "problem_solving",
+          "question": "It is a very hot and sunny day. Name two things you would do differently than on a cold day.",
+          "answer": "Any two: wear light cotton clothes, drink more water, stay in shade, use a fan/AC, avoid going outside at noon",
+          "explanation": "Hot weather means our body needs to stay cool and hydrated — we adapt our clothing and activities."
+        }
+      ],
+      "vocabulary": [
+        {"word": "weather", "meaning": "the condition of the outdoor air — whether it is sunny, cloudy, rainy, hot, or cold"},
+        {"word": "sunny", "meaning": "when the sun shines brightly in a clear sky"},
+        {"word": "forecast", "meaning": "a prediction of what the weather will be in the coming days"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Weather and climate are the same thing.",
+          "correct": "Weather is what it is like outside today or this week. Climate is the average weather pattern over many years in a region."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_ws_002",
+      "title": "The Four Seasons",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A season is a time of year with a particular type of weather. In India, there are mainly three seasons: Summer (hot), Rainy/Monsoon (wet), and Winter (cold). Some regions also experience Spring and Autumn. Each season lasts for a few months and then changes into the next season.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In summer (March–June) — it is hot, mangoes ripen, and we drink cold water. In the rainy season (July–September) — it rains, rivers fill up, and farmers plant crops. In winter (November–February) — it is cold, we wear sweaters, and eat warm food. Three seasons, three very different ways of life!",
+          "key_concept": "Each season has its own weather, plants, activities, and food"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw three pictures for the three seasons: Sun for summer, Rain clouds for rainy, Snowflake/sweater for winter. Under each, write: (a) one type of clothing you wear (b) one fruit or food you eat in that season.",
+          "key_concept": "Connecting seasons to clothes and food makes abstract concepts concrete"
+        }
+      ],
+      "learning_objectives": [
+        "Name the main seasons in India",
+        "Describe the weather in each season",
+        "Connect seasonal changes to clothing, food, and activities"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In which season do farmers sow (plant) most of their crops? A) Winter B) Summer C) Rainy/Monsoon D) All seasons equally",
+          "answer": "C) Rainy/Monsoon",
+          "explanation": "Farmers plant kharif crops (rice, maize) at the start of the rainy season because rains provide the water crops need."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In winter, we wear ___ clothes to keep ourselves warm.",
+          "answer": "warm / woollen / thick",
+          "explanation": "In winter, temperatures drop. Woollen sweaters, jackets, and shawls keep our body warm."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name one fruit that is common in (a) summer (b) the rainy season (c) winter.",
+          "answer": "(a) Mango / watermelon (b) Jamun / guava (c) Orange / guava / strawberry",
+          "explanation": "Fruits ripen in different seasons. Mangoes are a summer fruit, oranges are winter fruits."
+        }
+      ],
+      "vocabulary": [
+        {"word": "season", "meaning": "a time of year with a particular type of weather, lasting a few months"},
+        {"word": "monsoon", "meaning": "the rainy season in India, bringing heavy rainfall from July to September"},
+        {"word": "temperature", "meaning": "how hot or cold the air is — measured in degrees"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "There are four equal seasons everywhere in the world.",
+          "correct": "India mainly has three seasons (summer, monsoon, winter). Four equal seasons (spring, summer, autumn, winter) are seen in countries farther from the equator."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_ws_003",
+      "title": "How Weather Affects Our Life",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Weather affects what we wear, what we eat, how we travel, and what activities we do. On hot days we wear light clothes and eat cold foods. On rainy days we use umbrellas and roads may flood. On cold days we wear warm clothes and drink hot beverages. Extreme weather like floods, storms, or droughts can cause serious harm and damage.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Heavy rain caused Saurav's school to close for two days — the road was flooded. His family could not go to the market. They ate the vegetables stored at home. This shows how even a few rainy days can change daily life completely.",
+          "key_concept": "Weather directly affects what we do, eat, wear, and how we travel each day"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "For each type of weather, answer: What do you wear? What do you eat or drink? Can you go to school easily? (a) Very hot sunny day (b) Heavy rainy day (c) Cold foggy morning.",
+          "key_concept": "Thinking through weather impacts makes the concept practical and relevant"
+        }
+      ],
+      "learning_objectives": [
+        "Describe how weather affects clothing, food, and daily activities",
+        "Understand that extreme weather can disrupt normal life",
+        "Know basic safety tips for rainy and stormy weather"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What should you do during a thunderstorm? A) Stand under a tall tree B) Go swimming C) Stay indoors away from windows D) Fly a kite",
+          "answer": "C) Stay indoors away from windows",
+          "explanation": "During thunderstorms, lightning can strike tall objects. Staying indoors is safest. Trees and open water are dangerous."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "On a very hot summer day, we should drink plenty of ___ to stay hydrated.",
+          "answer": "water",
+          "explanation": "Heat causes sweating which removes water from the body. Drinking water prevents dehydration."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If there is no rain for many months, what problems might farmers face?",
+          "answer": "Crops cannot grow without water. Farmers face drought — no crops means no food and no income.",
+          "explanation": "Drought (lack of rain) dries up fields and water sources, leading to crop failure and food shortages."
+        }
+      ],
+      "vocabulary": [
+        {"word": "flood", "meaning": "when water overflows and covers land that is normally dry"},
+        {"word": "drought", "meaning": "a long period with very little or no rainfall"},
+        {"word": "storm", "meaning": "a period of very strong wind, heavy rain, thunder, and lightning"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Rain is always bad because it makes roads wet.",
+          "correct": "Rain is essential for life — it fills rivers, grows crops, and refills underground water. Problems arise only from too much or too little rain."
+        }
+      ]
+    }
+  ]
+}

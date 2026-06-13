@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 1 — First Day at School",
+    "chapter_number": 1,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u1_001",
+      "title": "Nouns — People, Places, and Things",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A noun is a naming word. Nouns name people (teacher, boy, girl), places (school, market, park), and things (book, pencil, bag). Proper nouns name specific people or places and start with a capital letter — Rahul, Delhi, Marigold. Common nouns name general things — student, city, book. Every sentence has at least one noun.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "On the first day of school, a new student notices: the teacher (person), the classroom (place), the blackboard (thing), and the school bag (thing). Every single object and person they name is a noun. India's Constitution begins 'India, that is Bharat, shall be a Union of States' — India, Bharat, and Union are all proper nouns.",
+          "key_concept": "Nouns are the building blocks of language — without them you cannot name anything, and naming is the first step in all communication"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Look around your classroom right now. Set a timer for 2 minutes. Write down as many nouns as you can see — label each as Person, Place, or Thing. Who has the most? Now circle all proper nouns (names of specific things) and capitalise them.",
+          "key_concept": "Finding nouns in real surroundings connects grammar to observation — students discover that language describes the physical world"
+        }
+      ],
+      "learning_objectives": [
+        "Define a noun and identify nouns in sentences",
+        "Distinguish between common nouns and proper nouns",
+        "Capitalise proper nouns correctly"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is a proper noun? A) city B) river C) Ganga D) mountain",
+          "answer": "C) Ganga",
+          "explanation": "Ganga names a specific river — it is a proper noun and must start with a capital letter. City, river, and mountain are common nouns (general categories)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The ___ (teacher/Teacher) wrote on the board. My ___ (school/School) is Kendriya Vidyalaya.",
+          "answer": "teacher (common noun, no capital); School is wrong — 'school' is common noun here. Kendriya Vidyalaya is the proper noun.",
+          "explanation": "Common nouns do not need capitals mid-sentence. Proper nouns (specific names) always need capitals."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Find ALL nouns in this sentence and label each as common or proper: 'Priya and her friend Ananya visited the Qutub Minar in Delhi on Tuesday.'",
+          "answer": "Priya (proper), friend (common), Ananya (proper), Qutub Minar (proper), Delhi (proper), Tuesday (proper).",
+          "explanation": "Days of the week and months are also proper nouns. Friend is a common noun (not a specific name). Notice how many proper nouns require capitals."
+        }
+      ],
+      "vocabulary": [
+        {"word": "noun", "meaning": "a word that names a person, place, thing, or idea"},
+        {"word": "proper noun", "meaning": "a noun that names a specific person, place, or thing — always capitalised (Rahul, Mumbai, Diwali)"},
+        {"word": "common noun", "meaning": "a noun that names a general category — not capitalised mid-sentence (boy, city, festival)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All nouns that are important should be capitalised.",
+          "correct": "Only PROPER nouns (specific names) are capitalised. 'The river is clean' — river is not capitalised. 'The Ganga is clean' — Ganga IS capitalised because it is the specific name of that river."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u1_002",
+      "title": "Sentences — Subject and Predicate",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A sentence is a complete thought. Every sentence has two parts: the subject (who or what the sentence is about) and the predicate (what the subject does or is). Subject example: 'The bird'. Predicate: 'sings sweetly'. Together: 'The bird sings sweetly.' A sentence starts with a capital letter and ends with a full stop, question mark, or exclamation mark.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's Independence Declaration begins: 'India is free.' Subject: India. Predicate: is free. Even the most powerful statement in Indian history is a simple subject-predicate sentence. Every SMS, news headline, and textbook instruction is built from subject-predicate units. Understanding sentence structure is understanding how all communication is organised.",
+          "key_concept": "The subject-predicate structure is the skeleton of every sentence — understanding it lets you build clear, correct sentences of any length"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sentence splitting game: take these sentences and draw a vertical line between the subject and predicate: 'The dog barks loudly.' 'My teacher is kind.' 'Three birds sat on the branch.' 'India celebrates Republic Day on 26 January.' Now create 3 sentences of your own and split them.",
+          "key_concept": "Physically splitting sentences trains the brain to automatically identify subject and predicate in any text"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the subject and predicate in a simple sentence",
+        "Write grammatically complete sentences with correct punctuation",
+        "Distinguish between a sentence (complete thought) and a fragment (incomplete)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is a complete sentence? A) The big red B) Running fast C) The dog barks D) Very quickly now",
+          "answer": "C) The dog barks",
+          "explanation": "'The dog' is the subject, 'barks' is the predicate. The others are fragments — they are missing either a subject or a predicate."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In 'The children played in the park.' — Subject: ___. Predicate: ___.",
+          "answer": "Subject: The children. Predicate: played in the park.",
+          "explanation": "Who is the sentence about? → The children (subject). What did they do? → played in the park (predicate)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "These are sentence fragments. Add a subject OR predicate to make each a complete sentence: (a) '_____ flew over the house.' (b) 'The tall tree _____.'",
+          "answer": "(a) A big kite / An eagle / The aeroplane flew over the house. (b) The tall tree swayed in the wind / fell down / gave cool shade. (Any logical answer is correct.)",
+          "explanation": "A fragment needs either a subject (who/what) or a predicate (action/state) to become a complete sentence."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sentence", "meaning": "a group of words that forms a complete thought — has a subject and predicate, starts with a capital, ends with punctuation"},
+        {"word": "subject", "meaning": "the noun or pronoun that a sentence is about — who or what performs the action"},
+        {"word": "predicate", "meaning": "the part of a sentence that tells what the subject does or is — includes the verb"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A long group of words is always a sentence.",
+          "correct": "A sentence must be a COMPLETE thought with both a subject and a predicate. 'Running very quickly through the large green park near the school' is NOT a sentence — it has no subject and no main verb."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u1_003",
+      "title": "Reading Comprehension — Understanding a Story",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Comprehension means understanding what you read. Key skills: (1) Finding the main idea — what is the whole passage about? (2) Recalling details — specific facts from the text. (3) Inferring — understanding ideas not directly stated. (4) Sequence — what happened first, next, last? Reading carefully and rereading difficult parts builds strong comprehension.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When a doctor reads a patient's medical report, they practise comprehension — finding the main problem, noting specific details (blood pressure, temperature), and inferring what is wrong. When a judge reads a court document, they must understand every detail. Comprehension is not just a school skill — it is the ability to extract meaning from written information, which every profession requires.",
+          "key_concept": "Comprehension is the purpose of all reading — decoding words without understanding meaning is not reading"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "After reading any paragraph: (1) Close the book. (2) Write 1 sentence: 'This paragraph is mainly about ___.' (3) Write 2 specific details you remember. (4) Write 1 question the passage made you think of. Repeat this process for every paragraph you read — it is called the 'Stop and Summarise' strategy.",
+          "key_concept": "Active reading (stopping to summarise) dramatically improves comprehension — passive reading lets meaning slip past"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the main idea of a short passage",
+        "Answer who, what, where, when, and why questions about a story",
+        "Arrange story events in the correct sequence"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "After reading a story about a rabbit who lost its carrot and searched the garden, the main idea is: A) Gardens have many vegetables B) Rabbits like carrots C) A rabbit searched for its lost carrot D) Carrots are orange",
+          "answer": "C) A rabbit searched for its lost carrot",
+          "explanation": "The main idea captures what the WHOLE story is about — not just a detail (colour of carrots) or a background fact (gardens have vegetables)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Sequence words help tell story order: ___ I woke up. ___ I brushed my teeth. ___ I ate breakfast.",
+          "answer": "First / Then / Finally (or: First / Next / Then)",
+          "explanation": "Sequence words (first, then, next, after that, finally) signal the order of events — they are the connective tissue of storytelling."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Read: 'Maya came home and saw her mother looking worried. The kitchen smelled of smoke.' Without being told, what can you INFER happened? What is the question you should ask?",
+          "answer": "Inference: Something in the kitchen may have burned or caught fire. Mother is worried because of this. Question: 'What happened in the kitchen?'",
+          "explanation": "Inference = reading between the lines. The text gives clues (worried mother + smoke smell) that point to a conclusion not directly stated."
+        }
+      ],
+      "vocabulary": [
+        {"word": "comprehension", "meaning": "the ability to understand and interpret what you read or hear"},
+        {"word": "main idea", "meaning": "the central topic or message of a passage — what the whole text is mainly about"},
+        {"word": "inference", "meaning": "a conclusion drawn from clues in the text — understanding something not directly stated"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "If you can read all the words aloud, you understand the passage.",
+          "correct": "Reading words aloud (decoding) and understanding meaning (comprehension) are different skills. A student can read every word correctly but still not understand the passage's main idea or answer detail questions."
+        }
+      ]
+    }
+  ]
+}

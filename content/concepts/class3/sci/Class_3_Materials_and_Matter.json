@@ -1,0 +1,53 @@
+{
+  "metadata": {"class": 3, "subject": "Science", "chapter": "Materials and Matter", "chapter_number": 9, "curriculum": "NCERT-aligned Class 3 Science", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "sci_class3_mm_001", "title": "Concept 1", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder explanation for concept 1 of Materials and Matter.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example 1.", "key_concept": "Key concept 1"},
+        {"type": "activity_sequence", "text": "Activity for concept 1.", "key_concept": "Activity key concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ 1?", "answer": "A", "explanation": "Explanation 1."},
+        {"type": "fill_in_blank", "question": "Fill in the blank: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem solving question.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term1", "meaning": "meaning1"}],
+      "misconceptions": [{"wrong": "Wrong idea.", "correct": "Correct understanding."}]
+    },
+    {
+      "id": "sci_class3_mm_002", "title": "Concept 2", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder explanation for concept 2 of Materials and Matter.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example 2.", "key_concept": "Key concept 2"},
+        {"type": "activity_sequence", "text": "Activity for concept 2.", "key_concept": "Activity key concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ 2?", "answer": "A", "explanation": "Explanation 2."},
+        {"type": "fill_in_blank", "question": "Fill in the blank: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem solving question.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term2", "meaning": "meaning2"}],
+      "misconceptions": [{"wrong": "Wrong idea.", "correct": "Correct understanding."}]
+    },
+    {
+      "id": "sci_class3_mm_003", "title": "Concept 3", "difficulty": "medium", "age_group": "8-9",
+      "explanation": "Placeholder explanation for concept 3 of Materials and Matter.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example 3.", "key_concept": "Key concept 3"},
+        {"type": "activity_sequence", "text": "Activity for concept 3.", "key_concept": "Activity key concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ 3?", "answer": "A", "explanation": "Explanation 3."},
+        {"type": "fill_in_blank", "question": "Fill in the blank: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem solving question.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term3", "meaning": "meaning3"}],
+      "misconceptions": [{"wrong": "Wrong idea.", "correct": "Correct understanding."}]
+    }
+  ]
+}

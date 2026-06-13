@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 10 — Strange Talk",
+    "chapter_number": 10,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u10_001",
+      "title": "Direct and Reported Speech",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Direct speech uses the exact words spoken, inside inverted commas: 'I am hungry,' said Rohan. Reported (indirect) speech tells what someone said without quoting: Rohan said that he was hungry. Changes: pronouns shift (I → he), tense shifts (am → was), inverted commas are removed, 'that' is added. Learning to shift between direct and reported speech builds understanding of how language reports events.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A news reporter: Direct speech: 'We will protect the environment,' said the Prime Minister. Reported speech: The Prime Minister said that they would protect the environment. Court witnesses give direct speech (exact words); judges and lawyers write reported speech in documents. A child telling their parent what a teacher said: 'Sir said we should bring our project tomorrow' — that is reported speech. We use it constantly to convey what others have said.",
+          "key_concept": "Direct speech captures exact words; reported speech paraphrases them — both are essential for accurate communication in legal, news, and everyday contexts"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Telephone game meets grammar: whisper a direct speech sentence to the first person: 'I love mangoes,' said Deepa. Each person converts it to reported speech and passes it on. By the end: 'Deepa said that she loved mangoes.' Now reverse: start with reported speech, convert back to direct. Compare the original and final versions — did anything change?",
+          "key_concept": "The telephone game shows how direct and reported speech are reversible transformations — and where information can shift in conversion"
+        }
+      ],
+      "learning_objectives": [
+        "Identify direct speech (inverted commas) in a text",
+        "Convert simple direct speech sentences to reported speech",
+        "Understand the pronoun and tense changes required in reported speech"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Convert to reported speech: 'I am happy,' said Meera. A) Meera said I am happy B) Meera said that she was happy C) Meera said that I was happy D) Meera said that she is happy",
+          "answer": "B) Meera said that she was happy",
+          "explanation": "Changes: 'I' → 'she' (pronoun shift to match speaker). 'am' → 'was' (tense shifts back). 'that' is added. Inverted commas removed."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Convert: 'We will come tomorrow,' said the children. → The children said that ___ would come the ___ day.",
+          "answer": "they; next/following",
+          "explanation": "'We' → 'they'. 'will' → 'would'. 'tomorrow' → 'the next/following day' (time expression also shifts in formal reported speech)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Convert these 3 direct speech sentences to reported speech: (a) 'The cat is strange,' said the bird. (b) 'I can speak like animals,' said the boy. (c) 'Come with me,' the frog told the butterfly.",
+          "answer": "(a) The bird said that the cat was strange. (b) The boy said that he could speak like animals. (c) The frog told the butterfly to come with it/him.",
+          "explanation": "For commands ('Come with me'), reported speech uses 'told [person] to [verb]' — not 'said that'. This is an important difference for command sentences."
+        }
+      ],
+      "vocabulary": [
+        {"word": "direct speech", "meaning": "the exact words spoken by someone, placed inside inverted commas — 'I am ready,' he said"},
+        {"word": "reported speech", "meaning": "a paraphrase of what someone said, without inverted commas — He said that he was ready"},
+        {"word": "inverted commas", "meaning": "the punctuation marks ('...') or (\"...\") that enclose direct speech — also called quotation marks"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Reported speech is just removing the inverted commas.",
+          "correct": "Reported speech requires multiple changes: (1) pronouns shift (I → he/she), (2) tenses shift back, (3) time words change (tomorrow → the next day), (4) 'that' is added. Just removing commas produces grammatically incorrect sentences."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u10_002",
+      "title": "Punctuation — Full Stop, Question Mark, Exclamation Mark, Comma",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Punctuation controls how sentences are read and understood. Full stop (.): ends a statement. Question mark (?): ends a question. Exclamation mark (!): ends an exclamation (surprise, strong feeling, command). Comma (,): separates items in a list, or joins clauses with a conjunction. Without punctuation, sentences run together and meaning is lost.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The importance of punctuation — a famous example: 'Let's eat, Grandma!' vs 'Let's eat Grandma!' One comma is the difference between inviting grandma to dinner and suggesting she IS dinner. Legal documents are meticulously punctuated because a misplaced comma can change a contract's meaning and cost crores of rupees. India's Constitution was carefully punctuated to avoid legal ambiguity. Punctuation is not optional decoration — it is meaning.",
+          "key_concept": "A single punctuation mark can change the meaning completely — punctuation is as important as the words themselves"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Punctuation experiment: read a paragraph with ALL punctuation removed. How long does it take to understand? Add punctuation back one mark at a time. At each stage, notice how clarity improves. This reveals exactly what each punctuation mark contributes to comprehension.",
+          "key_concept": "Removing punctuation and adding it back shows its function directly — students experience confusion and clarity as punctuation appears"
+        }
+      ],
+      "learning_objectives": [
+        "Use full stops, question marks, and exclamation marks correctly to end sentences",
+        "Use commas to separate items in a list",
+        "Identify which punctuation mark is missing from a sentence and explain why"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which punctuation correctly ends: 'What a beautiful rainbow'? A) . B) , C) ? D) !",
+          "answer": "D) !",
+          "explanation": "'What a beautiful rainbow!' is an exclamation — expressing wonder or strong feeling. Exclamation marks follow exclamations that begin with 'What a...' or 'How...'."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Add the correct punctuation: 'I bought apples___ oranges___ and bananas___ Where did you go___ What a surprise___'",
+          "answer": "apples, oranges, and bananas. Where did you go? What a surprise!",
+          "explanation": "List: use commas between items. 'Where did you go' = question → ?. 'What a surprise' = exclamation → !"
+        },
+        {
+          "type": "problem_solving",
+          "question": "Add all missing punctuation to: 'the cat sat on the mat what a strange place to sit can cats really talk some people say so my cat says hello every morning'",
+          "answer": "The cat sat on the mat. What a strange place to sit! Can cats really talk? Some people say so. My cat says hello every morning.",
+          "explanation": "Statement + full stop. Exclamation + !. Question + ?. New sentences start with capitals."
+        }
+      ],
+      "vocabulary": [
+        {"word": "full stop", "meaning": "the punctuation mark (.) that ends a statement or declarative sentence"},
+        {"word": "exclamation mark", "meaning": "the punctuation mark (!) that ends an exclamation — a sentence expressing surprise, emotion, or strong command"},
+        {"word": "comma", "meaning": "the punctuation mark (,) used to separate items in a list or clauses in a sentence"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Use a comma anywhere you would pause while speaking.",
+          "correct": "Commas have specific grammatical rules — for lists, before conjunctions in compound sentences, after introductory phrases. Not every pause in speech needs a comma, and not every comma position is a pause in speech."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u10_003",
+      "title": "Listening and Speaking — Clear Expression",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Speaking clearly means: (1) choosing the right words for your meaning. (2) speaking at the right speed — not too fast. (3) speaking at the right volume — not too soft or loud. (4) looking at your audience. (5) pausing at full stops and commas. Listening actively means: maintaining eye contact, not interrupting, asking questions when confused. Communication is a two-way skill — speaking AND listening.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Dr. A.P.J. Abdul Kalam, President of India, was known for speaking with clarity and warmth — he spoke slowly, looked at his audience, and used simple words even for complex ideas. A teacher who speaks too fast loses students. A doctor who does not listen misdiagnoses patients. India's great orators (Nehru, Ambedkar, Vivekananda) were great BOTH at speaking AND at making audiences feel heard. Effective communication requires mastering both directions.",
+          "key_concept": "Communication is equally about speaking clearly AND listening actively — great communicators are known for both"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Show and tell with feedback: each student speaks for 1 minute about their favourite thing (pet, game, food). The audience gives structured feedback: (1) 'I understood when you said...' (2) 'I was confused about...' (3) 'I liked that you...' This structured feedback teaches both speaker and listener skills simultaneously.",
+          "key_concept": "Giving specific feedback about someone else's speaking teaches both what makes communication clear AND what to aim for in your own speaking"
+        }
+      ],
+      "learning_objectives": [
+        "Speak in complete sentences with clear pronunciation and appropriate volume",
+        "Listen to a short story and accurately answer comprehension questions",
+        "Give and receive specific, constructive feedback on a short oral presentation"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which habit improves listening comprehension? A) Thinking about your own answer while someone speaks B) Interrupting if you disagree C) Making eye contact and waiting for the speaker to finish D) Looking out the window to avoid distraction",
+          "answer": "C) Making eye contact and waiting for the speaker to finish",
+          "explanation": "Active listening = eye contact + waiting + asking questions after. Interrupting and daydreaming both prevent you from fully processing what the speaker is saying."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Speaking checklist: speak at the right ___ (not too fast or slow). Use the right ___ (not too loud or soft). Look at your ___. Pause at ___ and ___.",
+          "answer": "speed; volume; audience; full stops; commas",
+          "explanation": "All five elements contribute to clear speaking. Pausing at punctuation marks is how readers' spoken delivery mirrors written punctuation."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A classmate asks you to explain 'What is your favourite festival and why?' in 4 sentences. Write those 4 sentences as if speaking — complete sentences, specific reasons, vivid detail.",
+          "answer": "Example: 'My favourite festival is Diwali, the Festival of Lights. Every year, our family lights hundreds of diyas and makes rangoli in our courtyard. I love the smell of sparklers and the taste of gulab jamun that my mother makes. The whole neighbourhood is lit up, and even at midnight, children are still outside celebrating.' (Any specific, vivid 4-sentence answer is correct.)",
+          "explanation": "Speaking in complete sentences with specific details is harder than speaking vaguely — practice builds the habit of clear expression."
+        }
+      ],
+      "vocabulary": [
+        {"word": "oral communication", "meaning": "communicating through speech — speaking and listening"},
+        {"word": "active listening", "meaning": "listening with full attention — eye contact, no interrupting, asking questions to confirm understanding"},
+        {"word": "feedback", "meaning": "a response that tells someone what they did well and what they could improve — specific, kind, and honest"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Loud speaking means confident speaking.",
+          "correct": "Confident speaking is clear, appropriately paced, and at a comfortable volume — neither mumbling nor shouting. Shouting can signal nervousness rather than confidence. True confidence shows in clarity and pace, not volume."
+        }
+      ]
+    }
+  ]
+}

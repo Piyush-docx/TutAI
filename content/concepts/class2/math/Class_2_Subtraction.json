@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Subtraction",
+    "chapter_number": 3,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_sub_001",
+      "title": "Subtracting Two-Digit Numbers Without Borrowing",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "To subtract two-digit numbers without borrowing: subtract the ones digits first (top minus bottom), then subtract the tens digits. Example: 78 − 45. Ones: 8 − 5 = 3. Tens: 7 − 4 = 3. Answer: 33. No borrowing is needed when the ones digit on top is greater than or equal to the ones digit on the bottom.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A cook has 86 eggs and uses 42 to make dosas. Remaining eggs: 86 − 42. Ones: 6 − 2 = 4. Tens: 8 − 4 = 4. Remaining: 44 eggs. Subtraction without borrowing is the most common calculation in kitchens, shops, and households — tracking what's left.",
+          "key_concept": "Subtraction finds 'how many remain' — a daily calculation in every home and business"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Use base-10 blocks. Show 65 (6 rods + 5 cubes). Take away 32 (remove 3 rods and 2 cubes). Count what remains. Write the subtraction: 65 − 32 = ___. Now try 79 − 46 with blocks.",
+          "key_concept": "Physically removing blocks makes subtraction tangible — students see that the answer is 'what's left'"
+        }
+      ],
+      "learning_objectives": [
+        "Subtract any two two-digit numbers where no borrowing is required",
+        "Set up column subtraction correctly",
+        "Check subtraction by adding the answer back (if 78 − 45 = 33, then 33 + 45 = 78)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 89 − 54? A) 25 B) 35 C) 45 D) 43",
+          "answer": "B) 35",
+          "explanation": "Ones: 9 − 4 = 5. Tens: 8 − 5 = 3. Answer: 35."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "67 − 24 = ___. Check: ___ + 24 = 67.",
+          "answer": "43; 43 + 24 = 67",
+          "explanation": "Ones: 7 − 4 = 3. Tens: 6 − 2 = 4. Answer: 43. Check: 43 + 24 = 67. ✓"
+        },
+        {
+          "type": "problem_solving",
+          "question": "Ravi saved ₹98 and spent ₹53 on a book. How much money does he have left?",
+          "answer": "₹98 − ₹53 = ₹45. (Ones: 8 − 3 = 5. Tens: 9 − 5 = 4.)",
+          "explanation": "'How much left' always means subtraction. Check: 45 + 53 = 98. ✓"
+        }
+      ],
+      "vocabulary": [
+        {"word": "subtraction", "meaning": "taking away one amount from another to find how many remain"},
+        {"word": "difference", "meaning": "the result of a subtraction — the answer to 'how many more?' or 'how many fewer?'"},
+        {"word": "minuend", "meaning": "the number you start with (being subtracted from) in a subtraction problem"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You can subtract the smaller digit from the larger regardless of position — so 42 − 78 is ok by doing 8 − 2 in ones and 7 − 4 in tens.",
+          "correct": "You cannot switch the order. 42 − 78 requires borrowing (or gives a negative result). Always subtract the bottom number FROM the top. If top ones < bottom ones, you must borrow."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_sub_002",
+      "title": "Subtraction with Borrowing (Regrouping)",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Borrowing is needed when the ones digit on top is smaller than the ones digit on the bottom. Example: 63 − 28. Ones: 3 < 8 — can't subtract! Borrow 1 ten from the tens column. 6 tens becomes 5 tens; the borrowed ten joins the ones: 13. Now: 13 − 8 = 5. Tens: 5 − 2 = 3. Answer: 35. Borrowing is 'regrouping' — breaking 1 ten into 10 ones to use.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A tailor has 52 metres of cloth and needs to cut 37 metres. Remaining: 52 − 37. Ones: 2 < 7, must borrow. Borrow 1 ten: 5 tens → 4 tens, ones: 12. 12 − 7 = 5. Tens: 4 − 3 = 1. Remaining: 15 metres. Borrowing happens whenever you 'don't have enough ones' — just like breaking a ₹10 note to pay 7 rupees.",
+          "key_concept": "Borrowing is breaking a larger unit (1 ten) into smaller ones (10 ones) — exactly like breaking a ₹10 note"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Use 10 unit cubes and some ten-rods. Set up 43 (4 rods + 3 cubes). Try to take away 6 cubes — you can't (only 3). Break one rod into 10 cubes. Now you have 3 rods + 13 cubes. Take away 6: 3 rods + 7 cubes = 37. This physical breaking is exactly what 'borrowing' means.",
+          "key_concept": "Breaking a ten-rod into cubes is the physical reality behind the written borrowing step"
+        }
+      ],
+      "learning_objectives": [
+        "Recognise when borrowing is needed (top ones digit < bottom ones digit)",
+        "Execute the borrowing step correctly: reduce the tens by 1, add 10 to the ones",
+        "Subtract two-digit numbers with borrowing and verify by addition"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 74 − 39? A) 35 B) 45 C) 43 D) 55",
+          "answer": "A) 35",
+          "explanation": "Ones: 4 < 9, borrow. 14 − 9 = 5. Tens: (7−1) − 3 = 6 − 3 = 3. Answer: 35. Check: 35 + 39 = 74. ✓"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In 82 − 47: ones column: 2 < 7, so borrow. New ones: ___. Ones answer: ___ − 7 = ___. New tens: ___. Tens answer: ___ − 4 = ___. Final answer: ___.",
+          "answer": "12; 12 − 7 = 5; new tens = 7; 7 − 4 = 3; 35",
+          "explanation": "Borrow 1 ten from 8 tens → 7 tens remain. Ones become 12. 12 − 7 = 5. 7 − 4 = 3. Answer: 35."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A tree is 91 cm tall. After cutting, it is 57 cm tall. How much was cut off? Show working with borrowing.",
+          "answer": "91 − 57. Ones: 1 < 7, borrow. 11 − 7 = 4. Tens: (9−1) − 5 = 8 − 5 = 3. Answer: 34 cm cut off. Check: 57 + 34 = 91. ✓",
+          "explanation": "'How much was cut off' = subtraction. The borrowing step is essential here."
+        }
+      ],
+      "vocabulary": [
+        {"word": "borrowing", "meaning": "taking 1 ten from the tens column and converting it to 10 ones to make subtraction possible"},
+        {"word": "regroup", "meaning": "to reorganise place values — breaking 1 ten into 10 ones, or 1 hundred into 10 tens"},
+        {"word": "subtrahend", "meaning": "the number being subtracted (the bottom number in column subtraction)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "After borrowing, you cross out and write the new number, but the carried 1 makes the ones column 1 more, not 10 more.",
+          "correct": "When you borrow 1 ten, you are borrowing 10 ones — not 1 one. So the ones column gains 10, not 1. If you had 3 ones and borrow, you now have 13 ones."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_sub_003",
+      "title": "Subtraction Word Problems and Relationships",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Subtraction answers three types of questions: (1) 'How many are left?' (take away), (2) 'How many more?' (comparison), (3) 'How many are needed?' (finding missing part). Key fact: addition and subtraction are inverse operations — if 34 + 48 = 82, then 82 − 48 = 34 and 82 − 34 = 48. This relationship is the most useful number relationship to master.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's national cricket team needs 67 runs to win. They have 29 runs. Runs needed: 67 − 29 = 38. This is a 'how many needed' subtraction. If instead the other team scored 67 and India scored 29, the difference is also 67 − 29 = 38. Same calculation, two different real-world situations — recognising which operation to use is the hardest skill in word problems.",
+          "key_concept": "The same subtraction equation can model 'take away', 'find the gap', or 'find what's missing' — context determines the question type"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Given: 56 + 34 = 90. Without calculating, write 2 related subtraction facts. Then check them. Now given 43 − 27 = 16, write the addition check. This 'fact family' practice builds the inverse relationship into long-term memory.",
+          "key_concept": "A fact family (3 numbers that form 2 additions and 2 subtractions) reveals the relationship between addition and subtraction"
+        }
+      ],
+      "learning_objectives": [
+        "Identify whether a word problem requires 'take away', 'compare', or 'find missing part' subtraction",
+        "Use the inverse relationship: given a + b = c, derive c − a and c − b",
+        "Write all 4 facts in a fact family (2 additions + 2 subtractions)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Reena has 75 stickers. She gives away some and has 48 left. How many did she give away? A) 123 B) 27 C) 37 D) 17",
+          "answer": "B) 27",
+          "explanation": "75 − ___ = 48. Or: 75 − 48 = 27. This is 'find the missing part' subtraction. Check: 48 + 27 = 75. ✓"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Fact family: 25 + 43 = 68. Two subtraction facts: 68 − 43 = ___ and 68 − ___ = 43.",
+          "answer": "68 − 43 = 25; 68 − 25 = 43",
+          "explanation": "Addition and subtraction are inverses. If you know the whole (68) and one part (43 or 25), subtract to find the other part."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Vikram scored 83 in Maths and 69 in Science. How many more marks did he score in Maths? Which type of subtraction is this — take away, compare, or find missing part?",
+          "answer": "83 − 69 = 14 more marks in Maths. Type: COMPARE — we are finding the difference between two amounts.",
+          "explanation": "'How many more' always means compare-subtraction. The answer tells the gap between the two scores."
+        }
+      ],
+      "vocabulary": [
+        {"word": "inverse operations", "meaning": "operations that undo each other — addition and subtraction are inverses; multiplication and division are inverses"},
+        {"word": "fact family", "meaning": "a set of 4 related facts using the same 3 numbers — e.g., 4+5=9, 5+4=9, 9−5=4, 9−4=5"},
+        {"word": "difference", "meaning": "the result of subtraction — how much larger one number is than another"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "'How many more?' is an addition question — because 'more' sounds like adding.",
+          "correct": "'How many more' compares two quantities and requires subtraction. 'More' in word problems often signals subtraction (finding the gap), not addition."
+        }
+      ]
+    }
+  ]
+}

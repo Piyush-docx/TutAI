@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Travel and Transport",
+    "chapter_number": 9,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_tt_001",
+      "title": "Means of Transport",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "We use different vehicles and ways to travel from one place to another. These are called means of transport. They include vehicles on land (car, bus, train, bicycle, auto), on water (boat, ship, ferry), and in the air (aeroplane, helicopter). Different means of transport are used depending on the distance and where we need to go.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Ravi takes a bus to school. His uncle travels to Mumbai by train. His aunt flies to London by aeroplane. Fishermen use boats on the river. Each person chose the best transport for their journey.",
+          "key_concept": "We choose transport based on distance, destination, and what is available"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sort these into three groups — Land, Water, Air: Bus, Boat, Aeroplane, Train, Ship, Car, Helicopter, Bicycle, Ferry. Then count each group. Which group has the most vehicles?",
+          "key_concept": "Classifying transport by land, water, and air builds systematic thinking"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 3 means of transport for land, water, and air",
+        "Classify vehicles by where they travel",
+        "Understand why different transport is used for different journeys"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these travels in the air? A) Train B) Ship C) Aeroplane D) Bus",
+          "answer": "C) Aeroplane",
+          "explanation": "Aeroplanes travel through the air. Trains and buses travel on land. Ships travel on water."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A ___ travels on water and carries people or goods across rivers and seas.",
+          "answer": "boat / ship / ferry",
+          "explanation": "Boats, ships, and ferries are all water transport — they move on rivers, lakes, or seas."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If you wanted to travel from one city to another quickly, which would be faster — a train or a bicycle? Why?",
+          "answer": "A train — it is much faster than a bicycle and can cover long distances in a few hours.",
+          "explanation": "Trains are powered engines that can travel hundreds of kilometres quickly. A bicycle relies on human effort and is much slower."
+        }
+      ],
+      "vocabulary": [
+        {"word": "transport", "meaning": "ways of moving people or goods from one place to another"},
+        {"word": "vehicle", "meaning": "a machine used for carrying people or goods — like a car, bus, or boat"},
+        {"word": "journey", "meaning": "the act of travelling from one place to another"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Aeroplanes are the best transport for all travel.",
+          "correct": "Each transport suits different situations. For short distances, walking or cycling is best. For overseas travel, aeroplanes are needed. For goods in bulk, trains and ships are often used."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_tt_002",
+      "title": "Old and New Ways of Travelling",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Long ago, people travelled by walking, riding animals (horses, camels, elephants), or using bullock carts and boats. Today we have cars, trains, aeroplanes, and ships. New transport is faster and can carry more people. Old transport was slower but did not cause pollution.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Our grandparents walked long distances or rode in bullock carts. Today, the same journey takes minutes by car. In deserts, camels were called 'ships of the desert' because they carried goods across the sand. Now trucks do the same job much faster.",
+          "key_concept": "Transport has changed over time from animal-powered to engine-powered — becoming faster but also causing more pollution"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a chart with two columns: Old Transport and New Transport. Fill in 3 examples each. Then answer: What is the main difference between old and new transport? (Speed? Fuel? Pollution?)",
+          "key_concept": "Comparing old and new transport reveals how technology has changed travel"
+        }
+      ],
+      "learning_objectives": [
+        "Name 2 old means of transport and 2 new means",
+        "Compare old and new transport in terms of speed and fuel",
+        "Understand that modern transport can cause air pollution"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is an old (traditional) means of transport? A) Aeroplane B) Car C) Bullock cart D) Train",
+          "answer": "C) Bullock cart",
+          "explanation": "Bullock carts were used for hundreds of years before engines were invented. Aeroplanes, cars, and trains are modern."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A camel is called the 'ship of the desert' because it was used to ___ goods across sandy deserts.",
+          "answer": "carry / transport",
+          "explanation": "Camels can travel long distances across deserts without water — they were the main transport in desert regions."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Give one advantage of modern transport and one disadvantage compared to old transport.",
+          "answer": "Advantage: much faster and can carry more people/goods. Disadvantage: burns fuel and causes air pollution.",
+          "explanation": "Modern engines use petrol or diesel which releases smoke and pollutants. Old animal transport produced no exhaust."
+        }
+      ],
+      "vocabulary": [
+        {"word": "traditional", "meaning": "something that has been done the same way for a long time in the past"},
+        {"word": "pollution", "meaning": "harmful substances (like smoke or chemicals) that damage the air, water, or land"},
+        {"word": "engine", "meaning": "a machine that uses fuel (petrol, diesel, electricity) to produce power for a vehicle"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Old transport was always worse than new transport.",
+          "correct": "Old transport like walking, cycling, or using animals caused no pollution and was healthy. New transport is faster but comes with environmental costs."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_tt_003",
+      "title": "Road Safety Rules",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Roads are shared by pedestrians (people walking), cyclists, and vehicles. To stay safe on roads, we must follow traffic rules. Traffic lights control the flow of vehicles: Red means stop, Yellow means get ready, Green means go. We must use zebra crossings, walk on footpaths, wear seatbelts, and never play on roads.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Raj and his mother are crossing the road. They go to the zebra crossing and wait for the green light (or for cars to stop). They look left, look right, look left again, and then cross quickly. This simple habit prevents accidents every single day.",
+          "key_concept": "Traffic lights and zebra crossings are tools to make roads safe for everyone"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a set of traffic lights. Colour them correctly: Red at top, Yellow in middle, Green at bottom. Write what each colour means below your drawing. Then draw a stick figure crossing at a zebra crossing when the green signal is on.",
+          "key_concept": "Drawing and colouring traffic lights reinforces the stop-wait-go sequence"
+        }
+      ],
+      "learning_objectives": [
+        "State what each colour of a traffic light means",
+        "Know the importance of zebra crossings and footpaths",
+        "List at least 3 road safety rules"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What does a RED traffic light mean? A) Go fast B) Slow down C) Stop D) Turn left",
+          "answer": "C) Stop",
+          "explanation": "Red means stop — all vehicles must stop at a red light to allow cross traffic and pedestrians to move safely."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Pedestrians should cross the road only at a ___ crossing.",
+          "answer": "zebra",
+          "explanation": "A zebra crossing (white stripes on the road) is a designated safe place for people to cross the road."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your friend wants to cross the road by running between cars because the zebra crossing is far away. What would you tell them?",
+          "answer": "Tell them it is dangerous. Always use the zebra crossing and wait for the correct signal — a few extra steps are worth your safety.",
+          "explanation": "Running between cars is extremely dangerous. Drivers may not see you. The zebra crossing gives you a safe, visible place to cross."
+        }
+      ],
+      "vocabulary": [
+        {"word": "traffic light", "meaning": "a set of coloured lights (red, yellow, green) that control the flow of vehicles on roads"},
+        {"word": "zebra crossing", "meaning": "a striped area on the road where pedestrians have the right to cross safely"},
+        {"word": "pedestrian", "meaning": "a person who is walking on a road or pavement"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Traffic rules are only for drivers.",
+          "correct": "Traffic rules apply to everyone — drivers, cyclists, and pedestrians. Rules like using zebra crossings and not playing on roads are for people walking too."
+        }
+      ]
+    }
+  ]
+}

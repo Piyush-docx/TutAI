@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Our Neighbourhood and Community",
+    "chapter_number": 7,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_onc_001",
+      "title": "Community Helpers and Their Roles",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A community is a group of people living in the same area who depend on each other. Community helpers are people whose jobs serve the whole community — doctors, nurses, teachers, police officers, firefighters, farmers, engineers, garbage collectors, postal workers, and bus drivers. Each role is essential — if any one group stopped working, the community would suffer. All work is equally important and deserving of respect.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "During the 2020 pandemic, India saw which workers were truly essential: doctors and nurses treated patients, farmers grew food, truck drivers delivered it, garbage collectors kept streets safe, police maintained order, teachers shifted to online classes. Office workers could work from home — but essential workers could not. The community survived because these helpers kept going.",
+          "key_concept": "Society depends on many invisible helpers whose work we take for granted — every job matters"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Interview a community helper — a shopkeeper, auto driver, nurse, or postman. Ask: What do you do? What is the hardest part of your job? What do you like most? Write 5 things you learned. Share with the class. How did this change how you see their work?",
+          "key_concept": "First-hand interviews build empathy and break stereotypes about which jobs are 'important'"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 10 community helpers and describe each one's job",
+        "Explain why seemingly ordinary jobs (garbage collection, farming) are essential",
+        "Show appreciation for community helpers through respectful behaviour"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which community helper protects people from fires and rescues people from buildings? A) Doctor B) Firefighter C) Postman D) Farmer",
+          "answer": "B) Firefighter",
+          "explanation": "Firefighters battle fires, rescue trapped people, and respond to disasters. Their work requires physical courage and specialised training."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Garbage collectors keep our streets ___ and prevent the spread of diseases by removing waste regularly.",
+          "answer": "clean / hygienic",
+          "explanation": "Uncollected garbage breeds bacteria, flies, and rodents that spread diseases. Garbage collectors perform one of the most essential public health services."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If garbage collectors went on strike for one week, what would happen to your neighbourhood? List 3 consequences.",
+          "answer": "Streets would overflow with rubbish. Flies, rats, and mosquitoes would increase. Diseases like cholera, malaria, and dengue could spread. Foul smell would make outdoor life unbearable. The consequences would be far worse than if many office workers stopped working.",
+          "explanation": "This thought experiment reveals which jobs are truly essential — not those with the highest salaries, but those whose absence immediately harms community health."
+        }
+      ],
+      "vocabulary": [
+        {"word": "community", "meaning": "a group of people who live in the same area and interact with each other"},
+        {"word": "essential worker", "meaning": "a person whose job is critical for society to function — like doctors, farmers, and garbage collectors"},
+        {"word": "respite", "meaning": "a short break or rest from difficult work"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Jobs that pay more money are more important to the community.",
+          "correct": "Importance to the community has nothing to do with salary. Farmers, garbage collectors, and nurses are among the most essential people in society — often paid less than their actual contribution is worth."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_onc_002",
+      "title": "Public Places and Their Rules",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Public places belong to everyone in the community — parks, hospitals, schools, libraries, markets, bus stops, and roads. Because they are shared, everyone must follow rules to keep them safe, clean, and accessible. Rules include: do not litter, stand in queues, no smoking, maintain silence in hospitals and libraries, follow traffic signals, do not damage public property. Following rules is how we show respect for the community.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Singapore is famous for having one of the cleanest public spaces in the world — because people take public cleanliness rules very seriously (including fines for littering). India's railways improved dramatically after campaigns asking passengers not to litter. The same railway stations that were once dirty are now cleaner — because behaviour, not just infrastructure, changed.",
+          "key_concept": "Public spaces are as clean as the behaviour of the people who use them — rules only work when everyone follows them"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Visit a public place near school (park, bus stop, market). Observe: Is it clean? Do people follow rules? What rules are broken most? List 3 improvements you would suggest if you were the manager of that public place. Present your ideas to class.",
+          "key_concept": "Observing and analysing a real public space builds civic thinking and agency"
+        }
+      ],
+      "learning_objectives": [
+        "Name 6 public places and explain the specific rules for each",
+        "Understand why rules in public spaces exist — to protect everyone's rights",
+        "Identify 2 behaviours that make public spaces worse and 2 that make them better"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which behaviour is correct in a hospital? A) Talking loudly on the phone B) Running in corridors C) Maintaining silence and respecting patient privacy D) Eating food in the wards",
+          "answer": "C) Maintaining silence and respecting patient privacy",
+          "explanation": "Hospitals are places of healing — noise disturbs sick patients. Silence helps recovery and shows respect for others' need for rest."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Standing in a ___ at bus stops and ticket counters ensures fairness so everyone gets served in turn.",
+          "answer": "queue / line",
+          "explanation": "Queues are a system of orderly waiting — they prevent pushing, ensure fairness, and make public services work smoothly for everyone."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your friend throws a plastic bag in a park because 'everyone does it'. What would you say to them and how would you help change their behaviour?",
+          "answer": "Explain that 'everyone does it' makes the problem worse — it is each person's choice. Littering in parks attracts mosquitoes, harms animals, and makes the park ugly for everyone. Offer to find a dustbin together and make it a habit.",
+          "explanation": "The 'everyone does it' excuse is a logical fallacy — negative behaviours do not become acceptable because they are common. Change starts with one person choosing differently."
+        }
+      ],
+      "vocabulary": [
+        {"word": "public property", "meaning": "places and things owned by the government and used by all citizens — like roads, parks, and schools"},
+        {"word": "civic responsibility", "meaning": "the duty of every citizen to behave in ways that keep the community clean, safe, and fair"},
+        {"word": "queue", "meaning": "a line of people waiting their turn — an orderly system to ensure fairness"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Public places are 'not mine' so I don't need to take care of them.",
+          "correct": "Public places belong to everyone — including you. You have both the right to use them and the responsibility to protect them. Damage to public property is damage to your own community."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_onc_003",
+      "title": "Maps — Understanding Our Neighbourhood",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A map is a drawing that shows a place from above (bird's eye view). Maps use symbols to show roads, buildings, rivers, and landmarks. A simple neighbourhood map shows streets, important buildings (school, hospital, market, park), and directions (North, South, East, West). Maps help us find our way, understand the layout of a place, and communicate locations to others.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When someone asks 'How do I get to the post office?', you mentally picture a map — turn left at the temple, go straight past the school, then right at the market. That mental picture IS a map. Google Maps on phones is just a very detailed computer version of the same idea — showing places from above with routes between them.",
+          "key_concept": "Maps are visual tools for understanding space — we use mental maps every day without realising it"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a map of your route from home to school. Mark: your home, 3 landmarks you pass, and your school. Add a North arrow (assume the direction your school is from home). Show it to a classmate — can they understand your route from your map alone?",
+          "key_concept": "Drawing a personal map tests spatial awareness and map-making skills"
+        }
+      ],
+      "learning_objectives": [
+        "Read a simple neighbourhood map with symbols",
+        "Draw a basic map of the area from home to school",
+        "Use the 4 cardinal directions (N, S, E, W) on a map"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A map shows a place as seen from: A) The ground level B) Underground C) Above — a bird's eye view D) The side",
+          "answer": "C) Above — a bird's eye view",
+          "explanation": "Maps show a top-down view (as if you were a bird flying overhead). This view allows you to see the layout of roads, buildings, and features all at once."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The four main directions on a map are North, South, ___, and West.",
+          "answer": "East",
+          "explanation": "N-S-E-W are the four cardinal directions. A common mnemonic: Never Eat Shredded Wheat (North, East, South, West going clockwise)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your new classmate does not know how to get from school to the nearest hospital. Draw a simple map showing the route and describe 3 landmarks they will pass.",
+          "answer": "Open-ended — student draws a simple map with school, hospital, 3 landmarks, road names or arrows, and a direction indicator. Assessment: Is the route logical? Are 3 landmarks clearly marked?",
+          "explanation": "Creating a directional map for another person requires understanding space, sequence, and clear communication — all higher-order skills for a 7-year-old."
+        }
+      ],
+      "vocabulary": [
+        {"word": "map", "meaning": "a flat drawing showing a place from above, using symbols to represent real features"},
+        {"word": "symbol", "meaning": "a simple picture or sign used on a map to represent something — like a cross for a hospital"},
+        {"word": "cardinal directions", "meaning": "the four main compass directions: North, South, East, and West"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Maps must always be drawn to scale with exact measurements.",
+          "correct": "Simple sketch maps do not need to be perfectly to scale — they just need to show the correct relative positions and landmarks clearly enough to navigate."
+        }
+      ]
+    }
+  ]
+}

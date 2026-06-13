@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Data Handling",
+    "chapter_number": 9,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_dh_001",
+      "title": "Collecting and Organising Data",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Data means information we collect. To organise data: (1) observe or ask questions, (2) record answers using tally marks (IIII = 4, then a cross = 5), (3) count the tallies. A tally chart organises raw data into categories. Organised data is easier to understand and compare than a random list.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's National Sample Survey (NSS) visits millions of households to collect data about income, food, and education. Without organised data, the government cannot know which villages need schools or which states need more hospitals. During COVID-19, tally charts of daily infections guided decisions about lockdowns. Data collection saved lives by showing exactly where the problem was concentrated.",
+          "key_concept": "Data collection is how societies make decisions — governments, doctors, and scientists all use it to find patterns that are invisible in raw information"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Survey your class: 'What is your favourite fruit?' (options: mango, banana, apple, guava). Each student votes once. Use tally marks to record. Count tallies. Which fruit is most popular? Least popular? How many students voted in total?",
+          "key_concept": "A real class survey produces real data that students are personally invested in — making data collection engaging and personally meaningful"
+        }
+      ],
+      "learning_objectives": [
+        "Use tally marks correctly (including the 5th mark as a cross)",
+        "Collect data from a simple survey and record in a tally chart",
+        "Draw conclusions from a tally chart (most popular, least popular, total)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you write the number 7 in tally marks? A) IIIIIII B) IIII II C) |||||| I D) IIII + II",
+          "answer": "B) IIII II",
+          "explanation": "Tally marks group in fives: draw 4 vertical lines then a diagonal cross for the 5th. For 7: one group of 5 (IIII crossed) plus 2 more = IIII II."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In a fruit survey: Mango IIII I, Banana IIII IIII, Apple III, Guava II. Total students = ___. Most popular fruit = ___.",
+          "answer": "Total = 6+9+3+2 = 20; Most popular = Banana (9)",
+          "explanation": "Mango: 6, Banana: 9, Apple: 3, Guava: 2. Total: 20. Banana has the most tallies."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A teacher records how students come to school: Walk IIII IIII II, Bus IIII III, Car IIII, Cycle IIII I. How many students come by walk vs all other methods combined? Is walking the most common?",
+          "answer": "Walk: 12. Others: 8+5+6 = 19. Walking (12) is LESS than all others combined (19). Most common single method: walking, but all others combined > walking.",
+          "explanation": "Walk 12 vs others 19. Walking is the single most popular individual method — but majority of students do NOT walk."
+        }
+      ],
+      "vocabulary": [
+        {"word": "data", "meaning": "information that is collected, often as numbers, for analysis"},
+        {"word": "tally marks", "meaning": "marks used to count items — 4 vertical lines with a 5th diagonal cross through them = 5"},
+        {"word": "survey", "meaning": "a method of collecting information by asking questions to a group of people"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You should put all tallies in one row without grouping by fives.",
+          "correct": "Tally marks MUST be grouped in fives. Ungrouped tallies are hard to count quickly. The grouped-by-five system means you can count groups (5, 10, 15...) and add the remainder."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_dh_002",
+      "title": "Pictographs — Reading and Drawing",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A pictograph uses pictures (symbols) to represent data. Each picture represents a fixed number. Example: each star = 2 books. If the library row shows 4 stars, the library has 8 books. A pictograph has: a title, category labels, symbols, and a key (what each symbol represents). When reading a pictograph, always check the key first.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's National Achievement Survey reports are full of pictographs showing how students perform across states. A weather website uses pictographs — sun symbols for sunny days, cloud symbols for cloudy days. Newspapers use pictographs to show election results without overwhelming readers with numbers. Pictographs are visual communication designed to make data accessible to everyone, including people with limited numeracy.",
+          "key_concept": "Pictographs are designed for accessibility — they let people understand data without being comfortable with tables of numbers"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a pictograph for the fruit survey from the previous lesson (mango, banana, apple, guava). Choose a key (each smiley = 2 students or 1 student). Draw the correct number of symbols for each fruit. Add a title and key. Test: can a classmate read your pictograph and correctly state the most popular fruit?",
+          "key_concept": "Drawing a pictograph (not just reading one) forces students to understand the key, scale, and layout actively"
+        }
+      ],
+      "learning_objectives": [
+        "Read a pictograph and answer questions about it",
+        "Draw a simple pictograph for given data",
+        "Understand the role of the key (scale) in a pictograph"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In a pictograph, each apple symbol = 5 students. Class A has 3 apples. How many students like apples in Class A? A) 3 B) 8 C) 15 D) 50",
+          "answer": "C) 15",
+          "explanation": "Each symbol = 5 students. 3 symbols × 5 = 15 students. Always multiply symbols by the key value."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A pictograph of books read: each book symbol = 4 books. Priya has 5 symbols. She read ___ books. Rohan has 3 symbols. Together they read ___ books.",
+          "answer": "20 books; 32 books",
+          "explanation": "Priya: 5 × 4 = 20. Rohan: 3 × 4 = 12. Together: 20 + 12 = 32."
+        },
+        {
+          "type": "problem_solving",
+          "question": "You want to make a pictograph of rainfall data: Jan=10mm, Feb=5mm, Mar=20mm, Apr=15mm. If each raindrop = 5mm, how many raindrops will you draw for each month?",
+          "answer": "Jan: 10÷5=2 drops. Feb: 5÷5=1 drop. Mar: 20÷5=4 drops. Apr: 15÷5=3 drops.",
+          "explanation": "Divide actual value by key value to get number of symbols. This is the reverse of reading (where you multiply)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "pictograph", "meaning": "a chart that uses symbols or pictures to represent data"},
+        {"word": "key (scale)", "meaning": "the part of a pictograph that tells what each symbol represents — e.g., each apple = 5 students"},
+        {"word": "symbol", "meaning": "a small picture used to represent data in a pictograph"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Each picture in a pictograph always represents exactly 1 thing.",
+          "correct": "Each picture represents whatever value is stated in the KEY — it could be 1, 2, 5, or any number. Always check the key before reading the pictograph."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_dh_003",
+      "title": "Bar Graphs — Reading and Interpreting",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "A bar graph uses rectangular bars to show data. The length of each bar represents the value. The x-axis (horizontal) shows categories; the y-axis (vertical) shows values/numbers. A taller bar = a larger value. To read: find the top of the bar and read across to the number on the y-axis. Bar graphs make comparing categories very fast — you can see the tallest and shortest bars at a glance.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The Census of India (done every 10 years) produces bar graphs comparing population across states. Maharashtra, Uttar Pradesh, and Bihar are the three most populous states — instantly visible when you see the heights of their bars in a population bar graph. Hospital patient records are shown in bar graphs to see which disease peaks in which month. Data that would take minutes to read in a table takes seconds to understand in a bar graph.",
+          "key_concept": "Bar graphs encode 'which is more/less' visually — the human eye instantly compares heights without reading numbers"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Using the class survey data (fruits), draw a bar graph on squared paper. X-axis: fruit names. Y-axis: number of students (0 to max count). Draw a bar for each fruit. Colour each bar differently. Title: 'Favourite Fruits of Class 2A'. Answer: Which bar is tallest? Shortest? What is the difference between the tallest and shortest?",
+          "key_concept": "Drawing a bar graph from survey data completes the full data cycle: collect → tally → organise → visualise → interpret"
+        }
+      ],
+      "learning_objectives": [
+        "Read a bar graph and answer questions about values and comparisons",
+        "Draw a simple bar graph on squared paper with correct labels",
+        "Interpret 'difference' between two bars as a subtraction problem"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In a bar graph, the bar for 'Football' reaches 8 on the y-axis. The bar for 'Cricket' reaches 14. How many more students like cricket than football? A) 6 B) 14 C) 8 D) 22",
+          "answer": "A) 6",
+          "explanation": "Difference = 14 − 8 = 6. 'How many more' always means subtraction — find the gap between the two bars."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A bar graph shows: Mango=10, Banana=15, Apple=8, Guava=7. Total students = ___. Most popular = ___. Least popular = ___.",
+          "answer": "Total = 40; Most popular = Banana (15); Least popular = Guava (7)",
+          "explanation": "Add all values: 10+15+8+7 = 40. Highest bar = Banana. Lowest bar = Guava."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A bar graph shows books read in 4 weeks: Week 1=5, Week 2=8, Week 3=3, Week 4=7. In which week were fewest books read? What is the total for all 4 weeks? Is the reading trend improving?",
+          "answer": "Fewest: Week 3 (3 books). Total: 5+8+3+7 = 23 books. Trend: not clearly improving — Week 2 was best (8), Week 3 dropped sharply (3), Week 4 recovered (7).",
+          "explanation": "Reading bar graphs requires both reading individual values AND looking at the overall pattern — trend analysis is a higher-order skill."
+        }
+      ],
+      "vocabulary": [
+        {"word": "bar graph", "meaning": "a chart using rectangular bars to show data — bar height represents the value"},
+        {"word": "x-axis", "meaning": "the horizontal axis in a graph — usually shows categories or time"},
+        {"word": "y-axis", "meaning": "the vertical axis in a graph — usually shows numerical values"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A bar graph and a pictograph show different data.",
+          "correct": "A bar graph and a pictograph can show the SAME data — they are just different ways to display it. A bar graph is more precise; a pictograph is more visual. Choose based on your audience and purpose."
+        }
+      ]
+    }
+  ]
+}

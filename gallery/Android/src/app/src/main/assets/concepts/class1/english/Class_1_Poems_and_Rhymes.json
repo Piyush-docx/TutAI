@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "English",
+    "chapter": "Poems and Rhymes",
+    "chapter_number": 3,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "english_class1_pr_001",
+      "title": "What is a Rhyme?",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Rhyming words end with the same sound. When two words sound the same at the end, they rhyme. For example, 'cat' and 'hat' rhyme because they both end in /at/. Rhymes make poems fun to say and easy to remember.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "'Rain, rain, go away, come again another day.' Rain and day do not rhyme, but 'rain' and 'again' share a sound. In 'Baa baa black sheep, have you any wool? Yes sir, yes sir, three bags full' — wool and full rhyme!",
+          "key_concept": "Rhyming words share the same ending sound"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Say 'cat'. Now think: what rhymes with cat? Bat! Mat! Rat! Hat! They all end with /at/. Clap when you hear a rhyme: 'The big fat cat sat on a mat.' You clapped for cat, fat, sat, mat!",
+          "key_concept": "Finding rhymes means listening for the same ending sound"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that rhyming words share the same ending sound",
+        "Identify rhyming pairs from a list of words",
+        "Find words that rhyme with a given word"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word rhymes with 'dog'? A) Cat B) Log C) Sun",
+          "answer": "B) Log",
+          "explanation": "Dog ends in /og/. Log also ends in /og/. They rhyme!"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Bell rhymes with ___. (well / bell / ball)",
+          "answer": "well",
+          "explanation": "Bell ends in /ell/. Well also ends in /ell/ — they rhyme. Ball ends in /all/ — it does not rhyme."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Find two words from this list that rhyme: moon, star, spoon, car.",
+          "answer": "moon and spoon (both end in /oon/); star and car (both end in /ar/)",
+          "explanation": "Moon-spoon share /oon/. Star-car share /ar/. Both are rhyming pairs."
+        }
+      ],
+      "vocabulary": [
+        {"word": "rhyme", "meaning": "when two words end with the same sound, like cat and hat"},
+        {"word": "poem", "meaning": "a piece of writing that uses rhythm, rhyme, and careful word choices"},
+        {"word": "rhythm", "meaning": "the beat or pattern of sounds in a poem or song"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Rhyming words must be spelled the same at the end.",
+          "correct": "Rhyming is about sound, not spelling. 'Bear' and 'there' rhyme even though they are spelled differently."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_pr_002",
+      "title": "Reading a Simple Poem Aloud",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "A poem is meant to be read aloud. When we read a poem, we use rhythm — a beat — and we speak clearly so others can enjoy it. We read poems with expression, making our voice go up and down to match the feeling of the words.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "'Twinkle twinkle little star, how I wonder what you are.' Read this like a song. Your voice goes up on 'star' and down on 'are'. The rhythm (da-DUM-da-DUM) is what makes it sound beautiful.",
+          "key_concept": "Reading poems aloud means using rhythm and expression"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Tap your desk with your finger as you say the poem 'Jack and Jill went up the hill'. Tap on each beat: JACK and JILL went UP the HILL. The taps are the rhythm. Reading with rhythm makes poems come alive.",
+          "key_concept": "Tapping helps find the rhythm in a poem"
+        }
+      ],
+      "learning_objectives": [
+        "Read a short poem aloud clearly and with expression",
+        "Follow the rhythm of a poem by tapping or clapping",
+        "Understand that poems are meant to be heard, not just read silently"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Why do we read poems aloud? A) Because they are too hard to read quietly B) Because rhythm and sound make poems beautiful C) Because teachers tell us to",
+          "answer": "B) Because rhythm and sound make poems beautiful",
+          "explanation": "Poems are written to be heard. Their rhythm, rhyme, and music come alive when spoken aloud."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Reading a poem with feeling and a rising/falling voice is called reading with ___.",
+          "answer": "expression",
+          "explanation": "Expression means using your voice to show the feeling of the words — happy, sad, surprised."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Read 'Humpty Dumpty sat on a wall' aloud and clap on the beats. How many claps in the first line?",
+          "answer": "8 beats — HUM-pty DUM-pty SAT on a WALL",
+          "explanation": "Each syllable gets a beat: HUM(1)-pty(2) DUM(3)-pty(4) SAT(5) on(6) a(7) WALL(8)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "aloud", "meaning": "saying words so others can hear — not silently in your head"},
+        {"word": "expression", "meaning": "using your voice to show feelings when you speak or read"},
+        {"word": "beat", "meaning": "the regular rhythm you feel and tap in music or poetry"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Reading faster is better for poems.",
+          "correct": "Poems should be read at a steady, rhythmic pace — not too fast. Speed breaks the rhythm and loses the meaning."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_pr_003",
+      "title": "Understanding a Poem — Its Meaning",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Poems use beautiful and sometimes unusual words to describe things. To understand a poem, we listen to the words and think about the picture they create in our mind. A good poem makes us see, feel, or imagine something.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In the poem 'Rain on the Green Grass', the rain falls on grass, rooftops, and umbrellas. Close your eyes — can you see the rain falling? The poem paints a picture with words instead of paint.",
+          "key_concept": "Poems paint pictures in our imagination using words"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "After reading a short poem, ask: What is the poem about? What picture do I see? How does it make me feel — happy, peaceful, excited? Answering these three questions means you understood the poem.",
+          "key_concept": "Understanding a poem means finding its topic, picture, and feeling"
+        }
+      ],
+      "learning_objectives": [
+        "Say what a short poem is about in one sentence",
+        "Describe the picture or scene a poem creates",
+        "Share how a poem makes them feel"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A poem says 'The sun is bright, the sky is blue, I love the morning fresh and new.' What is this poem about? A) Night B) A beautiful morning C) Rain",
+          "answer": "B) A beautiful morning",
+          "explanation": "The words 'sun', 'sky', and 'morning' tell us the poem is about a beautiful morning."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In a poem, words like 'bright', 'shiny', and 'glowing' create a picture of ___ in our mind.",
+          "answer": "light / something bright",
+          "explanation": "These words all describe light or brightness, so the poem is painting a bright, shiny scene."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Read: 'Little drops of water, little grains of sand, make the mighty ocean and the pleasant land.' What two small things are mentioned?",
+          "answer": "Drops of water and grains of sand",
+          "explanation": "The poem talks about very small things — drops and grains — that together make something big."
+        }
+      ],
+      "vocabulary": [
+        {"word": "meaning", "meaning": "what something is trying to say or show"},
+        {"word": "imagine", "meaning": "to create a picture in your mind without actually seeing it"},
+        {"word": "describe", "meaning": "to tell what something looks, sounds, or feels like"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "If I don't understand every word, I don't understand the poem.",
+          "correct": "You can understand the feeling and main idea of a poem even if you don't know every word. Context and pictures help."
+        }
+      ]
+    }
+  ]
+}

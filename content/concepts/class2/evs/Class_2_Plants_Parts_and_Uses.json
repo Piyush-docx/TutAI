@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Plants — Parts and Uses",
+    "chapter_number": 2,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_ppu_001",
+      "title": "Parts of a Plant and Their Functions",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Every plant has six main parts — roots, stem, leaves, flowers, fruits, and seeds. Roots anchor the plant and absorb water and minerals from the soil. The stem carries water and food between roots and leaves. Leaves make food using sunlight (photosynthesis). Flowers attract insects for pollination. Fruits protect seeds. Seeds grow into new plants.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look at a mango tree: the roots are underground gripping the soil; the thick trunk (stem) carries water up; the broad green leaves trap sunlight all day; white flowers bloom in spring attracting bees; raw green mangoes (fruits) develop; inside each mango is a large seed. Every part has one job — and all jobs are essential.",
+          "key_concept": "Each part of a plant has a specific function that keeps the plant alive and reproducing"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Collect a small plant (or draw one). Label all 6 parts. Next to each label write its job: roots = anchor + absorb, stem = transport, leaves = make food, flowers = attract pollinators, fruits = protect seeds, seeds = grow into new plants.",
+          "key_concept": "Labelling plant parts with their functions cements the structure-function link"
+        }
+      ],
+      "learning_objectives": [
+        "Name all 6 parts of a plant and describe each part's function",
+        "Explain photosynthesis in simple terms — leaves use sunlight and water to make food",
+        "Understand why roots are as important as leaves even though they are hidden"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which part of the plant carries water from the roots up to the leaves? A) Flower B) Fruit C) Stem D) Seed",
+          "answer": "C) Stem",
+          "explanation": "The stem acts like a pipeline — it transports water and minerals absorbed by roots up to the leaves and other parts."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Leaves make food for the plant using sunlight, water, and air — this process is called ___.",
+          "answer": "photosynthesis",
+          "explanation": "Photosynthesis is the process where leaves use sunlight energy to convert water and carbon dioxide into food (sugar) for the plant."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If a plant's roots are damaged and cannot absorb water, what will happen to the leaves? Explain the connection.",
+          "answer": "The leaves will wilt and dry up. Roots absorb water and send it through the stem to the leaves. Without water, leaves cannot make food or survive.",
+          "explanation": "All plant parts are interdependent — damage to one part affects all others. This is why the root system is vital even though it is underground."
+        }
+      ],
+      "vocabulary": [
+        {"word": "photosynthesis", "meaning": "the process by which green leaves use sunlight, water, and carbon dioxide to make food for the plant"},
+        {"word": "absorb", "meaning": "to take in or soak up — roots absorb water from the soil"},
+        {"word": "pollination", "meaning": "the transfer of pollen from one flower to another, allowing plants to make seeds"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Roots are the least important part of a plant because we cannot see them.",
+          "correct": "Roots are essential — they anchor the plant so it does not fall over, and they absorb all the water and minerals the plant needs to survive."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ppu_002",
+      "title": "Plants We Eat — Which Part Do We Eat?",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "We eat different parts of different plants. We eat roots (carrot, radish, beetroot), stems (sugarcane, potato), leaves (spinach, cabbage, curry leaves), flowers (cauliflower, broccoli), fruits (mango, tomato, brinjal), and seeds (rice, wheat, peas, groundnut). Recognising which part we are eating connects our food to the plant it comes from.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "One meal can include food from every plant part: rice (seed) + dal (seed) + spinach curry (leaf) + carrot salad (root) + mango pickle (fruit). You are eating seeds, a leaf, a root, and a fruit in one sitting — plants feed us in many ways!",
+          "key_concept": "Different plant parts serve as food — one meal can contain roots, stems, leaves, flowers, fruits, and seeds"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sort these into the correct plant-part column: Rice, Spinach, Carrot, Mango, Cauliflower, Sugarcane, Potato, Peas. Columns: Root | Stem | Leaf | Flower | Fruit | Seed. Which column has the most items?",
+          "key_concept": "Sorting food by plant part builds classification and observation skills"
+        }
+      ],
+      "learning_objectives": [
+        "Match at least 2 foods to each plant part (root, stem, leaf, flower, fruit, seed)",
+        "Explain why potato is a stem (modified underground stem) not a root",
+        "Understand that fruits in botany include tomato and brinjal, not just sweet fruits"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which part of the plant do we eat when we eat spinach? A) Root B) Stem C) Leaf D) Fruit",
+          "answer": "C) Leaf",
+          "explanation": "Spinach leaves are the edible part. The broad flat leaves are harvested and cooked."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Rice and wheat are the ___ of their plants — they can grow into new plants if planted.",
+          "answer": "seeds",
+          "explanation": "Grains like rice and wheat are seeds. They store food for the embryo plant and can germinate if sown in soil."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A tomato is sweet and juicy. Is it a fruit or a vegetable? Explain using what you know about plant parts.",
+          "answer": "Botanically, tomato is a fruit — it develops from the flower and contains seeds inside. In cooking it is used as a vegetable, but scientifically it is a fruit.",
+          "explanation": "A fruit is any part of a plant that develops from the flower and contains seeds. Tomato, brinjal, and cucumber are all botanical fruits even though we cook them as vegetables."
+        }
+      ],
+      "vocabulary": [
+        {"word": "edible", "meaning": "safe and suitable to be eaten"},
+        {"word": "grain", "meaning": "the seed of a cereal plant like rice, wheat, or maize"},
+        {"word": "botanical fruit", "meaning": "any plant part that develops from the flower and contains seeds — includes tomato, cucumber, and brinjal"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Potato is a root because it grows underground.",
+          "correct": "Potato is a modified stem (called a tuber) that grows underground for food storage. Unlike roots, potatoes have 'eyes' which are buds that grow into new plants."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ppu_003",
+      "title": "Uses of Plants — Beyond Food",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Plants provide much more than food. They give us wood for furniture and houses, cotton and jute for clothes, medicines (like neem, tulsi, aloe vera), oxygen to breathe, paper from wood pulp, rubber from rubber trees, and shade. Plants also prevent soil erosion with their roots and help control floods. Without plants, life on Earth would be impossible.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In one morning, you use plants in dozens of ways without realising it: you sleep on a cotton mattress (cotton plant), eat a paper-wrapped paratha (wheat + paper from wood), brush teeth with a neem twig or paste, sit on a wooden chair (wood from trees), wear a cotton uniform, breathe oxygen (from all plants). Plants surround your entire life.",
+          "key_concept": "Plants support human life far beyond just providing food — they are the foundation of almost everything we use"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Walk around your classroom or home. List 10 things you see. Write whether each comes from a plant or not. Examples: paper = plant (wood pulp), pencil = plant (wood), cotton shirt = plant, plastic bottle = not plant. How many of the 10 come from plants?",
+          "key_concept": "Many everyday objects trace back to plants — observation reveals the hidden plant world around us"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 5 uses of plants beyond food",
+        "Name 3 medicinal plants and their common uses",
+        "Understand why planting more trees helps the environment"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which plant is commonly used as a medicine for coughs and colds in India? A) Rose B) Tulsi C) Cactus D) Grass",
+          "answer": "B) Tulsi",
+          "explanation": "Tulsi (holy basil) has antibacterial and anti-inflammatory properties. Tulsi tea or kadha is a traditional Indian remedy for colds."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Cotton comes from the ___ plant and is used to make clothes, thread, and cloth.",
+          "answer": "cotton",
+          "explanation": "Cotton fibres grow around the seeds of the cotton plant. These fibres are spun into thread and woven into fabric."
+        },
+        {
+          "type": "problem_solving",
+          "question": "If all the trees in a city were cut down, name three problems the city would face.",
+          "answer": "Any three: less oxygen / more air pollution, no shade (hotter city), soil erosion (floods and landslides), no wood for furniture/paper, birds and animals lose homes, less rainfall.",
+          "explanation": "Trees perform many ecosystem services simultaneously — cutting them creates cascading problems across air, water, soil, and wildlife."
+        }
+      ],
+      "vocabulary": [
+        {"word": "medicinal plant", "meaning": "a plant whose roots, leaves, bark, or seeds are used to treat illness — like neem, tulsi, or aloe vera"},
+        {"word": "oxygen", "meaning": "the gas that plants release during photosynthesis and that all animals (including humans) need to breathe"},
+        {"word": "soil erosion", "meaning": "the wearing away of topsoil by wind or rain — tree roots prevent this by holding the soil in place"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Plants only give us food.",
+          "correct": "Plants give us food, oxygen, medicine, wood, cotton, rubber, paper, and much more. Almost everything we use traces back to plants in some way."
+        }
+      ]
+    }
+  ]
+}

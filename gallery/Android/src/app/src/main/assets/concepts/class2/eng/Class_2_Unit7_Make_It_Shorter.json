@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 7 — Make It Shorter",
+    "chapter_number": 7,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u7_001",
+      "title": "Contractions — Making Words Shorter",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A contraction combines two words into one by replacing one or more letters with an apostrophe ('). Common contractions: I am → I'm, you are → you're, he is → he's, she is → she's, we are → we're, they are → they're, do not → don't, cannot → can't, will not → won't. The apostrophe shows where letters were removed.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Text messages and social media use contractions constantly: 'I'm coming', 'they're late', 'don't worry'. Formal writing (official letters, exam essays, news articles) avoids contractions and writes full forms: 'I am', 'they are', 'do not'. The rule: contractions = informal/conversational; full forms = formal/written. Knowing which to use shows social and linguistic awareness.",
+          "key_concept": "Contractions signal informal register — their presence (or absence) communicates how formal the writing is"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Register game: you receive two messages — one from a best friend ('I can't come today, don't wait for me') and one from your school principal ('I am unable to attend today. Please do not wait for me.'). Write both messages. Then reverse: rewrite the friend's message as a formal letter; rewrite the principal's message as a text. Discuss: which sounds odd when reversed, and why?",
+          "key_concept": "The same information communicated with vs without contractions creates completely different social registers — and the wrong one sounds strange"
+        }
+      ],
+      "learning_objectives": [
+        "Form contractions from 10 common word pairs using an apostrophe",
+        "Expand contractions back to full forms",
+        "Understand that contractions are appropriate in informal but not formal writing"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the contraction of 'will not'? A) willn't B) won't C) wil'not D) will'nt",
+          "answer": "B) won't",
+          "explanation": "'Will not' contracts irregularly to 'won't' — it is not simply 'will' + apostrophe + 'nt'. This is one of English's quirky irregular contractions."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Write the full form: I'm = ___ + ___. Don't = ___ + ___. They're = ___ + ___.",
+          "answer": "I + am; do + not; they + are",
+          "explanation": "The apostrophe replaces: 'I'm' removes the 'a' from 'am'; 'don't' removes the 'o' from 'not'; 'they're' removes the 'a' from 'are'."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rewrite formally (no contractions): 'I can't come today. I don't feel well. I'm sorry I won't see you. Please don't be upset.'",
+          "answer": "I cannot come today. I do not feel well. I am sorry I will not see you. Please do not be upset.",
+          "explanation": "Formal writing expands all contractions: can't→cannot, don't→do not, I'm→I am, won't→will not."
+        }
+      ],
+      "vocabulary": [
+        {"word": "contraction", "meaning": "a shortened form of two words joined by an apostrophe — I'm, can't, won't"},
+        {"word": "apostrophe", "meaning": "a punctuation mark (') used in contractions to show where letters have been removed"},
+        {"word": "register", "meaning": "the level of formality in language — formal (no contractions) vs informal (contractions used)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "An apostrophe in 'it's' always shows possession.",
+          "correct": "'It's' (with apostrophe) = it is or it has (contraction). 'Its' (no apostrophe) = belonging to it (possessive). 'The dog wagged its tail' — no apostrophe. 'It's a dog' = It is a dog — apostrophe."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u7_002",
+      "title": "Adverbs — Words That Describe Verbs",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "An adverb describes a verb — it tells HOW (quickly, slowly), WHEN (now, yesterday, soon), or WHERE (here, there, outside) an action happens. Many adverbs are formed by adding -ly to adjectives: slow → slowly, quick → quickly, loud → loudly. Adverbs make descriptions more precise — 'she ran' tells less than 'she ran quickly'.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Weather forecasts are full of adverbs: 'Rain will fall heavily in coastal areas tomorrow.' Doctor's instructions: 'Take this medicine carefully and slowly.' Sports commentary: 'Kohli drove the ball powerfully and it raced swiftly to the boundary.' Every set of instructions uses adverbs to specify HOW things should be done. A recipe that says 'mix gently' vs 'mix vigorously' gives completely different results — the adverb matters.",
+          "key_concept": "Adverbs specify the quality of actions — 'mix gently' and 'mix vigorously' produce different outcomes. Adverbs carry real-world consequence"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Adverb acting: mime an action two ways — once slowly, once quickly. Class writes the adverb they see. Then: give the class an adverb card ('sneakily', 'happily', 'angrily'). They must act the same verb (walk) with that adverb. Discussion: how does changing the adverb change the entire meaning and feeling of the action?",
+          "key_concept": "The same verb with different adverbs creates completely different pictures — adverbs carry emotional and descriptive meaning"
+        }
+      ],
+      "learning_objectives": [
+        "Identify adverbs in sentences and state what verb they describe",
+        "Form adverbs from adjectives by adding -ly (with spelling changes)",
+        "Use adverbs of manner, time, and place appropriately in sentences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word is the adverb in: 'The child ran quickly to the gate.'? A) child B) quickly C) gate D) ran",
+          "answer": "B) quickly",
+          "explanation": "'Quickly' describes HOW the child ran — it is an adverb of manner. 'Ran' is the verb that it describes."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Form adverbs: slow → ___. Loud → ___. Happy → ___. Careful → ___.",
+          "answer": "slowly; loudly; happily; carefully",
+          "explanation": "Add -ly to form adverbs. For words ending in -y: change y to i then add -ly (happy→happily)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rewrite each sentence to make it more vivid by adding an adverb: (a) 'The dog barked.' (b) 'She whispered.' (c) 'He ate his food.'",
+          "answer": "(a) The dog barked loudly/fiercely/excitedly. (b) She whispered softly/nervously/urgently. (c) He ate his food greedily/quickly/hungrily. (Any logical adverb is correct.)",
+          "explanation": "Adding a precise adverb creates a much more specific picture. 'The dog barked fiercely' suggests danger; 'barked excitedly' suggests a happy welcome."
+        }
+      ],
+      "vocabulary": [
+        {"word": "adverb", "meaning": "a word that describes a verb, telling how, when, or where an action happens — quickly, now, here"},
+        {"word": "adverb of manner", "meaning": "an adverb that tells HOW something is done — softly, quickly, carefully"},
+        {"word": "adverb of time", "meaning": "an adverb that tells WHEN something happens — now, soon, yesterday, always"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All adverbs end in -ly.",
+          "correct": "Many adverbs end in -ly, but not all. 'Fast', 'hard', 'well', 'late', 'early', 'here', 'there', 'now', 'often', 'always' are all adverbs that do NOT end in -ly."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u7_003",
+      "title": "Letter Writing — Informal Letter Format",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "An informal letter is written to friends or family. Format: (1) Your address (top right). (2) Date. (3) Salutation: Dear [Name],. (4) Body paragraphs. (5) Closing: Your friend/Yours lovingly, [Your name]. Informal letters use conversational language, contractions, and a friendly tone. They are different from formal letters which use official language for applications or complaints.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Before WhatsApp, Indian families separated by work and migration — thousands going to cities from villages — kept in touch through letters. Post offices in every Indian village exist because letters connected families. Mahatma Gandhi wrote hundreds of personal letters — to his family, to friends, to people who wrote to him. Letter writing is a life skill: job applications, complaints to authorities, official requests — all require letter formats.",
+          "key_concept": "Letter format is not arbitrary — each part serves a purpose: address (for reply), date (for record), salutation (for courtesy), closing (for relationship)"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Write a letter to a friend describing your favourite festival. Follow the format exactly. Then exchange with a partner — they check: Is the address in the right place? Is the date there? Is the salutation correct? Is there a closing? Does the body have at least 3 sentences? This peer-check teaches format as a checklist.",
+          "key_concept": "Using a checklist for letter format converts abstract 'rules' into a practical quality-control process"
+        }
+      ],
+      "learning_objectives": [
+        "Write an informal letter using the correct 5-part format",
+        "Use an appropriate salutation and closing for an informal letter",
+        "Write 3-4 coherent sentences in the body of the letter"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Where does the date go in an informal letter? A) Below the body B) Top left, below the address C) After the salutation D) Top right, below the sender's address",
+          "answer": "D) Top right, below the sender's address",
+          "explanation": "Standard informal letter format: address (top right) → date (below address, top right) → salutation (left) → body → closing (left or right)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Match the letter parts: 'Dear Priya,' is the ___. 'Your loving friend, Meena' is the ___. '15, Gandhi Nagar, Pune' is the ___.",
+          "answer": "salutation; closing; sender's address",
+          "explanation": "Salutation opens the letter (Dear...). Closing ends it (Yours/Your friend...). The address tells the recipient where to reply."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write a complete 5-part informal letter to your friend telling them about your school trip. Include: address, date, salutation, 3-sentence body, and closing.",
+          "answer": "Format: [Your Address] / [Date] / Dear [Friend's Name], / [Sentence 1: where you went]. [Sentence 2: what you saw]. [Sentence 3: how you felt]. / Your friend, / [Your Name]. (Content will vary; format must be correct.)",
+          "explanation": "All 5 parts are required. Missing any part loses format marks even if the content is good."
+        }
+      ],
+      "vocabulary": [
+        {"word": "salutation", "meaning": "the greeting at the start of a letter — 'Dear [Name],' in informal letters"},
+        {"word": "closing", "meaning": "the farewell at the end of a letter before the signature — 'Your friend', 'Yours lovingly'"},
+        {"word": "informal letter", "meaning": "a personal letter written to a friend or family member in conversational, friendly language"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A letter can start with 'Hello' instead of 'Dear'.",
+          "correct": "In formal letter writing (examined in school), 'Dear [Name],' is the required salutation. 'Hello' is too casual for the written letter format. In real life, personal letters can use any greeting, but exams test the standard format."
+        }
+      ]
+    }
+  ]
+}

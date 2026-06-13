@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "Math",
+    "chapter": "Subtraction",
+    "chapter_number": 4,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "subtraction_class1_001",
+      "title": "Taking Away — What is Left?",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Subtraction means taking something away from a group. When we remove some objects, fewer are left. We write subtraction using the minus sign (-).",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "There are 5 apples on a table. You eat 2. Now 3 apples are left. 5 take away 2 leaves 3. We write this as 5 - 2 = 3.",
+          "key_concept": "Taking away reduces the total; what remains is the answer"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Put 6 coins on the table. Take 2 away and put them in your pocket. Count the coins left on the table: 1, 2, 3, 4. So 6 - 2 = 4.",
+          "key_concept": "Remove objects and count what is left to find the answer"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that subtraction means taking away from a group",
+        "Find how many are left after taking some away",
+        "Write subtraction sentences using - and = correctly"
+      ],
+      "practice_exercises": [
+        {
+          "type": "problem_solving",
+          "question": "There are 7 birds on a tree. 3 fly away. How many birds are still on the tree?",
+          "answer": "4",
+          "explanation": "7 - 3 = 4. Start with 7, take away 3: 7, 6, 5, 4. Four birds remain."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "5 - 2 = ___, 8 - 3 = ___, 9 - 4 = ___",
+          "answer": "3, 5, 5",
+          "explanation": "5-2=3: take 2 from 5, count back: 5→4→3. 8-3=5: take 3 from 8, count back: 8→7→6→5. 9-4=5: take 4 from 9, count back: 9→8→7→6→5."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Ritu has 6 sweets. She gives 4 to her brother. How many sweets does Ritu have left?",
+          "answer": "2",
+          "explanation": "6 - 4 = 2. Ritu gives away 4 sweets from her 6, leaving her with 2."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "4 - 2 = ? A) 1 B) 2 C) 6",
+          "answer": "B) 2",
+          "explanation": "4 - 2 = 2. Start with 4, take away 2: 4, 3, 2. The answer is 2."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Subtraction gives the same answer as addition",
+          "clarification": "Addition joins groups to make a larger total. Subtraction takes away to make a smaller number. 3 + 2 = 5 but 5 - 2 = 3. They are opposite operations."
+        }
+      ],
+      "related_concepts": ["subtraction_class1_002", "subtraction_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Subtraction",
+          "definition": "Taking away some objects from a group to find how many are left"
+        },
+        {
+          "term": "Minus (-)",
+          "definition": "The symbol that means we are taking away"
+        },
+        {
+          "term": "Take away",
+          "definition": "To remove some objects from a group"
+        },
+        {
+          "term": "Left",
+          "definition": "What remains after taking something away"
+        }
+      ]
+    },
+    {
+      "id": "subtraction_class1_002",
+      "title": "Subtracting Zero",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "When we take away zero from a number, nothing is removed. The number stays the same. Subtracting zero is just like adding zero — the amount does not change.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A bowl has 7 oranges. You take away none. The bowl still has 7 oranges. 7 - 0 = 7. A bag has 5 pencils. No pencils are removed. The bag still has 5 pencils.",
+          "key_concept": "Removing nothing leaves the number unchanged"
+        },
+        {
+          "type": "analogy",
+          "text": "Think of a jar of biscuits. If no one eats any biscuits, the jar is still full. Taking away zero is the same as leaving everything as it is.",
+          "key_concept": "Zero removed means no change"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that subtracting zero leaves a number unchanged",
+        "Solve subtraction problems involving zero",
+        "Connect the rule for adding zero and subtracting zero"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "8 - 0 = ___, 5 - 0 = ___, 0 - 0 = ___",
+          "answer": "8, 5, 0",
+          "explanation": "Subtracting zero never changes the number. 8-0=8, 5-0=5. 0-0=0 because there was nothing to start with."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "9 - 0 = ? A) 0 B) 8 C) 9",
+          "answer": "C) 9",
+          "explanation": "Subtracting zero means taking nothing away. 9 remains 9."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Subtracting zero makes the number zero",
+          "clarification": "Subtracting zero means you removed nothing. The number stays the same. Only subtracting the number itself gives zero (e.g. 5 - 5 = 0)."
+        }
+      ],
+      "related_concepts": ["subtraction_class1_001", "subtraction_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Subtract",
+          "definition": "To take away from a number"
+        },
+        {
+          "term": "Difference",
+          "definition": "The result of subtraction; what is left after taking away"
+        }
+      ]
+    },
+    {
+      "id": "subtraction_class1_003",
+      "title": "Subtraction as the Opposite of Addition",
+      "difficulty": "medium",
+      "age_group": "6-7",
+      "explanation": "Addition and subtraction are opposites. If adding 3 to 4 gives 7, then taking 3 away from 7 gives back 4. We can use this to check our answers.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "You put 3 apples in a basket that already has 4 apples. Now there are 7 apples (4 + 3 = 7). Then you take the 3 apples out. You are back to 4 apples (7 - 3 = 4). Addition and subtraction undo each other.",
+          "key_concept": "Subtraction undoes addition; they are reverse operations"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Step 1: Start with 5 stones. Step 2: Add 2 more (now 7). Step 3: Take 2 away (back to 5). You return to the number you started with. Addition then subtraction of the same number undoes itself.",
+          "key_concept": "Adding and then taking the same number brings you back to the start"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that addition and subtraction are opposite operations",
+        "Use addition to check subtraction answers",
+        "Recognise related addition and subtraction number sentences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "matching",
+          "question": "Match each addition sentence to its related subtraction: 3+4=7, 2+5=7, 6+2=8. Subtractions: 7-4=3, 7-5=2, 8-2=6",
+          "answer": "3+4=7 pairs with 7-4=3; 2+5=7 pairs with 7-5=2; 6+2=8 pairs with 8-2=6",
+          "explanation": "Each addition and subtraction pair uses the same three numbers. The addition joins; the subtraction takes away the same amount."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "If 5 + 3 = 8, then 8 - 3 = ___ and 8 - 5 = ___",
+          "answer": "5, 3",
+          "explanation": "Because 5 + 3 = 8, we know that taking 3 from 8 gives 5, and taking 5 from 8 gives 3."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Sana has some marbles. She loses 4. Now she has 3. How many did she start with?",
+          "answer": "7",
+          "explanation": "She ended with 3 and lost 4. To find the start, we add: 3 + 4 = 7. She started with 7 marbles."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Subtraction and addition have nothing to do with each other",
+          "clarification": "They are closely connected. Every addition fact has matching subtraction facts. Knowing 4 + 5 = 9 also tells you 9 - 5 = 4 and 9 - 4 = 5."
+        }
+      ],
+      "related_concepts": ["subtraction_class1_001", "addition_class1_002"],
+      "vocabulary": [
+        {
+          "term": "Opposite",
+          "definition": "Going in the reverse direction; addition and subtraction are opposites"
+        },
+        {
+          "term": "Check",
+          "definition": "To verify your answer by using the opposite operation"
+        },
+        {
+          "term": "Number sentence",
+          "definition": "A mathematical statement using numbers and symbols like +, -, ="
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "learning_outcomes": [
+      "Students understand subtraction as taking away and can state what is left",
+      "Students know that subtracting zero leaves a number unchanged",
+      "Students recognise the relationship between addition and subtraction",
+      "Students can solve simple subtraction problems up to 9"
+    ],
+    "difficulty_progression": [
+      "easy: Taking away and finding what is left; subtracting zero",
+      "medium: Writing subtraction sentences; using addition to check",
+      "hard: Missing number problems (__  - 3 = 4); real-world word problems"
+    ],
+    "time_on_topic": "60–90 minutes across 3–4 sessions",
+    "prerequisites": "Addition (Chapter 3), Numbers from One to Nine (Chapter 2)",
+    "next_topic": "Numbers from Ten to Twenty"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "My Family and Friends",
+    "chapter_number": 1,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_mff_001",
+      "title": "Types of Families — Nuclear and Joint",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A nuclear family has only parents and their children living together. A joint family has grandparents, parents, children, uncles, aunts, and cousins all living together. Both types of families love and care for each other, but joint families are larger and share more responsibilities. In India, both nuclear and joint families are common.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Priya lives with her mother, father, and younger brother — that is a nuclear family of 4 people. Ravi lives with his grandparents, parents, two uncles, two aunts, and five cousins — that is a joint family of 14 people! Both families celebrate festivals together, but Ravi's house is much busier!",
+          "key_concept": "Nuclear family = parents + children only. Joint family = multiple generations under one roof."
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw your family tree. Start with your grandparents at the top, parents in the middle, and yourself at the bottom. Write each person's name and their relation to you. Count how many people are in your family. Is it nuclear or joint?",
+          "key_concept": "A family tree shows how everyone is related across generations"
+        }
+      ],
+      "learning_objectives": [
+        "Distinguish between nuclear and joint families with examples",
+        "Name at least 8 family relations (grandfather, grandmother, uncle, aunt, cousin, etc.)",
+        "Explain one advantage of living in a joint family"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A family with grandparents, parents, children, uncles, and aunts all living together is called a: A) Nuclear family B) Small family C) Joint family D) Single family",
+          "answer": "C) Joint family",
+          "explanation": "A joint family includes multiple generations and relatives living together under one roof."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Your father's brother is your ___, and his wife is your ___.",
+          "answer": "Uncle; Aunt",
+          "explanation": "Father's brother = uncle. Uncle's wife = aunt. These are important family relations to know."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Meena lives with her mother, father, and baby sister. Her grandparents live in another city. Is Meena's family nuclear or joint? Give one reason.",
+          "answer": "Nuclear family — only parents and children live together. Grandparents in another city are not part of the same household.",
+          "explanation": "The key to identifying a nuclear family is that only parents and their children share the same home."
+        }
+      ],
+      "vocabulary": [
+        {"word": "nuclear family", "meaning": "a family unit with only parents and their children"},
+        {"word": "joint family", "meaning": "a large family where multiple generations — grandparents, parents, children, aunts, uncles — live together"},
+        {"word": "generation", "meaning": "a group of people born around the same time — grandparents, parents, and children are three generations"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Joint families are always better than nuclear families.",
+          "correct": "Both have advantages. Joint families offer more support and company; nuclear families may have more privacy and independence. Neither is 'better' — it depends on the family."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_mff_002",
+      "title": "Roles and Responsibilities in a Family",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Every family member has a role and responsibilities. Parents earn money, cook, clean, and care for children. Grandparents share wisdom, stories, and experience. Children go to school, help at home, and respect elders. When everyone shares responsibilities, the family runs smoothly and happily.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In Arjun's family: Father goes to work and brings home groceries. Mother cooks, helps with homework, and manages the house. Grandmother tells stories and watches Arjun after school. Grandfather waters the plants. Arjun keeps his room tidy and helps lay the table. Every person contributes — nobody is unimportant.",
+          "key_concept": "When every family member shares responsibilities, no one person is overburdened"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make a 'Family Responsibility Chart'. Write each family member's name and 2 things they do for the family. Then write 2 things YOU do to help your family. Discuss with a partner — are any responsibilities shared?",
+          "key_concept": "Identifying roles builds appreciation for every family member's contribution"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 3 responsibilities of parents, grandparents, and children each",
+        "Understand that sharing responsibilities makes family life smoother",
+        "Identify 2 things they personally do to help their family"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is a child's responsibility at home? A) Paying bills B) Cooking all meals C) Keeping their room tidy D) Driving the car",
+          "answer": "C) Keeping their room tidy",
+          "explanation": "Children can keep their room clean, help lay the table, and do small chores — these are age-appropriate responsibilities."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "When family members ___ responsibilities, no single person is overburdened.",
+          "answer": "share",
+          "explanation": "Sharing responsibilities means everyone contributes — this makes the family stronger and happier."
+        },
+        {
+          "type": "problem_solving",
+          "question": "List two things a Class 2 student can do to help their family every day.",
+          "answer": "Any two: make their bed, keep their school bag ready, help lay the dinner table, put away toys, water plants, feed a pet.",
+          "explanation": "Small daily contributions from children reduce the burden on parents and teach responsibility."
+        }
+      ],
+      "vocabulary": [
+        {"word": "responsibility", "meaning": "a duty or task that someone is expected to do"},
+        {"word": "contribute", "meaning": "to give or do something that helps a group or cause"},
+        {"word": "elder", "meaning": "an older member of the family or community who is respected for their experience"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only adults have responsibilities in a family.",
+          "correct": "Children also have responsibilities — going to school, keeping their space tidy, being respectful, and helping with small tasks are all responsibilities."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_mff_003",
+      "title": "Friends — Choosing and Being a Good Friend",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Friends are people we choose to spend time with because we enjoy each other's company. Good friends are honest, kind, supportive, and fair. They share, take turns, and help each other. A good friend is also someone who tells the truth even when it is difficult, and stands by you when you are sad or in trouble.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Tara fell and hurt her knee during recess. Her friend Divya stayed with her instead of playing, helped her to the teacher, and waited for her. That afternoon, when Tara felt better, both played together happily. Divya showed what being a good friend really means — it is more than just playing together.",
+          "key_concept": "A good friend supports you in both happy times and difficult moments"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Think of your best friend. Write 3 qualities that make them a good friend. Then write 3 qualities that YOU bring to the friendship. Are they similar or different? Good friendships often balance different strengths.",
+          "key_concept": "Friendships are stronger when both people bring good qualities"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 4 qualities of a good friend",
+        "Distinguish between helpful and unhelpful friendship behaviours",
+        "Understand that friends can disagree and still remain friends"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Your friend says something that hurt your feelings. A good friend would: A) Never talk to you again B) Say sorry and talk about it C) Laugh it off always D) Ignore the problem",
+          "answer": "B) Say sorry and talk about it",
+          "explanation": "Good friends resolve conflicts by apologising and talking — not by ignoring or ending the friendship."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A good friend is honest, kind, and ___ — they support you when things are difficult.",
+          "answer": "supportive / loyal",
+          "explanation": "Loyalty and support during hard times is what separates true friends from casual acquaintances."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your friend wants you to copy their homework. What should a good friend say? Explain why.",
+          "answer": "A good friend should say no and explain that copying is wrong. They could offer to help explain the work instead.",
+          "explanation": "True friendship includes honesty — a good friend helps you learn correctly, not copy. Copying harms both students in the long run."
+        }
+      ],
+      "vocabulary": [
+        {"word": "honest", "meaning": "telling the truth even when it is hard — not lying or cheating"},
+        {"word": "supportive", "meaning": "helping and encouraging someone, especially during difficult times"},
+        {"word": "conflict", "meaning": "a disagreement or argument between people"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A good friend always agrees with everything you say.",
+          "correct": "A good friend is honest and will sometimes disagree — that is healthier than a friend who only says 'yes' to keep you happy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Numbers up to 100",
+    "chapter_number": 1,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_n100_001",
+      "title": "Counting and Writing Numbers 1 to 100",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Numbers from 1 to 100 follow a pattern. After 9 comes 10 (a new group of ten). After 19 comes 20, after 29 comes 30 — each time we complete ten ones, we get a new ten. Numbers from 11 to 19 are called teens. Numbers from 21 to 99 follow the pattern: tens-digit tells how many tens, units-digit tells leftover ones. 100 = 10 tens = one hundred.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A cricket over has 6 balls. A 5-over match has 30 balls (5 × 6). An 8-over match has 48 balls. The Indian Premier League uses 20 overs = 120 balls. Counting in groups of 6 or 10 is how scorers track the game — numbers up to 100 appear everywhere in everyday life.",
+          "key_concept": "Counting in groups (tens and ones) is faster than counting one-by-one — this is why the place-value system exists"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Use a 100-grid. Cover every multiple of 10 (10, 20, 30... 100) with a red tile. Cover every number ending in 5 with a blue tile. Describe the pattern you see. Then count how many red tiles, how many blue tiles, and how many uncovered squares.",
+          "key_concept": "Visual patterns in the 100-grid reveal the structure of our base-10 number system"
+        }
+      ],
+      "learning_objectives": [
+        "Count forward and backward from any number between 1 and 100",
+        "Write numbers in words and digits up to 100",
+        "Identify the tens digit and units digit in any two-digit number"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What number comes after 49? A) 40 B) 50 C) 59 D) 48",
+          "answer": "B) 50",
+          "explanation": "After 49 comes 50 — we have completed 4 full tens plus 9 ones, so the next number starts a new group of 5 tens."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The number 73 has ___ tens and ___ ones.",
+          "answer": "7 tens and 3 ones",
+          "explanation": "In 73, the digit 7 is in the tens place (= 70) and the digit 3 is in the units place (= 3). Together: 70 + 3 = 73."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Priya has 6 full bags of marbles with 10 marbles each, and 4 loose marbles. How many marbles does she have? Write the number of tens and ones.",
+          "answer": "6 tens + 4 ones = 64 marbles",
+          "explanation": "6 bags × 10 marbles = 60 marbles, plus 4 loose = 64. This is exactly how tens and ones work — groups of ten plus leftovers."
+        }
+      ],
+      "vocabulary": [
+        {"word": "digit", "meaning": "a single number symbol from 0 to 9 — every number is made of digits"},
+        {"word": "tens place", "meaning": "the second position from the right in a number — tells how many groups of ten"},
+        {"word": "units/ones place", "meaning": "the rightmost position in a number — tells how many single units are left over"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The number after 99 is 100 but 100 has only 2 digits.",
+          "correct": "100 has THREE digits: 1 in the hundreds place, 0 in the tens place, 0 in the ones place. It equals 10 tens or 100 ones."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_n100_002",
+      "title": "Comparing and Ordering Numbers",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "To compare two numbers, first compare the tens digit. The number with the larger tens digit is greater. If tens digits are equal, compare the units digit. Symbols: > means 'greater than', < means 'less than', = means 'equal to'. Ordering numbers from smallest to largest is called ascending order. Largest to smallest is descending order.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A shop sells mangoes at ₹45 per kg and apples at ₹78 per kg. Which is more expensive? 78 > 45 because 7 tens > 4 tens. Now compare ₹63 and ₹67: both have 6 tens, so compare units — 7 > 3, so ₹67 is more. Comparing prices is comparing numbers, done every time you shop.",
+          "key_concept": "Comparing numbers always starts with the highest place value — compare tens before ones"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Write your classmates' heights in cm (ask them to measure). Put heights in ascending order (shortest to tallest). Now find: who is tallest? Who is shortest? What is the difference between the tallest and shortest heights?",
+          "key_concept": "Ordering real measurements builds both number sense and data reading skills"
+        }
+      ],
+      "learning_objectives": [
+        "Use >, <, = correctly to compare any two numbers up to 100",
+        "Arrange a set of numbers in ascending and descending order",
+        "Explain the comparison strategy (compare tens first, then ones)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is correct? A) 54 > 58 B) 72 < 68 C) 45 < 54 D) 91 = 19",
+          "answer": "C) 45 < 54",
+          "explanation": "45 and 54 both have different tens digits — 4 tens vs 5 tens. Since 4 < 5, we get 45 < 54. (A is wrong: 54 < 58. B is wrong: 72 > 68. D is wrong: 91 ≠ 19.)"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Arrange in ascending order: 37, 73, 33, 70. Answer: ___, ___, ___, ___",
+          "answer": "33, 37, 70, 73",
+          "explanation": "First sort by tens: 33 and 37 have 3 tens; 70 and 73 have 7 tens. Then sort within each group by ones: 33 < 37 and 70 < 73."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Three children collected stamps: Arjun 56, Meera 65, Rahul 59. Who collected the most? The least? Write in descending order.",
+          "answer": "Most: Meera (65). Least: Arjun (56). Descending order: 65, 59, 56.",
+          "explanation": "Compare tens digits: Meera has 6 tens, Arjun and Rahul have 5 tens. So Meera is greatest. Between 59 and 56: same tens, compare ones — 9 > 6, so 59 > 56."
+        }
+      ],
+      "vocabulary": [
+        {"word": "ascending order", "meaning": "arranging numbers from smallest to largest — like steps going up"},
+        {"word": "descending order", "meaning": "arranging numbers from largest to smallest — like steps going down"},
+        {"word": "compare", "meaning": "to look at two numbers and decide which is greater, smaller, or if they are equal"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A number with more digits is always larger — so 99 > 100.",
+          "correct": "100 has three digits and is greater than 99 which has two digits. More digits generally means a larger number, but you must compare the place values, not just count digits."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_n100_003",
+      "title": "Skip Counting — By 2s, 5s, and 10s",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Skip counting means counting by jumping equal steps instead of one at a time. Counting by 2s: 2, 4, 6, 8... (all even numbers). Counting by 5s: 5, 10, 15, 20... Counting by 10s: 10, 20, 30... Skip counting is the foundation for multiplication — 5 × 4 means skip-count by 5 four times: 5, 10, 15, 20.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A shopkeeper counts ₹10 notes: 10, 20, 30, 40, 50 — that is skip counting by 10s to get ₹50. A tailor counts buttons in pairs: 2, 4, 6, 8, 10 — skip counting by 2s for 5 pairs. Clocks show skip counting by 5s on the minute marks: 5, 10, 15, 20... up to 60. Skip counting is a mental shortcut used daily.",
+          "key_concept": "Skip counting is not a school trick — it is how people count money, measure time, and organise goods in real life"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "On a 100-grid, colour every 2nd number (2, 4, 6...) in yellow — these are even numbers. Colour every 5th number (5, 10, 15...) in blue. Where yellow and blue overlap (10, 20, 30...) colour green. Describe what you notice about the pattern of greens.",
+          "key_concept": "Overlapping skip-count patterns on the 100-grid reveal that multiples of 10 are multiples of both 2 and 5"
+        }
+      ],
+      "learning_objectives": [
+        "Skip count by 2s, 5s, and 10s starting from any number up to 100",
+        "Identify even and odd numbers using the skip-count-by-2 pattern",
+        "Connect skip counting to early multiplication (5 × 3 = skip by 5, three times)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What comes next in the pattern: 35, 40, 45, ___? A) 46 B) 50 C) 55 D) 49",
+          "answer": "B) 50",
+          "explanation": "The pattern skips by 5 each time (35, 40, 45...). Adding 5 to 45 gives 50."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Skip counting by 10s: 20, 30, ___, 50, ___",
+          "answer": "40, 60",
+          "explanation": "Each step adds 10. 30 + 10 = 40. 50 + 10 = 60."
+        },
+        {
+          "type": "problem_solving",
+          "question": "There are 6 boxes of pencils with 5 pencils in each box. Without multiplying, use skip counting to find the total number of pencils.",
+          "answer": "Skip count by 5, six times: 5, 10, 15, 20, 25, 30. Total = 30 pencils.",
+          "explanation": "Skip counting by 5 six times is exactly the same as 5 × 6 = 30. This shows how skip counting builds multiplication intuition."
+        }
+      ],
+      "vocabulary": [
+        {"word": "skip counting", "meaning": "counting by jumping equal steps instead of one at a time — like counting by 2s, 5s, or 10s"},
+        {"word": "even numbers", "meaning": "numbers that can be divided exactly by 2 — 2, 4, 6, 8, 10..."},
+        {"word": "odd numbers", "meaning": "numbers that cannot be divided exactly by 2 — 1, 3, 5, 7, 9..."}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Zero is odd because it doesn't fit the 'counting by 2' sequence starting from 2.",
+          "correct": "Zero is EVEN because it can be divided by 2 with no remainder (0 ÷ 2 = 0). Even numbers include 0, 2, 4, 6, 8..."
+        }
+      ]
+    }
+  ]
+}

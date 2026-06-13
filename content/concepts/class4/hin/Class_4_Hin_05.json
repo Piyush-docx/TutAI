@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "दोस्त की पोशाक",
+    "chapter_number": 5,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c5_001",
+      "title": "मित्रता का महत्त्व — दोस्ती के गुण",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मित्रता का महत्त्व — दोस्ती के गुण.",
+          "key_concept": "मित्रता का महत्त्व — दोस्ती के गुण"
+        }
+      ],
+      "learning_objectives": [
+        "मित्रता का महत्त्व — दोस्ती के गुण को समझना",
+        "मित्रता का महत्त्व — दोस्ती के गुण से जुड़े प्रश्नों के उत्तर देना",
+        "मित्रता का महत्त्व — दोस्ती के गुण को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मित्रता का महत्त्व — दोस्ती के गुण",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मित्रता का महत्त्व",
+          "meaning": "मित्रता का महत्त्व — दोस्ती के गुण से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मित्रता का महत्त्व — दोस्ती के गुण को समझना कठिन है।",
+          "correct": "मित्रता का महत्त्व — दोस्ती के गुण को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c5_002",
+      "title": "ईसप की कहानियाँ — परंपरा और शैली",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for ईसप की कहानियाँ — परंपरा और शैली.",
+          "key_concept": "ईसप की कहानियाँ — परंपरा और शैली"
+        }
+      ],
+      "learning_objectives": [
+        "ईसप की कहानियाँ — परंपरा और शैली को समझना",
+        "ईसप की कहानियाँ — परंपरा और शैली से जुड़े प्रश्नों के उत्तर देना",
+        "ईसप की कहानियाँ — परंपरा और शैली को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for ईसप की कहानियाँ — परंपरा और शैली",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "ईसप की कहानियाँ",
+          "meaning": "ईसप की कहानियाँ — परंपरा और शैली से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "ईसप की कहानियाँ — परंपरा और शैली को समझना कठिन है।",
+          "correct": "ईसप की कहानियाँ — परंपरा और शैली को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c5_003",
+      "title": "उचित और अनुचित — नैतिक निर्णय",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for उचित और अनुचित — नैतिक निर्णय.",
+          "key_concept": "उचित और अनुचित — नैतिक निर्णय"
+        }
+      ],
+      "learning_objectives": [
+        "उचित और अनुचित — नैतिक निर्णय को समझना",
+        "उचित और अनुचित — नैतिक निर्णय से जुड़े प्रश्नों के उत्तर देना",
+        "उचित और अनुचित — नैतिक निर्णय को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for उचित और अनुचित — नैतिक निर्णय",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "उचित और अनुचित",
+          "meaning": "उचित और अनुचित — नैतिक निर्णय से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "उचित और अनुचित — नैतिक निर्णय को समझना कठिन है।",
+          "correct": "उचित और अनुचित — नैतिक निर्णय को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c5_004",
+      "title": "पोशाक और पहचान — सामाजिक संदेश",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for पोशाक और पहचान — सामाजिक संदेश.",
+          "key_concept": "पोशाक और पहचान — सामाजिक संदेश"
+        }
+      ],
+      "learning_objectives": [
+        "पोशाक और पहचान — सामाजिक संदेश को समझना",
+        "पोशाक और पहचान — सामाजिक संदेश से जुड़े प्रश्नों के उत्तर देना",
+        "पोशाक और पहचान — सामाजिक संदेश को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for पोशाक और पहचान — सामाजिक संदेश",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "पोशाक और पहचान",
+          "meaning": "पोशाक और पहचान — सामाजिक संदेश से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "पोशाक और पहचान — सामाजिक संदेश को समझना कठिन है।",
+          "correct": "पोशाक और पहचान — सामाजिक संदेश को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c5_005",
+      "title": "मूल्य — सच्ची दोस्ती परखने के तरीके",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मूल्य — सच्ची दोस्ती परखने के तरीके.",
+          "key_concept": "मूल्य — सच्ची दोस्ती परखने के तरीके"
+        }
+      ],
+      "learning_objectives": [
+        "मूल्य — सच्ची दोस्ती परखने के तरीके को समझना",
+        "मूल्य — सच्ची दोस्ती परखने के तरीके से जुड़े प्रश्नों के उत्तर देना",
+        "मूल्य — सच्ची दोस्ती परखने के तरीके को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मूल्य — सच्ची दोस्ती परखने के तरीके",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मूल्य",
+          "meaning": "मूल्य — सच्ची दोस्ती परखने के तरीके से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मूल्य — सच्ची दोस्ती परखने के तरीके को समझना कठिन है।",
+          "correct": "मूल्य — सच्ची दोस्ती परखने के तरीके को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

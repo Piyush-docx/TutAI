@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "मन के भोले-भाले बादल",
+    "chapter_number": 1,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c1_001",
+      "title": "बादलों का वर्णन — रूप, रंग, और आकार",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for बादलों का वर्णन — रूप, रंग, और आकार.",
+          "key_concept": "बादलों का वर्णन — रूप, रंग, और आकार"
+        }
+      ],
+      "learning_objectives": [
+        "बादलों का वर्णन — रूप, रंग, और आकार को समझना",
+        "बादलों का वर्णन — रूप, रंग, और आकार से जुड़े प्रश्नों के उत्तर देना",
+        "बादलों का वर्णन — रूप, रंग, और आकार को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for बादलों का वर्णन — रूप, रंग, और आकार",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "बादलों का वर्णन",
+          "meaning": "बादलों का वर्णन — रूप, रंग, और आकार से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "बादलों का वर्णन — रूप, रंग, और आकार को समझना कठिन है।",
+          "correct": "बादलों का वर्णन — रूप, रंग, और आकार को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c1_002",
+      "title": "कविता की भाषा — उपमा और रूपक",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कविता की भाषा — उपमा और रूपक.",
+          "key_concept": "कविता की भाषा — उपमा और रूपक"
+        }
+      ],
+      "learning_objectives": [
+        "कविता की भाषा — उपमा और रूपक को समझना",
+        "कविता की भाषा — उपमा और रूपक से जुड़े प्रश्नों के उत्तर देना",
+        "कविता की भाषा — उपमा और रूपक को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कविता की भाषा — उपमा और रूपक",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कविता की भाषा",
+          "meaning": "कविता की भाषा — उपमा और रूपक से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कविता की भाषा — उपमा और रूपक को समझना कठिन है।",
+          "correct": "कविता की भाषा — उपमा और रूपक को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c1_003",
+      "title": "मन और बादल — भावनात्मक जुड़ाव",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मन और बादल — भावनात्मक जुड़ाव.",
+          "key_concept": "मन और बादल — भावनात्मक जुड़ाव"
+        }
+      ],
+      "learning_objectives": [
+        "मन और बादल — भावनात्मक जुड़ाव को समझना",
+        "मन और बादल — भावनात्मक जुड़ाव से जुड़े प्रश्नों के उत्तर देना",
+        "मन और बादल — भावनात्मक जुड़ाव को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मन और बादल — भावनात्मक जुड़ाव",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मन और बादल",
+          "meaning": "मन और बादल — भावनात्मक जुड़ाव से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मन और बादल — भावनात्मक जुड़ाव को समझना कठिन है।",
+          "correct": "मन और बादल — भावनात्मक जुड़ाव को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c1_004",
+      "title": "प्रकृति कविता की विशेषताएँ",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for प्रकृति कविता की विशेषताएँ.",
+          "key_concept": "प्रकृति कविता की विशेषताएँ"
+        }
+      ],
+      "learning_objectives": [
+        "प्रकृति कविता की विशेषताएँ को समझना",
+        "प्रकृति कविता की विशेषताएँ से जुड़े प्रश्नों के उत्तर देना",
+        "प्रकृति कविता की विशेषताएँ को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for प्रकृति कविता की विशेषताएँ",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "प्रकृति कविता की विश",
+          "meaning": "प्रकृति कविता की विशेषताएँ से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "प्रकृति कविता की विशेषताएँ को समझना कठिन है।",
+          "correct": "प्रकृति कविता की विशेषताएँ को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c1_005",
+      "title": "शब्द-भंडार — प्रकृति से जुड़े शब्द",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for शब्द-भंडार — प्रकृति से जुड़े शब्द.",
+          "key_concept": "शब्द-भंडार — प्रकृति से जुड़े शब्द"
+        }
+      ],
+      "learning_objectives": [
+        "शब्द-भंडार — प्रकृति से जुड़े शब्द को समझना",
+        "शब्द-भंडार — प्रकृति से जुड़े शब्द से जुड़े प्रश्नों के उत्तर देना",
+        "शब्द-भंडार — प्रकृति से जुड़े शब्द को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for शब्द-भंडार — प्रकृति से जुड़े शब्द",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "शब्द-भंडार",
+          "meaning": "शब्द-भंडार — प्रकृति से जुड़े शब्द से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "शब्द-भंडार — प्रकृति से जुड़े शब्द को समझना कठिन है।",
+          "correct": "शब्द-भंडार — प्रकृति से जुड़े शब्द को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

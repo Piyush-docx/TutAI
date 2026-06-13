@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 4 — On My Blackboard I Can Draw",
+    "chapter_number": 4,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u4_001",
+      "title": "Simple Present Tense",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "The simple present tense is used for: (1) habits and routines (I go to school every day). (2) general truths (The sun rises in the east). (3) current states (She is tall). Rule: add -s or -es to the verb for singular third-person subjects (he, she, it). Base form for I, you, we, they. This tense is used more than any other in everyday speech.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's school timetable uses simple present: 'School starts at 8 AM. Children arrive and sit in rows. The teacher marks attendance. The bell rings at 4 PM.' Every schedule, rule, instruction, and fact sheet uses simple present tense. Recipe books: 'Add 2 cups of flour. Mix the batter.' Science facts: 'Water boils at 100°C.' The simple present tense describes the world as it consistently is.",
+          "key_concept": "Simple present tense describes the world as it regularly is — habits, truths, schedules, and instructions all use it"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Daily routine diary: write 8 sentences about your daily routine in simple present tense. Use different subjects: 'I wake up at 6 AM. My mother makes tea. My father reads the newspaper. We all eat breakfast together...' Circle all verbs. Underline the -s/-es endings on third-person verbs.",
+          "key_concept": "Writing a genuine daily routine forces authentic use of all simple present forms — students practise I/you/he/she/we/they forms naturally"
+        }
+      ],
+      "learning_objectives": [
+        "Use simple present tense correctly for habits, routines, and facts",
+        "Add -s/-es to verbs for third-person singular subjects",
+        "Distinguish between 'He runs' (3rd person singular) and 'They run' (plural)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence uses simple present correctly? A) She go to school B) He play cricket C) They draws pictures D) She runs every morning",
+          "answer": "D) She runs every morning",
+          "explanation": "She (singular 3rd person) needs -s on the verb: runs. A: should be 'goes'. B: should be 'plays'. C: should be 'draw' (they = plural, no -s)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Fill with the correct form: The bird ___ (sing). The birds ___ (sing). He ___ (go) to the market. We ___ (go) to the market.",
+          "answer": "sings; sing; goes; go",
+          "explanation": "Singular (the bird, he) → add -s/-es. Plural (the birds, we) → base form."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write 3 general truths about India using simple present tense. Use different subjects (India, Indian people, the Ganga...).",
+          "answer": "Examples: 'India celebrates Independence Day on 15 August. The Ganga flows from the Himalayas to the Bay of Bengal. Indian people speak over 22 official languages.'",
+          "explanation": "General truths about permanent facts use simple present. Notice the -s on each singular verb (celebrates, flows, speaks)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "simple present tense", "meaning": "the verb form used for habits, routines, and general truths — I run, she runs"},
+        {"word": "third person singular", "meaning": "refers to he, she, it, or any singular noun — these subjects take -s/-es on the verb"},
+        {"word": "habit", "meaning": "an action done regularly or repeatedly — described using simple present tense"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Simple present always describes what is happening right now.",
+          "correct": "For actions happening RIGHT NOW, we use present continuous ('She is running'). Simple present describes habits and truths: 'She runs every morning' — not necessarily at this exact moment."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u4_002",
+      "title": "Articles — a, an, the",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Articles signal whether a noun is specific or general. 'a' is used before consonant sounds (a book, a university). 'an' is used before vowel sounds (an apple, an hour — notice 'hour' starts with a vowel sound even though the letter is 'h'). 'the' is used for specific nouns both speaker and listener know (the school, the Taj Mahal). 'the' is also used before unique things (the sun, the Moon, the President).",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Article errors can change meaning entirely: 'I saw a tiger in the forest' (one tiger, any tiger) vs 'I saw THE tiger in the forest' (a specific, known tiger). News headlines use 'the' for known events: 'THE Prime Minister announced...' (the specific PM of India). India's Constitution says 'The President of India' — not 'A President' — because there is exactly one.",
+          "key_concept": "Articles signal whether a noun is specific (the) or one of many (a/an) — this difference changes meaning"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Article detective: look at 5 sentences from your textbook. For each article (a, an, the), write WHY it is used: Is the noun specific? Is it unique? Does it start with a vowel sound? After doing this, can you state the rule yourself without looking it up?",
+          "key_concept": "Discovering article rules from real examples builds deeper understanding than just memorising the rules"
+        }
+      ],
+      "learning_objectives": [
+        "Use 'a' and 'an' correctly based on sound (not spelling) of the following word",
+        "Use 'the' for specific and unique nouns",
+        "Identify when no article is needed (proper nouns, plurals in general sense)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is correct? A) a elephant B) an hospital C) an hour D) a apple",
+          "answer": "C) an hour",
+          "explanation": "'Hour' is pronounced 'OWer' — starts with a vowel sound, so 'an hour'. Elephant starts with 'E' (vowel sound) → 'an elephant'. 'Hospital' starts with 'H' (consonant sound) → 'a hospital'. Apple = 'an apple'."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Fill in a, an, or the: I saw ___ eagle flying over ___ river. ___ eagle had ___ injured wing.",
+          "answer": "an eagle; the river (specific river known from context); The eagle (now specific — the same eagle just mentioned); an injured wing",
+          "explanation": "First mention = 'an eagle' (any eagle). Second mention = 'the eagle' (the specific one just introduced)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Find ALL article errors: 'A sun rises in a east. A Taj Mahal is a amazing monument. I ate an mango.'",
+          "answer": "THE sun (unique); THE east (specific direction); THE Taj Mahal (unique/specific landmark); AN amazing (vowel sound 'a-'); AN mango (vowel sound 'm' — wait: mango starts with 'M', consonant → A mango).",
+          "explanation": "The sun and The Taj Mahal use 'the' (unique/specific). Amazing starts with vowel sound → 'an amazing'. Mango starts with consonant → 'a mango'."
+        }
+      ],
+      "vocabulary": [
+        {"word": "article", "meaning": "a word (a, an, the) placed before a noun to indicate whether it is specific or general"},
+        {"word": "definite article", "meaning": "'the' — used for specific or unique nouns that both speaker and listener know"},
+        {"word": "indefinite article", "meaning": "'a' or 'an' — used for non-specific nouns; 'a' before consonant sounds, 'an' before vowel sounds"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Use 'an' before words that START with a vowel letter.",
+          "correct": "Use 'an' before words that start with a VOWEL SOUND. 'An hour' (h is silent, vowel sound). 'A university' (u pronounced 'yoo', consonant sound). Sound, not spelling, determines a vs an."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u4_003",
+      "title": "Creative Writing — Making a Story",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "A story has three parts: Beginning (introduce characters and setting), Middle (a problem or adventure happens), End (the problem is solved or the adventure concludes). A good story has: interesting characters, a clear setting (where/when), a problem or goal, and a satisfying ending. Creative writing is not about perfect grammar — it is about imagination expressed in words.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "R.K. Narayan, one of India's greatest English writers, set all his stories in the fictional town of Malgudi. Ruskin Bond's stories are set in the Himalayas. Both writers chose specific, vivid settings because setting shapes the story. India has a rich oral storytelling tradition — the Panchatantra (200 BCE) uses animal characters to teach human wisdom. Every story you write continues a tradition thousands of years old.",
+          "key_concept": "Stories need a world (setting) and a problem — without a problem, there is no story, just a description"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Story builder: use three random cards — one with a CHARACTER (lion, child, teacher), one with a PLACE (forest, classroom, kitchen), one with a PROBLEM (lost, hungry, scared). Build a 6-sentence story using all three. Share with the class. Notice how 12 different students create 12 completely different stories from the same cards.",
+          "key_concept": "The same story ingredients produce different stories depending on the writer — creativity is personal expression within a structure"
+        }
+      ],
+      "learning_objectives": [
+        "Write a short story with a clear beginning, middle, and end",
+        "Include at least one character, a setting, and a simple problem",
+        "Use past tense verbs consistently throughout the story"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which part of the story introduces the characters and setting? A) Middle B) End C) Beginning D) Conclusion",
+          "answer": "C) Beginning",
+          "explanation": "The beginning sets up who is in the story (characters) and where/when it takes place (setting). The middle introduces the problem. The end resolves it."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Story sequence: 'One day, a little bird ___ (lose) its nest in a storm. It ___ (search) all day. Finally, it ___ (find) a new tree and ___ (build) a new nest.'",
+          "answer": "lost; searched; found; built",
+          "explanation": "Stories use past tense consistently. Lost, searched, found, built are all past tense forms of their respective verbs."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Using these elements — Character: a curious monkey, Setting: a busy market, Problem: got separated from its mother — write a 5-sentence story with a happy ending.",
+          "answer": "Example: 'Once there was a curious little monkey who lived near a busy market. One day, she wandered in to look at the colourful stalls and got lost in the crowd. She cried and looked everywhere for her mother. A kind shopkeeper gave her a banana and called out loudly. Her mother heard the calls, came running, and they went home together.' (Any coherent story using the elements is correct.)",
+          "explanation": "Beginning: monkey + market introduced. Middle: gets lost (the problem). End: found (problem solved). Past tense used throughout."
+        }
+      ],
+      "vocabulary": [
+        {"word": "setting", "meaning": "the time and place where a story happens"},
+        {"word": "character", "meaning": "a person or animal in a story"},
+        {"word": "plot", "meaning": "the sequence of events in a story — what happens, in what order, because of what"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A good story must have a magical or exciting event.",
+          "correct": "A good story needs a CHARACTER with a PROBLEM — even small, ordinary problems make compelling stories. R.K. Narayan wrote about simple people in a small town, with no magic, and created classics of world literature."
+        }
+      ]
+    }
+  ]
+}

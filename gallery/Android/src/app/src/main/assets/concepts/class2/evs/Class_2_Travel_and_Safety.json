@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Travel and Safety",
+    "chapter_number": 9,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_ts_001",
+      "title": "Means of Transport — Land, Water, and Air",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Transport means ways of moving people or goods from one place to another. Land transport includes cars, buses, trains, bicycles, and motorcycles. Water transport includes boats, ferries, ships, and submarines. Air transport includes aeroplanes, helicopters, and hot air balloons. We choose transport based on distance, cost, speed, and available infrastructure. Modern transport has made the world smaller — we can reach almost anywhere within hours.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Before the Konkan Railway was built in 1996, a journey from Mumbai to Mangalore by land took 2 days via ghat roads. Now it takes 10 hours by train. Before aeroplanes, a journey from India to England took 3 weeks by ship — now it takes 9 hours by flight. Each new transport technology has fundamentally changed how people connect.",
+          "key_concept": "New transport technologies do not just change travel time — they change trade, culture, and how societies connect"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Plan an imaginary trip from your city to: (a) a city 50 km away, (b) a city 1,000 km away, (c) a country overseas. For each, choose the best mode of transport. Give 2 reasons for each choice (cost, speed, availability, environment).",
+          "key_concept": "Choosing transport for different distances and contexts develops practical decision-making"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 4 examples each of land, water, and air transport",
+        "Explain factors that determine which transport to choose — distance, cost, speed",
+        "Understand how transport technology has changed human society"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which transport is best for crossing an ocean? A) Car B) Train C) Ship or Aeroplane D) Bus",
+          "answer": "C) Ship or Aeroplane",
+          "explanation": "Cars, trains, and buses cannot cross oceans — they need roads or tracks. Ships or aeroplanes are the only options for intercontinental travel."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Aeroplanes are the ___ form of transport, able to cover thousands of kilometres in hours.",
+          "answer": "fastest",
+          "explanation": "Commercial aeroplanes travel at about 900 km/h — making a Mumbai-Delhi journey (1,400 km) take just 2 hours instead of 24 hours by train."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A farmer needs to transport 10 tonnes of rice from a village in Bihar to a market in Kolkata, 500 km away. What transport should they use and why? Is an aeroplane a good idea?",
+          "answer": "Train or truck are best — they can carry large volumes of goods cost-effectively over 500 km. An aeroplane is NOT suitable — cargo planes are extremely expensive and usually used for lightweight, high-value or urgent goods, not bulk food grains.",
+          "explanation": "Transport choice for goods depends on weight, urgency, and cost. Railways are India's most efficient bulk cargo transporter — moving millions of tonnes of coal, grain, and goods daily."
+        }
+      ],
+      "vocabulary": [
+        {"word": "infrastructure", "meaning": "the basic physical systems a society needs — roads, railways, airports, and ports"},
+        {"word": "cargo", "meaning": "goods or freight transported by vehicle, ship, or aeroplane"},
+        {"word": "intercontinental", "meaning": "between continents — travel across an ocean or very large distance"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The fastest transport is always the best choice.",
+          "correct": "Speed is one factor. Cost, cargo capacity, availability, and environmental impact also matter. Shipping heavy goods by train is cheaper and greener than by air, even if slower."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ts_002",
+      "title": "Road Safety — Rules That Save Lives",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "India has one of the highest road accident rates in the world — about 4 lakh accidents and 1.5 lakh deaths every year. Most are preventable. Key rules: obey traffic lights (Red = Stop, Yellow = Slow/Wait, Green = Go), use zebra crossings, wear helmets on two-wheelers, wear seatbelts in cars, walk on footpaths, do not cross roads between vehicles, and never use mobile phones while driving or crossing.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Wearing a helmet on a two-wheeler reduces the risk of fatal head injury by 40%. Wearing a seatbelt in a car reduces death risk by 50%. These are not opinions — they are scientific facts from thousands of accident studies. Two simple habits (helmet + seatbelt) could prevent about 60,000 deaths in India every year. Road safety is a matter of life, not inconvenience.",
+          "key_concept": "Road safety rules are based on science — following them is not optional, it is life-saving"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Observe a busy intersection near school for 15 minutes (from a safe distance with a teacher). Record: How many vehicles jump the red light? How many two-wheeler riders wear helmets? How many pedestrians use the zebra crossing? Present findings to class and discuss: what is the most commonly broken rule?",
+          "key_concept": "Real-world observation makes abstract rules concrete — students see actual rule violations and their risks"
+        }
+      ],
+      "learning_objectives": [
+        "State what each colour of a traffic light means and why the sequence matters",
+        "List at least 5 specific road safety rules for pedestrians and vehicle users",
+        "Understand that most road deaths are preventable through rule-following"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Why should two-wheeler riders always wear helmets? A) It is the law only B) To look stylish C) To protect the head from fatal injury in crashes D) To protect from sun",
+          "answer": "C) To protect the head from fatal injury in crashes",
+          "explanation": "The head houses the brain — the most vital organ. In a crash, the head hitting hard ground or another vehicle causes fatal injury. A helmet absorbs the impact, often saving the rider's life."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Pedestrians should always cross at a ___ crossing and wait for the green signal before stepping onto the road.",
+          "answer": "zebra",
+          "explanation": "Zebra crossings are legally designated crossing points where drivers must stop. Crossing elsewhere means drivers may not see you or may not stop."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your uncle says 'I drive slowly so I don't need a seatbelt.' Give 2 reasons why this thinking is wrong.",
+          "answer": "(1) Most fatal car accidents happen at speeds under 60 km/h — speed alone does not determine safety. (2) In a crash, the body continues moving forward at the speed of impact even when the car stops — a seatbelt prevents hitting the steering wheel or flying through the windscreen. Slow speed does not eliminate these forces.",
+          "explanation": "Physics does not care about intentions — inertia means your body keeps moving in a crash. A seatbelt is the only thing that transfers the stopping force to the strongest parts of your body."
+        }
+      ],
+      "vocabulary": [
+        {"word": "traffic signal", "meaning": "a set of coloured lights (red, yellow, green) that control the flow of vehicles at intersections"},
+        {"word": "pedestrian", "meaning": "a person travelling on foot — walking on a road or pavement"},
+        {"word": "inertia", "meaning": "the tendency of a moving object to keep moving — which is why bodies fly forward in crashes if not belted"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Traffic rules are only for drivers — pedestrians do not need to follow rules.",
+          "correct": "Pedestrians must follow rules too — using footpaths, crossing only at zebra crossings, obeying crossing signals, and not walking distracted. Pedestrian violations cause many accidents."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ts_003",
+      "title": "Personal Safety — Strangers, Emergencies, and First Aid",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Personal safety means knowing how to protect yourself from harm. Key rules: never go anywhere with a stranger without a parent's permission; know your home address and parents' phone numbers by heart; in an emergency call 100 (Police), 101 (Fire), 102 (Ambulance), or 112 (All emergencies); if lost, go to a police officer, shopkeeper, or security guard for help. Basic first aid: clean small cuts with water, use a bandage; for burns, run cool water for 10 minutes; never remove foreign objects from eyes — go to a doctor.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "8-year-old Kabir got separated from his mother in a shopping mall. Instead of panicking, he walked to the security guard's desk, gave his name, his mother's name, and her phone number (which he had memorised). The guard called his mother who came within minutes. Kabir's calm and his memorised information saved what could have been a frightening situation.",
+          "key_concept": "Memorising key information (address, phone numbers, emergency numbers) and knowing who to approach when lost is a life skill"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Memory exercise: On a card, write your: (1) Full name, (2) Home address, (3) Parent's mobile number, (4) School name. Memorise all 4 by Friday. Practise saying them to a friend without looking. Also memorise: Police 100, Ambulance 102, All emergencies 112.",
+          "key_concept": "Memorising personal information and emergency numbers is a non-negotiable safety skill — not homework but life preparation"
+        }
+      ],
+      "learning_objectives": [
+        "Memorise their home address and at least one parent's phone number",
+        "Know emergency numbers: 100, 101, 102, 112",
+        "Describe what to do when approached by a stranger or if lost in a public place"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "If you have a minor cut on your finger, what should you do first? A) Ignore it B) Put mud on it C) Rinse with clean water and apply a bandage D) Put chilli powder on it",
+          "answer": "C) Rinse with clean water and apply a bandage",
+          "explanation": "Clean running water removes dirt and bacteria from a cut. A bandage then protects the wound from contamination while it heals. Mud introduces bacteria; chilli powder causes pain and infection."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "If there is a fire emergency, the number to call in India is ___.",
+          "answer": "101",
+          "explanation": "101 is the fire brigade number in India. 100 is police, 102 is ambulance. 112 connects to all three emergency services."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A stranger offers you chocolates and says 'your mother sent me to pick you up from school.' What should you do? Give 3 specific steps.",
+          "answer": "(1) Do NOT go with the stranger — even if they know your name. (2) Go immediately to your teacher or school office and report the situation. (3) Wait for your actual parent or guardian to come. Never leave school with anyone not previously approved by your parents.",
+          "explanation": "This is a common tactic used by those who intend to harm children. A genuine message from parents always comes through the school office — not through strangers offering gifts."
+        }
+      ],
+      "vocabulary": [
+        {"word": "emergency", "meaning": "a sudden, dangerous situation that requires immediate action"},
+        {"word": "first aid", "meaning": "basic medical help given immediately after an injury before professional medical care arrives"},
+        {"word": "memorise", "meaning": "to learn something so completely that you can recall it from memory without any reminders"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "If someone is kind and gives you gifts, they are definitely safe to trust.",
+          "correct": "Dangerous strangers often approach children with gifts, friendly behaviour, and convincing stories. Kindness from a stranger is not proof of safety — always check with a trusted adult first."
+        }
+      ]
+    }
+  ]
+}

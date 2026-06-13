@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Patterns",
+    "chapter_number": 10,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_pat_001",
+      "title": "Repeating Patterns — Identifying and Extending",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A repeating pattern has a unit (core) that repeats over and over. Example: red, blue, red, blue... The core is (red, blue). Patterns can use shapes, colours, numbers, or sounds. To find the core: identify the shortest sequence that, if repeated, gives the whole pattern. To extend: continue the core forward. To predict: say what the 10th or 20th element will be.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Indian textile patterns (rangoli, ikat, banarasi silk) are built entirely on repeating mathematical units. The famous Madurai Sungudi sari has a repeating unit of exactly 4 coloured threads in a precise sequence, repeated thousands of times across the fabric. Computer graphics, wallpaper, and floor tiles all use repeating patterns. Identifying the core unit is exactly what a textile designer does when creating a new pattern.",
+          "key_concept": "Repeating patterns are the mathematics of design — textiles, architecture, music, and programming all use pattern repetition"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Create a 3-element repeating pattern using 3 different objects (eraser, pencil, coin). Lay out 9 elements. Ask a partner: what is the 12th element? The 15th? Then create a 4-element pattern (AABC, AABC...) and ask: what is the 20th element? (Hint: 20 ÷ 4 = 5 groups exactly, so the 20th = the 4th element of the core = C.)",
+          "key_concept": "Predicting far-ahead elements using division (position ÷ core length, remainder = position in core) is an early algebra concept"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the repeating unit (core) in a pattern",
+        "Extend a pattern by continuing the core",
+        "Predict what element will be at a specific position using the core length"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Pattern: △, ○, ○, △, ○, ○, △, ○, ○, __. What comes next? A) △ B) ○ C) □ D) △ or ○",
+          "answer": "A) △",
+          "explanation": "Core: (△, ○, ○). After 3 complete cores (9 elements), the 10th element starts a new core = △."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Pattern: 1, 2, 3, 1, 2, 3, 1, 2, 3, ... Core length = ___. The 14th number = ___.",
+          "answer": "Core length = 3; 14th = 2",
+          "explanation": "14 ÷ 3 = 4 remainder 2. Remainder 2 means the 14th element is the 2nd in the core = 2."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A border pattern: red, red, blue, red, red, blue... goes around a rectangular frame 24 tiles long. How many red tiles are there? How many blue tiles?",
+          "answer": "Core: (red, red, blue) = 3 tiles, 2 red + 1 blue. 24 ÷ 3 = 8 complete cores. Red tiles: 8 × 2 = 16. Blue tiles: 8 × 1 = 8.",
+          "explanation": "When the total length divides evenly by core length, multiply each element's count in the core by the number of complete cores."
+        }
+      ],
+      "vocabulary": [
+        {"word": "repeating pattern", "meaning": "a sequence where a core unit (group of elements) repeats over and over"},
+        {"word": "core", "meaning": "the shortest repeating unit in a pattern — the part that is copied to make the whole pattern"},
+        {"word": "extend", "meaning": "to continue a pattern further by adding more elements following the same rule"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A pattern must always have only 2 elements in its core.",
+          "correct": "Patterns can have cores of any length — 2 (AB), 3 (AAB), 4 (ABBC), or more. The defining feature is that the core REPEATS exactly."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_pat_002",
+      "title": "Growing Patterns — Number Sequences",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "A growing pattern increases by a consistent rule. Number sequences: 2, 4, 6, 8... (add 2 each time). 1, 4, 7, 10... (add 3 each time). 3, 6, 12, 24... (multiply by 2 each time). To find the rule: check what operation (+ or ×) connects consecutive terms. To extend: apply the rule. Growing patterns are the beginning of algebra — finding rules that describe change.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A tree adds roughly one growth ring per year. At 5 years: 5 rings. At 10 years: 10 rings. At 50 years: 50 rings. This is a growing pattern (add 1 ring per year). Bacteria double every 20 minutes — 1, 2, 4, 8, 16... This is a multiply-by-2 growing pattern. After 10 doublings (200 minutes): 2¹⁰ = 1,024 bacteria. Understanding growing patterns is how scientists model population growth, interest rates, and disease spread.",
+          "key_concept": "Patterns that grow by adding (linear) stay manageable; patterns that grow by multiplying (exponential) become enormous surprisingly fast"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Build a staircase with blocks: Row 1 = 1 block, Row 2 = 2 blocks, Row 3 = 3 blocks... up to Row 6. Count total blocks after each row. Record: 1, 3, 6, 10, 15, 21. These are triangle numbers — each step grows by +1, +2, +3... Find the pattern within the pattern.",
+          "key_concept": "Triangle numbers are a growing pattern built from another growing pattern — mathematics has layers of structure"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the rule (add n or multiply by n) in a number sequence",
+        "Extend a growing pattern for at least 3 more terms",
+        "Distinguish between repeating patterns (same core) and growing patterns (rule changes total each time)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the rule for: 5, 10, 15, 20, 25...? A) Add 4 B) Add 5 C) Multiply by 2 D) Add 6",
+          "answer": "B) Add 5",
+          "explanation": "10 − 5 = 5; 15 − 10 = 5; 20 − 15 = 5. Each term increases by 5. This is also the 5-times table."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Sequence: 3, 6, 12, 24, ___. Rule: ___. Next term: ___.",
+          "answer": "Rule: multiply by 2 (double each time); Next term: 48",
+          "explanation": "6 ÷ 3 = 2; 12 ÷ 6 = 2; 24 ÷ 12 = 2. Each term is double the previous. 24 × 2 = 48."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A plant grows 3 cm each week. Week 1: 3 cm. Week 2: 6 cm. Week 3: 9 cm. How tall will it be in Week 8? What is the rule?",
+          "answer": "Rule: add 3 each week (multiply week number by 3). Week 8: 3 × 8 = 24 cm.",
+          "explanation": "This is a linear growing pattern: height = 3 × week number. Week 8 = 3 × 8 = 24 cm."
+        }
+      ],
+      "vocabulary": [
+        {"word": "growing pattern", "meaning": "a sequence where the values increase according to a consistent rule"},
+        {"word": "rule", "meaning": "the operation that connects one term to the next in a sequence"},
+        {"word": "sequence", "meaning": "an ordered list of numbers or shapes that follow a pattern"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All number patterns add the same number each time.",
+          "correct": "Patterns can add, subtract, multiply, or even alternate operations. 1, 2, 4, 8... multiplies by 2. 10, 8, 6, 4... subtracts 2. Always check the relationship between consecutive terms before assuming the rule."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_pat_003",
+      "title": "Patterns in Shapes — Tessellations and Tiling",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A tessellation is a pattern of shapes that fits together with no gaps and no overlaps. Squares tessellate perfectly (floor tiles). Equilateral triangles tessellate. Regular hexagons tessellate (honeycomb). Circles do NOT tessellate — they always leave gaps. A shape tessellates if it can tile a flat surface completely. Tessellations are patterns in space, not just in sequences.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Honeybees build hexagonal cells (honeycombs) because regular hexagons tessellate and use the least wax to create the maximum storage space. Engineers call this 'optimal packing'. The same principle is used in Formula 1 car seat padding (hexagonal foam), aircraft wing core material, and bulletproof vests. Nature 'discovered' hexagonal tessellation millions of years before human mathematicians studied it.",
+          "key_concept": "Nature uses hexagonal tessellation because it is the optimal solution — maximum area with minimum material. Mathematics and nature align perfectly here"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Cut out 10 squares, 10 equilateral triangles, and 10 circles (all same-size). Try to tile a flat surface (notebook cover) with each shape. Which shapes tile with no gaps? Which shapes cannot tile without gaps? Record your findings.",
+          "key_concept": "Physical experimentation with shape tiling is the most direct way to understand tessellation — students discover the rule themselves"
+        }
+      ],
+      "learning_objectives": [
+        "Identify which regular shapes tessellate and which do not",
+        "Explain why circles cannot tessellate",
+        "Create a simple tessellation pattern using squares or triangles"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which shape can tile a floor with no gaps and no overlaps? A) Circle B) Regular hexagon C) Star D) Oval",
+          "answer": "B) Regular hexagon",
+          "explanation": "Regular hexagons tessellate — their angles (120° each) add up to exactly 360° at every meeting point, leaving no gaps. Circles, stars, and ovals leave gaps."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A honeycomb uses hexagonal cells because hexagons ___ (fill space without gaps) and use the ___ amount of material for the most storage.",
+          "answer": "tessellate; least",
+          "explanation": "Hexagonal tessellation is nature's optimal packing solution — the same area can be enclosed using less wax than any other shape."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A floor is 4 tiles wide and 6 tiles long, using square tiles. How many tiles cover the floor? If the builder switches to rectangular tiles (each covering 2 square tiles' area), how many rectangular tiles are needed?",
+          "answer": "Square tiles: 4 × 6 = 24 tiles. Rectangular tiles cover 2 square areas each: 24 ÷ 2 = 12 rectangular tiles.",
+          "explanation": "This links tessellation to multiplication and division — calculating tiles needed is a real-world application of area."
+        }
+      ],
+      "vocabulary": [
+        {"word": "tessellation", "meaning": "a pattern of shapes that covers a flat surface with no gaps and no overlaps"},
+        {"word": "tile", "meaning": "to cover a surface with repeated shapes — like tiling a floor"},
+        {"word": "hexagon", "meaning": "a six-sided polygon — regular hexagons (all sides equal, all angles equal) tessellate perfectly"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Any shape can be forced to tessellate if you cut it right.",
+          "correct": "For REGULAR shapes, only those whose interior angles are divisors of 360° tessellate. Regular triangles (60°), squares (90°), and hexagons (120°) work; pentagons (108°) and octagons (135°) do not tile alone."
+        }
+      ]
+    }
+  ]
+}

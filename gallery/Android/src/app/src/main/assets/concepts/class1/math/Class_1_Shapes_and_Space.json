@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "Math",
+    "chapter": "Shapes and Space",
+    "chapter_number": 1,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "shapes_class1_001",
+      "title": "Inside and Outside",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Things can be inside or outside something else. Inside means within the boundary of something, like being inside a room. Outside means not inside, like standing in the garden.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When you sit in your classroom, you are inside the room. When you play in the playground, you are outside the classroom. A fish is inside a bowl of water. The bowl itself is outside the water.",
+          "key_concept": "Inside means within something; outside means not inside"
+        },
+        {
+          "type": "visual_description",
+          "text": "Draw a big circle on paper. Anything you put inside the circle is 'inside'. Anything placed outside the circle but still on the paper is 'outside'. The circle line is the boundary.",
+          "key_concept": "A boundary line separates the inside from the outside"
+        }
+      ],
+      "learning_objectives": [
+        "Identify whether an object is inside or outside another object",
+        "Use the words inside and outside correctly to describe position",
+        "Understand that a boundary separates inside from outside"
+      ],
+      "practice_exercises": [
+        {
+          "type": "classification",
+          "question": "A bird is sitting in a cage. Is the bird inside or outside the cage?",
+          "answer": "Inside",
+          "explanation": "The bird is within the walls of the cage, so it is inside the cage."
+        },
+        {
+          "type": "classification",
+          "question": "You draw a big circle. You place an eraser next to the circle without touching it. Is the eraser inside or outside the circle?",
+          "answer": "Outside",
+          "explanation": "The eraser is not within the circle boundary, so it is outside."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "When you are sitting in your classroom, you are _____ the room. When you go to the playground, you are _____ the classroom.",
+          "answer": "inside, outside",
+          "explanation": "You are within the classroom walls so you are inside. The playground is beyond the classroom walls so you are outside."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "A cat is sleeping inside a box. A ball is placed next to the box. Where is the ball? A) Inside the box B) Outside the box",
+          "answer": "B) Outside the box",
+          "explanation": "The ball is placed next to the box, not within it, so it is outside the box."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Something touching the outside of a container is inside it",
+          "clarification": "An object must be fully within the boundary to be inside. Just touching the outside wall does not count as being inside."
+        }
+      ],
+      "related_concepts": ["shapes_class1_002", "shapes_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Inside",
+          "definition": "Within something; in the inner part of something, like being inside a house"
+        },
+        {
+          "term": "Outside",
+          "definition": "Not inside; on the outer side of something, like standing outside a room"
+        },
+        {
+          "term": "Boundary",
+          "definition": "A line or edge that separates one area from another, like the walls of a room"
+        }
+      ]
+    },
+    {
+      "id": "shapes_class1_002",
+      "title": "Bigger and Smaller",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "When we compare two things, one can be bigger and the other smaller. Bigger means taking up more space. Smaller means taking up less space. We can also compare more than two things to find the biggest and smallest.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "An elephant is bigger than a cat. A mango is bigger than a grape. A school bus is bigger than a bicycle. A button is smaller than a football.",
+          "key_concept": "Bigger means more space; smaller means less space"
+        },
+        {
+          "type": "real_world",
+          "text": "Look at three trees: a small plant, a medium tree, and a tall tree. The tall tree is the biggest. The small plant is the smallest. The medium tree is bigger than the plant but smaller than the tall tree.",
+          "key_concept": "We can rank many things from smallest to biggest"
+        }
+      ],
+      "learning_objectives": [
+        "Compare two objects and identify which is bigger and which is smaller",
+        "Identify the biggest and smallest in a group of objects",
+        "Use the words bigger, smaller, biggest, and smallest correctly"
+      ],
+      "practice_exercises": [
+        {
+          "type": "comparison",
+          "question": "A watermelon and a lemon — which is bigger?",
+          "answer": "Watermelon",
+          "explanation": "A watermelon is much larger than a lemon. It takes up far more space."
+        },
+        {
+          "type": "comparison",
+          "question": "A pencil and a ruler — which is smaller?",
+          "answer": "Pencil",
+          "explanation": "A pencil is shorter and thinner than a ruler, so the pencil is smaller."
+        },
+        {
+          "type": "classification",
+          "question": "From this list, which is the smallest? Ant, Dog, Elephant, Mouse",
+          "answer": "Ant",
+          "explanation": "An ant is tiny, much smaller than a mouse, dog, or elephant."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A school bus is _____ than a bicycle. A button is _____ than a football.",
+          "answer": "bigger, smaller",
+          "explanation": "A school bus is much larger than a bicycle. A button is tiny compared to a football."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Heavier always means bigger",
+          "clarification": "Something can be heavy but small, like a small iron ball, or light but large, like a big balloon. Size is about how much space something takes up, not how heavy it is."
+        }
+      ],
+      "related_concepts": ["shapes_class1_001", "shapes_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Bigger",
+          "definition": "Takes up more space than the thing you are comparing it to"
+        },
+        {
+          "term": "Smaller",
+          "definition": "Takes up less space than the thing you are comparing it to"
+        },
+        {
+          "term": "Biggest",
+          "definition": "The largest in a group — takes up more space than all the others"
+        },
+        {
+          "term": "Smallest",
+          "definition": "The least large in a group — takes up less space than all the others"
+        },
+        {
+          "term": "Compare",
+          "definition": "To look at two or more things and see how they are different"
+        }
+      ]
+    },
+    {
+      "id": "shapes_class1_003",
+      "title": "Top, Bottom, Above, and Below",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "We use position words to describe where things are. Top is the highest part of something. Bottom is the lowest part. Above means higher than something else, and below means lower than something else.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The top shelf in a cupboard is the highest one; the bottom shelf is the lowest. A bird sitting on a branch is above the ground. A fish swimming deep in a pond is below the surface of the water.",
+          "key_concept": "Top and above describe higher positions; bottom and below describe lower positions"
+        },
+        {
+          "type": "visual_description",
+          "text": "Imagine a stack of three books on a table. The book on the table is at the bottom. The book in the middle is between the other two. The book on top is the highest. The top book is above the bottom book.",
+          "key_concept": "We use position words to describe where things are relative to each other"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the top and bottom of an object",
+        "Use the words above and below correctly to describe position",
+        "Describe the location of objects using top, bottom, above, and below"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "A pot is on the top shelf of a rack. A pan is on the bottom shelf. The pot is _____ the pan. The pan is _____ the pot.",
+          "answer": "above, below",
+          "explanation": "The pot is on a higher shelf so it is above the pan. The pan is on a lower shelf so it is below the pot."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "A bird is sitting on top of a tree. A cat is sitting under the tree. Which one is below the other? A) The bird B) The cat",
+          "answer": "B) The cat",
+          "explanation": "The cat is under the tree, which is lower than the bird on top of the tree. So the cat is below the bird."
+        },
+        {
+          "type": "sequencing",
+          "question": "Put these in order from bottom to top: Middle shelf, Top shelf, Bottom shelf",
+          "answer": "Bottom shelf, Middle shelf, Top shelf",
+          "explanation": "We go from the lowest to the highest: bottom shelf first, then middle shelf, then top shelf."
+        },
+        {
+          "type": "classification",
+          "question": "Your head is at the _____ of your body. Your feet are at the _____ of your body.",
+          "answer": "top, bottom",
+          "explanation": "Your head is the highest part of your body so it is at the top. Your feet are the lowest part so they are at the bottom."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Top and above mean exactly the same thing",
+          "clarification": "Top usually refers to the highest part of one object (the top of a bottle). Above is used to compare two separate things (the bird is above the cat). They are similar but used differently."
+        }
+      ],
+      "related_concepts": ["shapes_class1_001", "shapes_class1_002"],
+      "vocabulary": [
+        {
+          "term": "Top",
+          "definition": "The highest part of something, like the top of your head"
+        },
+        {
+          "term": "Bottom",
+          "definition": "The lowest part of something, like the bottom of a box"
+        },
+        {
+          "term": "Above",
+          "definition": "Higher than something else, like a bird above the ground"
+        },
+        {
+          "term": "Below",
+          "definition": "Lower than something else, like a fish below the surface"
+        },
+        {
+          "term": "Position",
+          "definition": "Where something is located, described using words like top, bottom, inside, outside"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "learning_outcomes": [
+      "Students can identify and explain inside vs outside positions",
+      "Students can compare two objects and say which is bigger or smaller",
+      "Students can identify the biggest and smallest in a group",
+      "Students can use top, bottom, above, and below to describe positions"
+    ],
+    "difficulty_progression": [
+      "easy: Identifying inside/outside and bigger/smaller from direct examples",
+      "medium: Comparing multiple objects and using all position words together",
+      "hard: Describing complex arrangements using multiple position words at once"
+    ],
+    "time_on_topic": "45-60 minutes across 3 sessions",
+    "prerequisites": "None — foundational spatial reasoning",
+    "next_topic": "Numbers from One to Nine"
+  }
+}

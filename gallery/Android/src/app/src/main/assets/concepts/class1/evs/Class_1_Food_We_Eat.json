@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Food We Eat",
+    "chapter_number": 5,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_fw_001",
+      "title": "Why We Need Food",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "We eat food to get energy to work, play, and grow. Food helps our body stay strong and fight illness. Just like a car needs petrol to run, our body needs food to keep going. Without food, we feel weak and cannot do anything. Different foods give us different things — energy, strength, and protection from illness.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "After playing cricket for an hour, Amit feels very hungry and tired. He drinks a glass of milk and eats two rotis. Soon he feels energetic again. The food gave him energy to continue playing. Food is our body's fuel.",
+          "key_concept": "Food gives energy and helps the body grow and recover"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw what you ate today — breakfast, lunch, and an evening snack. Now answer: Which food gave you the most energy? Which was your favourite? Are there any vegetables in your meals?",
+          "key_concept": "Reflecting on what we eat builds awareness of diet"
+        }
+      ],
+      "learning_objectives": [
+        "State at least two reasons why we need food",
+        "Understand that food gives energy and helps growth",
+        "Connect feeling hungry to the body's need for energy"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Why do we need food? A) To look good B) To get energy and grow C) To feel sleepy D) Because it smells nice",
+          "answer": "B) To get energy and grow",
+          "explanation": "Food provides energy for all activities and nutrients that help the body grow and repair itself."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Without food, our body feels ___ and cannot do any work.",
+          "answer": "weak / tired",
+          "explanation": "Without food, the body has no fuel. We feel weak, dizzy, and unable to concentrate or move."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Reena skipped breakfast and feels very tired in class. What should she do and why?",
+          "answer": "She should eat something — breakfast gives energy for the morning. Without it, the body has no fuel after fasting all night.",
+          "explanation": "Breakfast is the first meal after a long night's gap. It gives the body and brain energy to start the day."
+        }
+      ],
+      "vocabulary": [
+        {"word": "energy", "meaning": "the power needed to do work, move, and think"},
+        {"word": "nutrient", "meaning": "a useful substance in food that helps the body grow, repair, and stay healthy"},
+        {"word": "fuel", "meaning": "something that provides energy — food is the fuel for our body"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only children need to eat a lot.",
+          "correct": "Everyone — children, adults, and elderly — needs food for energy, growth, and repair. Children need more because they are growing."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_fw_002",
+      "title": "Healthy and Unhealthy Food",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Healthy foods like fruits, vegetables, milk, dal, rice, and roti give our body good nutrients. Unhealthy foods like chips, sweets, cold drinks, and fried snacks give very little nutrition and can cause tooth decay, obesity, and illness if eaten too much. We should eat mostly healthy foods and have unhealthy foods only sometimes.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Mohan eats chips and cold drinks every day instead of dal and vegetables. After a few months, he feels tired easily, his teeth hurt, and he gains a lot of weight. His friend Sunil, who eats fruits, vegetables, and milk every day, is energetic and healthy.",
+          "key_concept": "Healthy food builds a strong body; too much junk food causes health problems"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sort these foods into two groups — Healthy and Unhealthy: apple, chips, milk, cold drink, banana, sweets, dal, fried snacks, spinach, biscuits. Then count each group. Which group has more items?",
+          "key_concept": "Sorting foods into healthy vs unhealthy builds dietary awareness"
+        }
+      ],
+      "learning_objectives": [
+        "Distinguish between healthy and unhealthy foods",
+        "Give three examples of each",
+        "Understand why eating too much junk food is harmful"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is the healthiest choice for a snack? A) Chips B) A banana C) Cold drink D) Candy",
+          "answer": "B) A banana",
+          "explanation": "A banana is a fruit with natural sugars, fibre, and vitamins. Chips, cold drinks, and candy have very little nutrition."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Foods like fruits, vegetables, milk, and dal are called ___ foods.",
+          "answer": "healthy / nutritious",
+          "explanation": "These foods provide vitamins, minerals, protein, and energy — they are nutritious and good for health."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Design a healthy lunch for a Class 1 student. Include a grain, a vegetable, and something to drink.",
+          "answer": "Any correct combination: e.g. roti/rice + dal or sabzi + milk or water",
+          "explanation": "A balanced meal has grains for energy, vegetables for vitamins, and milk or water for hydration."
+        }
+      ],
+      "vocabulary": [
+        {"word": "healthy food", "meaning": "food that provides the body with good nutrients for growth and energy"},
+        {"word": "junk food", "meaning": "food with little nutrition, often high in sugar, salt, or fat"},
+        {"word": "balanced diet", "meaning": "eating a variety of healthy foods in the right amounts"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Sweet foods give the most energy so they are best.",
+          "correct": "Sweet foods give a quick energy burst followed by a crash. Complex foods like dal and rice give steady, lasting energy."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_fw_003",
+      "title": "Where Does Our Food Come From?",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Our food comes from two main sources: plants and animals. From plants we get rice, wheat, vegetables, fruits, and pulses. From animals we get milk, eggs, meat, and fish. Farmers grow most of our plant food and rear animals that give us dairy and other products. Our food travels a long way before reaching our plate.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A plate of dosa comes from: rice and lentils (plants) grown by farmers, fermented to make batter. The coconut chutney comes from a coconut tree. The ghee on top comes from cow's milk (animal). One meal = many plants and animals working together!",
+          "key_concept": "Most food comes from plants or animals, and farmers grow it for us"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Look at your lunch today. For each item, answer: Does it come from a plant or an animal? Rice → plant. Milk → animal. Dal → plant. Egg → animal. Make a tally chart: plant foods vs animal foods.",
+          "key_concept": "Tracing food to its source builds appreciation for farmers and nature"
+        }
+      ],
+      "learning_objectives": [
+        "Classify food items as coming from plants or animals",
+        "Understand that farmers grow and produce our food",
+        "Appreciate the journey food takes before reaching us"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which food item comes from an animal? A) Rice B) Dal C) Milk D) Mango",
+          "answer": "C) Milk",
+          "explanation": "Milk comes from animals — mainly cows and buffaloes. Rice, dal, and mango all come from plants."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Wheat, rice, and vegetables are grown by ___ on farms.",
+          "answer": "farmers",
+          "explanation": "Farmers grow crops on agricultural land using seeds, soil, water, and sunlight."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two foods that come from plants and two that come from animals.",
+          "answer": "Plant: rice and tomato (or any vegetables/fruits/grains). Animal: milk and egg (or honey, meat, fish).",
+          "explanation": "Plants give us grains, vegetables, and fruits. Animals give us milk, eggs, meat, and honey."
+        }
+      ],
+      "vocabulary": [
+        {"word": "farmer", "meaning": "a person who grows crops and rears animals for food"},
+        {"word": "crop", "meaning": "a plant grown in large quantities for food — like wheat, rice, or cotton"},
+        {"word": "dairy", "meaning": "food products made from milk — like curd, butter, cheese, and ghee"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Food just comes from shops.",
+          "correct": "Food is grown by farmers on farms and then brought to shops. Shops sell it — they do not make it."
+        }
+      ]
+    }
+  ]
+}

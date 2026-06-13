@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Addition",
+    "chapter_number": 2,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_add_001",
+      "title": "Adding Two-Digit Numbers Without Carrying",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "To add two-digit numbers without carrying: add the ones digits first, then add the tens digits separately. Example: 34 + 25. Ones: 4 + 5 = 9. Tens: 3 + 2 = 5. Answer: 59. No carrying is needed when the sum of the ones digits is 9 or less. Always write numbers in columns — ones under ones, tens under tens.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A school tuck shop sells 23 samosas in the morning and 35 in the afternoon. Total samosas sold: 23 + 35. Ones: 3 + 5 = 8. Tens: 2 + 3 = 5. Total = 58 samosas. Addition without carrying is how shopkeepers do quick mental totals all day.",
+          "key_concept": "Column addition (ones first, then tens) is a systematic method that scales to any size number"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Use base-10 blocks (or draw them): represent 24 with 2 ten-rods and 4 unit-cubes. Represent 35 with 3 ten-rods and 5 unit-cubes. Combine. Count total rods and cubes. Write the answer. Repeat with 41 + 38.",
+          "key_concept": "Physical blocks make the abstract column-addition process visible and understandable"
+        }
+      ],
+      "learning_objectives": [
+        "Add any two two-digit numbers whose ones sum is 9 or less",
+        "Set up a column addition correctly (ones under ones, tens under tens)",
+        "Verify addition by switching the order (35 + 24 = 24 + 35)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 42 + 36? A) 78 B) 68 C) 70 D) 88",
+          "answer": "A) 78",
+          "explanation": "Ones: 2 + 6 = 8. Tens: 4 + 3 = 7. Answer: 78."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "31 + 47 = ___",
+          "answer": "78",
+          "explanation": "Ones: 1 + 7 = 8. Tens: 3 + 4 = 7. Answer: 78."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A library has 54 storybooks and 33 science books. How many books are there in total?",
+          "answer": "54 + 33 = 87 books. (Ones: 4 + 3 = 7. Tens: 5 + 3 = 8.)",
+          "explanation": "Total means we add. Column addition: ones first (7), then tens (8) = 87."
+        }
+      ],
+      "vocabulary": [
+        {"word": "column addition", "meaning": "a method of adding numbers by writing them one below the other, aligned by place value"},
+        {"word": "sum", "meaning": "the result of adding two or more numbers together"},
+        {"word": "addend", "meaning": "each of the numbers being added in an addition problem — in 23 + 35, both 23 and 35 are addends"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You can add the tens first, then the ones.",
+          "correct": "Actually you can — both methods give the same answer. But the standard column method (ones first) is important to learn first because carrying only makes sense when you start with the ones column."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_add_002",
+      "title": "Adding with Carrying (Regrouping)",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Carrying (regrouping) is needed when the ones digits add up to 10 or more. Example: 47 + 35. Ones: 7 + 5 = 12. Write 2 in the ones place, carry 1 to the tens place. Tens: 4 + 3 + 1 (carried) = 8. Answer: 82. The carried '1' represents one extra ten — you are regrouping 12 ones as 1 ten and 2 ones.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A fruit seller has 48 oranges in one basket and 37 in another. Total: 48 + 37. Ones: 8 + 7 = 15. Can't fit 15 in the ones place — write 5, carry 1 ten. Tens: 4 + 3 + 1 = 8. Total: 85 oranges. The carrying step is how the decimal system handles 'overflow' from one column to the next.",
+          "key_concept": "Carrying is not a trick — it is the natural consequence of our base-10 system where 10 ones become 1 ten"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Use 10 unit cubes. Add 8 cubes + 6 cubes = 14 cubes. You cannot write '14' in the ones column — so bundle 10 cubes into a ten-rod and carry it to the tens column. You have 4 leftover cubes (ones place) and 1 extra ten-rod (carry). This is physically what happens when you carry in addition.",
+          "key_concept": "Physically bundling 10 ones into 1 ten shows why carrying works — it is not magic, it is regrouping"
+        }
+      ],
+      "learning_objectives": [
+        "Recognise when carrying is needed (ones sum ≥ 10)",
+        "Correctly carry the tens value to the tens column",
+        "Add two two-digit numbers with carrying and check the answer"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 56 + 28? A) 74 B) 84 C) 94 D) 76",
+          "answer": "B) 84",
+          "explanation": "Ones: 6 + 8 = 14. Write 4, carry 1. Tens: 5 + 2 + 1 = 8. Answer: 84."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "In 65 + 27 = ___, the ones column gives 5 + 7 = 12. We write ___ and carry ___.",
+          "answer": "92; write 2, carry 1",
+          "explanation": "12 ones = 1 ten + 2 ones. Write 2 in ones place, carry 1 to tens. Tens: 6 + 2 + 1 = 9. Answer: 92."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A school has 67 boys and 45 girls. How many students are there in total? Show your working.",
+          "answer": "67 + 45. Ones: 7 + 5 = 12 → write 2, carry 1. Tens: 6 + 4 + 1 = 11 → write 1, carry 1. Hundreds: 1. Answer: 112.",
+          "explanation": "This problem needs TWO carries — the ones overflow AND the tens overflow. This is how addition extends naturally beyond 100."
+        }
+      ],
+      "vocabulary": [
+        {"word": "carrying", "meaning": "moving a value to the next higher place value column when a column's sum reaches 10 or more"},
+        {"word": "regrouping", "meaning": "another name for carrying — changing 10 ones into 1 ten, or 10 tens into 1 hundred"},
+        {"word": "place value", "meaning": "the value of a digit based on its position in a number — ones, tens, hundreds"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "When you carry, you add the number to the wrong column.",
+          "correct": "The carried digit goes to the NEXT column to the LEFT (higher place value). You carry 1 ten to the tens column, not back to the ones column."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_add_003",
+      "title": "Mental Addition Strategies",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "Mental addition means solving addition in your head without writing. Key strategies: (1) Make-a-10: 8 + 7 → take 2 from 7, give to 8 → 10 + 5 = 15. (2) Add tens first: 34 + 22 → 34 + 20 = 54, then + 2 = 56. (3) Near-doubles: 6 + 7 = 6 + 6 + 1 = 13. These strategies build number fluency — the ability to manipulate numbers flexibly.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A shopkeeper gives change: item costs ₹37, you give ₹50. Change = 50 − 37. But shopkeeper thinks: 37 + 3 = 40, then 40 + 10 = 50 — so change is 3 + 10 = ₹13. This is mental addition (counting up from 37 to 50) — faster and more reliable than column subtraction under pressure.",
+          "key_concept": "Mental addition strategies are tools — the faster you can choose the right one, the more powerful your number sense becomes"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Flash card race: show addition cards (7 + 8, 6 + 9, 5 + 7...). First person to call out the correct answer using make-a-10 gets a point. Practice until make-a-10 becomes instant. Time yourself — can you answer 10 problems in under 30 seconds?",
+          "key_concept": "Fluency comes from repeated timed practice — not repetition for its own sake but developing automatic recall"
+        }
+      ],
+      "learning_objectives": [
+        "Use the make-a-10 strategy for single-digit additions",
+        "Add a two-digit number and a single-digit number mentally using decomposition",
+        "Choose the most efficient strategy for a given addition problem"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Using make-a-10, what is 9 + 6? A) 14 B) 15 C) 16 D) 13",
+          "answer": "B) 15",
+          "explanation": "Take 1 from 6, give to 9: 9 + 1 = 10, then 10 + 5 = 15. Make-a-10 works because 10 is easy to work with."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Using 'add tens first': 46 + 23 = 46 + 20 + ___ = ___ + 3 = ___",
+          "answer": "46 + 20 = 66; 66 + 3 = 69",
+          "explanation": "Break 23 into 20 + 3. Add the 20 first (easier), then add the 3. This avoids carrying and keeps the calculation simple."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Using near-doubles: what is 7 + 8? Explain your strategy, then use it for 14 + 15.",
+          "answer": "7 + 8: near-doubles: 7 + 7 = 14, then + 1 = 15. For 14 + 15: 14 + 14 = 28, then + 1 = 29.",
+          "explanation": "Near-doubles (n + n+1) is always double-n + 1. This pattern extends to any pair of consecutive numbers."
+        }
+      ],
+      "vocabulary": [
+        {"word": "make-a-ten", "meaning": "a mental strategy where you move ones from one addend to another to create the number 10, making addition easier"},
+        {"word": "decompose", "meaning": "to break a number into parts — like splitting 23 into 20 + 3 to make addition easier"},
+        {"word": "number fluency", "meaning": "the ability to work with numbers quickly and flexibly, choosing the most efficient strategy"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "There is only one correct way to add — the column method.",
+          "correct": "There are many valid strategies. The column method is reliable for large numbers, but mental strategies are faster for small numbers. Mathematicians use the most efficient method for each situation."
+        }
+      ]
+    }
+  ]
+}

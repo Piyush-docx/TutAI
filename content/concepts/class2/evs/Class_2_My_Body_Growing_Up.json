@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "My Body — Growing Up",
+    "chapter_number": 4,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_mbg_001",
+      "title": "How Our Body Grows",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "From birth to adulthood, our bodies change continuously. As babies we cannot walk, talk, or feed ourselves. By Class 2, we can run, read, write, and think. Growth happens because our cells multiply and our organs develop. Good food, enough sleep, exercise, and cleanliness all support healthy growth. Every child grows at their own pace — taller, shorter, heavier, or lighter than classmates is all normal.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look at your own baby photos compared to how you look now. Your height has roughly tripled since birth. Your brain has grown so much that you can now read these words — something impossible as a baby. Yet you still have years of growth ahead. By the time you are an adult, every organ in your body will be several times larger than it is today.",
+          "key_concept": "Growth is continuous, natural, and unique to each person — comparison with others is misleading"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Measure your height and write it down. Ask your parent what your height was at birth (about 50 cm). Calculate: how many times taller are you now than at birth? Discuss: what helped you grow — food, sleep, exercise, or all three?",
+          "key_concept": "Connecting personal growth data to the concept makes it real and memorable"
+        }
+      ],
+      "learning_objectives": [
+        "Describe 3 ways the body changes from birth to age 7",
+        "List 4 things that support healthy growth",
+        "Understand that all children grow at different rates — variation is normal"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these helps our body grow properly? A) Eating junk food only B) Sleeping 10–11 hours, eating nutritious food, and exercising C) Watching TV all day D) Skipping meals to stay thin",
+          "answer": "B) Sleeping 10–11 hours, eating nutritious food, and exercising",
+          "explanation": "Growth hormones are released mainly during sleep. Nutritious food provides building blocks. Exercise strengthens muscles and bones — all three work together."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Children aged 7–8 should sleep about ___ hours every night to support healthy growth.",
+          "answer": "10–11 hours",
+          "explanation": "During sleep, the body releases growth hormones and repairs itself. School-age children need 10–11 hours; adults need 7–8."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rohan is shorter than all his classmates and feels sad about it. What would you tell him?",
+          "answer": "Every child grows at their own pace determined by genetics. Being shorter now does not mean he will always be shorter. Good nutrition, sleep, and exercise matter more than comparing heights.",
+          "explanation": "Height is largely genetic. Bullying or comparing heights is harmful. Children need reassurance that growth variation is completely normal."
+        }
+      ],
+      "vocabulary": [
+        {"word": "growth", "meaning": "the process of getting bigger, stronger, and more developed over time"},
+        {"word": "nutrition", "meaning": "the food and nutrients the body needs to grow and stay healthy"},
+        {"word": "hormone", "meaning": "a chemical messenger made by the body that controls processes like growth, digestion, and mood"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Taller children are healthier than shorter children.",
+          "correct": "Height is mostly determined by genetics. A shorter child can be perfectly healthy. Health depends on nutrition, exercise, sleep, and being free from illness — not on height."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_mbg_002",
+      "title": "Internal Organs — Heart, Lungs, Brain, and Stomach",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Inside our body, organs work constantly to keep us alive. The heart pumps blood to every part of the body. The lungs take in oxygen when we breathe in and release carbon dioxide when we breathe out. The brain controls all actions — thinking, feeling, moving, and remembering. The stomach breaks down food into smaller parts the body can use. All organs work together — if one is harmed, others suffer.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Place your hand on your chest — feel your heart beating. It beats about 90–100 times per minute for a 7-year-old (that is over 50,000 times a day!). Now take a deep breath — that is your lungs expanding. Your brain is reading these words right now. Your stomach is digesting your last meal. All four organs are working simultaneously, right now, without you asking them to.",
+          "key_concept": "Internal organs work automatically 24/7 — we do not think about them, but we must protect them"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a simple outline of a human body. Draw and colour 4 organs in their correct positions: heart (left chest), lungs (both sides of chest), brain (head), stomach (middle abdomen). Write one sentence about each organ's job.",
+          "key_concept": "Drawing organs in correct positions builds spatial understanding of the body"
+        }
+      ],
+      "learning_objectives": [
+        "Name 4 internal organs and describe each one's main function",
+        "Understand that organs work continuously without conscious control",
+        "Know the approximate location of each organ in the body"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which organ pumps blood to every part of the body? A) Lungs B) Stomach C) Brain D) Heart",
+          "answer": "D) Heart",
+          "explanation": "The heart is a muscular pump that contracts rhythmically to push blood through blood vessels to every cell in the body."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "When we breathe in, our ___ take in oxygen. When we breathe out, they release carbon dioxide.",
+          "answer": "lungs",
+          "explanation": "The lungs exchange gases — oxygen in, carbon dioxide out. This gas exchange happens with every breath, about 15–20 times per minute."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A person smokes cigarettes for many years. Which organs would be most affected and why?",
+          "answer": "Lungs: smoke damages the tiny air sacs, reducing oxygen intake. Heart: nicotine hardens arteries, making the heart work harder. Brain: reduced oxygen affects thinking and memory.",
+          "explanation": "Smoking damages multiple organs — not just the lungs. This is why doctors call it the single most preventable cause of death worldwide."
+        }
+      ],
+      "vocabulary": [
+        {"word": "organ", "meaning": "a group of tissues that work together to perform a specific function — like the heart, lungs, or brain"},
+        {"word": "carbon dioxide", "meaning": "a waste gas produced by cells during energy release — breathed out by the lungs"},
+        {"word": "digest", "meaning": "to break down food into simpler substances the body can absorb and use"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The heart is on the left side of the chest.",
+          "correct": "The heart is roughly in the centre of the chest, slightly tilted to the left. The heartbeat feels stronger on the left side because that ventricle is more muscular, but the organ itself is central."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_mbg_003",
+      "title": "Healthy Habits for a Growing Body",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Healthy habits protect our growing body and help it reach its full potential. Key habits include: eating a balanced diet (grains, vegetables, fruits, protein, dairy), drinking 6–8 glasses of water daily, sleeping 10–11 hours, exercising for at least 60 minutes, washing hands before eating and after using the toilet, brushing teeth twice daily, and keeping nails trimmed and clean. Bad habits like eating junk food, staying up late, and not bathing invite illness.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Sunita and Ritu are classmates. Sunita sleeps by 9 PM, eats dal-roti-vegetables, runs during recess, and drinks water throughout the day. Ritu eats chips and cold drinks, sleeps at midnight watching screens, and avoids exercise. By Class 5, Sunita has better concentration, fewer sick days, and more energy. Same age, same school — habits made the difference.",
+          "key_concept": "Healthy habits compound over years — small daily choices have large long-term effects on health"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Create a 'My Healthy Day' schedule. Plan: wake-up time, exercise time, meal times (with what to eat), school, water intake (mark each glass), screen time limit, and sleep time. Discuss with class — what is most difficult to follow and why?",
+          "key_concept": "Planning a healthy day makes abstract health advice concrete and personal"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 6 healthy daily habits",
+        "Explain why each habit matters — not just what to do but why",
+        "Identify 3 unhealthy habits and their consequences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How many glasses of water should a 7–8-year-old drink daily? A) 1–2 B) 3–4 C) 6–8 D) 12–15",
+          "answer": "C) 6–8",
+          "explanation": "Children need 6–8 glasses (about 1.5–2 litres) of water daily. Water regulates temperature, carries nutrients, and removes waste from cells."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "We should brush our teeth ___ times a day — once in the morning and once before bed.",
+          "answer": "two / twice",
+          "explanation": "Morning brushing removes bacteria that built up overnight. Before-bed brushing removes food from teeth so bacteria cannot feed on it all night."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Ramesh skips breakfast every day because he is not hungry in the morning. What problems might this cause, and what advice would you give him?",
+          "answer": "Without breakfast, his body has no fuel after 8–10 hours of overnight fasting. He will feel tired, find it hard to concentrate, and may overeat at lunch. Advice: eat a light breakfast like a banana, dal-roti, or idli — something easy and quick.",
+          "explanation": "Breakfast literally 'breaks the fast' of the night. The brain needs glucose from food to function — skipping it impairs memory and concentration."
+        }
+      ],
+      "vocabulary": [
+        {"word": "balanced diet", "meaning": "a diet that contains the right amounts of all food groups — grains, proteins, fats, vitamins, minerals, and water"},
+        {"word": "hygiene", "meaning": "practices that maintain cleanliness and prevent the spread of disease"},
+        {"word": "concentration", "meaning": "the ability to focus attention on a task — affected by sleep, food, and exercise"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Vitamins and supplements can replace a healthy diet.",
+          "correct": "Supplements provide isolated nutrients but cannot replace the hundreds of beneficial compounds in whole foods. A balanced diet of real food is always better than pills."
+        }
+      ]
+    }
+  ]
+}

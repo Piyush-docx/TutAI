@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "दान का हिसाब",
+    "chapter_number": 7,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c7_001",
+      "title": "दान और उदारता — मूल्य-शिक्षा",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for दान और उदारता — मूल्य-शिक्षा.",
+          "key_concept": "दान और उदारता — मूल्य-शिक्षा"
+        }
+      ],
+      "learning_objectives": [
+        "दान और उदारता — मूल्य-शिक्षा को समझना",
+        "दान और उदारता — मूल्य-शिक्षा से जुड़े प्रश्नों के उत्तर देना",
+        "दान और उदारता — मूल्य-शिक्षा को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for दान और उदारता — मूल्य-शिक्षा",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "दान और उदारता",
+          "meaning": "दान और उदारता — मूल्य-शिक्षा से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "दान और उदारता — मूल्य-शिक्षा को समझना कठिन है।",
+          "correct": "दान और उदारता — मूल्य-शिक्षा को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c7_002",
+      "title": "गणना और व्यावहारिक गणित — हिंदी में",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for गणना और व्यावहारिक गणित — हिंदी में.",
+          "key_concept": "गणना और व्यावहारिक गणित — हिंदी में"
+        }
+      ],
+      "learning_objectives": [
+        "गणना और व्यावहारिक गणित — हिंदी में को समझना",
+        "गणना और व्यावहारिक गणित — हिंदी में से जुड़े प्रश्नों के उत्तर देना",
+        "गणना और व्यावहारिक गणित — हिंदी में को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for गणना और व्यावहारिक गणित — हिंदी में",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "गणना और व्यावहारिक गणित",
+          "meaning": "गणना और व्यावहारिक गणित — हिंदी में से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "गणना और व्यावहारिक गणित — हिंदी में को समझना कठिन है।",
+          "correct": "गणना और व्यावहारिक गणित — हिंदी में को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c7_003",
+      "title": "कहानी की संरचना — आरंभ, मध्य, अंत",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for कहानी की संरचना — आरंभ, मध्य, अंत.",
+          "key_concept": "कहानी की संरचना — आरंभ, मध्य, अंत"
+        }
+      ],
+      "learning_objectives": [
+        "कहानी की संरचना — आरंभ, मध्य, अंत को समझना",
+        "कहानी की संरचना — आरंभ, मध्य, अंत से जुड़े प्रश्नों के उत्तर देना",
+        "कहानी की संरचना — आरंभ, मध्य, अंत को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for कहानी की संरचना — आरंभ, मध्य, अंत",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "कहानी की संरचना",
+          "meaning": "कहानी की संरचना — आरंभ, मध्य, अंत से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "कहानी की संरचना — आरंभ, मध्य, अंत को समझना कठिन है।",
+          "correct": "कहानी की संरचना — आरंभ, मध्य, अंत को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c7_004",
+      "title": "पात्र-चरित्र — ईमानदारी बनाम लालच",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for पात्र-चरित्र — ईमानदारी बनाम लालच.",
+          "key_concept": "पात्र-चरित्र — ईमानदारी बनाम लालच"
+        }
+      ],
+      "learning_objectives": [
+        "पात्र-चरित्र — ईमानदारी बनाम लालच को समझना",
+        "पात्र-चरित्र — ईमानदारी बनाम लालच से जुड़े प्रश्नों के उत्तर देना",
+        "पात्र-चरित्र — ईमानदारी बनाम लालच को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for पात्र-चरित्र — ईमानदारी बनाम लालच",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "पात्र-चरित्र",
+          "meaning": "पात्र-चरित्र — ईमानदारी बनाम लालच से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "पात्र-चरित्र — ईमानदारी बनाम लालच को समझना कठिन है।",
+          "correct": "पात्र-चरित्र — ईमानदारी बनाम लालच को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c7_005",
+      "title": "शब्द-भंडार — धन और दान से जुड़े शब्द",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for शब्द-भंडार — धन और दान से जुड़े शब्द.",
+          "key_concept": "शब्द-भंडार — धन और दान से जुड़े शब्द"
+        }
+      ],
+      "learning_objectives": [
+        "शब्द-भंडार — धन और दान से जुड़े शब्द को समझना",
+        "शब्द-भंडार — धन और दान से जुड़े शब्द से जुड़े प्रश्नों के उत्तर देना",
+        "शब्द-भंडार — धन और दान से जुड़े शब्द को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for शब्द-भंडार — धन और दान से जुड़े शब्द",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "शब्द-भंडार",
+          "meaning": "शब्द-भंडार — धन और दान से जुड़े शब्द से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "शब्द-भंडार — धन और दान से जुड़े शब्द को समझना कठिन है।",
+          "correct": "शब्द-भंडार — धन और दान से जुड़े शब्द को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

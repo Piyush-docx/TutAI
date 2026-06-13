@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 3 — Zoo Manners",
+    "chapter_number": 3,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u3_001",
+      "title": "Pronouns — Replacing Nouns",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A pronoun replaces a noun to avoid repetition. Personal pronouns: I, you, he, she, it, we, they, me, him, her, us, them. Possessive pronouns: my, your, his, her, its, our, their. Rule: the pronoun must agree with the noun it replaces — use 'she' for a female, 'they' for multiple people. Without pronouns, sentences become awkwardly repetitive.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Without pronouns: 'Rohit went to the zoo. Rohit saw a tiger. Rohit fed the tiger. The tiger looked at Rohit.' With pronouns: 'Rohit went to the zoo. He saw a tiger. He fed it. It looked at him.' Pronouns make text flow naturally. Newspapers, stories, and conversations all rely heavily on pronouns. India's Constitution uses 'it' to refer to the state and 'they' for citizens throughout its 448 articles.",
+          "key_concept": "Pronouns prevent repetition and make language flow — without them, every sentence would repeat the same nouns constantly"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Rewrite exercise: 'The lion yawned. The lion showed the lion's teeth. The lion closed the lion's mouth.' Replace every repeated noun with the correct pronoun. Read both versions aloud — which sounds more natural? Discuss: why do we use pronouns?",
+          "key_concept": "Comparing noun-heavy text with pronoun-replaced text reveals exactly what pronouns do — make language natural and readable"
+        }
+      ],
+      "learning_objectives": [
+        "Identify and use personal pronouns (I, he, she, it, we, they) correctly",
+        "Match pronouns to the nouns they replace (pronoun-antecedent agreement)",
+        "Replace repeated nouns with appropriate pronouns in a passage"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Choose the correct pronoun: 'The elephant raised ___ trunk.' A) his B) her C) its D) their",
+          "answer": "C) its",
+          "explanation": "'Its' is the possessive pronoun for a non-human animal when the gender is not specified. 'The elephant raised its trunk.' If the gender were specified (e.g., a female elephant), 'her' would be used."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Replace the nouns: 'Kavya and Rohan went to the zoo. Kavya and Rohan saw giraffes. The giraffes had long necks.'",
+          "answer": "Kavya and Rohan went to the zoo. They saw giraffes. They/The giraffes had long necks.",
+          "explanation": "'Kavya and Rohan' = they (plural). 'The giraffes' = they (plural)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write 3 sentences about your favourite animal without using the animal's name more than once. Use pronouns for the remaining references.",
+          "answer": "Example: 'I love tigers. They are the national animal of India. Their stripes make them unique.' (Tiger named once; replaced by they/their/them.)",
+          "explanation": "The first reference uses the noun; all subsequent references use pronouns. This is how all good writing handles repeated references."
+        }
+      ],
+      "vocabulary": [
+        {"word": "pronoun", "meaning": "a word that replaces a noun to avoid repetition — I, he, she, it, we, they, me, him, her"},
+        {"word": "antecedent", "meaning": "the noun that a pronoun refers back to — in 'The lion opened its mouth', lion is the antecedent of its"},
+        {"word": "possessive pronoun", "meaning": "a pronoun that shows ownership — my, your, his, her, its, our, their"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "'It' can only be used for objects, not animals.",
+          "correct": "'It' can be used for animals when the gender is unspecified. Once an animal's gender is known (or when writing about a pet with personality), 'he' or 'she' is also acceptable."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u3_002",
+      "title": "Singular and Plural Nouns",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Singular means one; plural means more than one. Regular plural rules: add -s (lion → lions, book → books). Add -es when noun ends in -s, -sh, -ch, -x, -o (bus → buses, fox → foxes, mango → mangoes). Change -y to -ies when preceded by a consonant (baby → babies, city → cities). Irregular plurals: child → children, mouse → mice, tooth → teeth, foot → feet, man → men.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's National Zoo in Delhi has: 1 white tiger (singular) but many deer (same form — deer is its own plural). India has 18 teeth in a child's milk set — 'teeth' is the irregular plural of tooth. The plural 'children' (not 'childs') and 'women' (not 'womans') are among the most commonly misspelled words in English. Irregular plurals must be memorised — they cannot be predicted from rules.",
+          "key_concept": "Plural rules handle most words, but English has irregular plurals that must be memorised — there is no shortcut for child/children"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Zoo plural game: you are at a zoo. You see one of each animal. Your friend sees many. You say the singular; your friend says the plural. Start: 'I see a monkey.' Friend: 'I see many monkeys.' Continue with: ox, wolf, deer, cactus, leaf, child, goose. Notice which follow rules and which are irregular.",
+          "key_concept": "Applying plural rules in a game format builds automatic recall — students notice patterns and exceptions through repeated use"
+        }
+      ],
+      "learning_objectives": [
+        "Apply -s, -es, and -ies plural rules to regular nouns",
+        "Recognise and use the 8 most common irregular plurals",
+        "Correctly pluralise nouns in written sentences"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the plural of 'mango'? A) mangos B) mangoes C) mangies D) mangoeses",
+          "answer": "B) mangoes",
+          "explanation": "Nouns ending in -o that refer to living things or natural objects usually take -es: mango → mangoes, tomato → tomatoes. (Some exceptions: piano → pianos, radio → radios.)"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Write the plurals: child → ___, tooth → ___, leaf → ___, city → ___, watch → ___.",
+          "answer": "children, teeth, leaves, cities, watches",
+          "explanation": "Child/children, tooth/teeth = irregular. Leaf/leaves = -f to -ves. City/cities = -y to -ies (consonant before y). Watch/watches = add -es (ends in -ch)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Find and correct ALL plural errors: 'The childrens fed the deers. Two mouses ran past three foxs. The womans bought five mangos.'",
+          "answer": "The children fed the deer. Two mice ran past three foxes. The women bought five mangoes.",
+          "explanation": "children (not childrens); deer (same form singular and plural); mice (not mouses); foxes (ends in x, add -es); women (not womans); mangoes (living thing ending in -o)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "singular", "meaning": "referring to one person, animal, or thing"},
+        {"word": "plural", "meaning": "referring to more than one — most plurals add -s or -es"},
+        {"word": "irregular plural", "meaning": "a plural that does not follow the standard -s/-es rule and must be memorised — child/children, mouse/mice"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You can always add -s to make any noun plural.",
+          "correct": "Many words need -es, -ies, or have entirely irregular plurals. 'Childs', 'deers', 'mouses', and 'tooths' are all wrong — the correct plurals are children, deer, mice, and teeth."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u3_003",
+      "title": "Writing — Describing an Animal",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A description paragraph gives a clear picture of a person, animal, or place. Structure: (1) Opening sentence naming the subject. (2) Physical appearance (colour, size, shape). (3) Behaviour (what it does, how it moves). (4) Interesting fact or closing sentence. Use specific nouns, precise adjectives, and vivid verbs to make the description come alive.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A wildlife biologist's field report uses precise description: 'The Bengal tiger (Panthera tigris tigris) is a large cat with orange fur and black transverse stripes. It weighs 200–310 kg. It stalks prey silently through tall grass and can leap 8–10 metres in a single bound.' Every word is chosen for precision. Vague description ('it is a big orange animal') would be scientifically useless. Good description serves a purpose.",
+          "key_concept": "Description is not decoration — it is information. Precise description communicates clearly; vague description communicates nothing"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Choose any animal from the zoo. Write a 4-sentence description paragraph using this structure: (1) [Animal] is a [adjective] [noun]. (2) It has [physical features]. (3) It [behaviour verb] [where/how]. (4) An interesting fact: [fact]. Read your description to a partner — can they guess the animal before you say its name?",
+          "key_concept": "If a partner can identify the animal from the description alone, the description is specific enough — this is the test of good descriptive writing"
+        }
+      ],
+      "learning_objectives": [
+        "Write a 4-sentence description paragraph with a clear structure",
+        "Use at least 3 adjectives and 2 vivid verbs in the description",
+        "Stay on topic — every sentence describes the subject, not unrelated things"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence belongs in a description of a giraffe? A) Elephants have big ears B) The giraffe's neck can reach 2 metres long C) Zebras have black and white stripes D) Lions are the king of the jungle",
+          "answer": "B) The giraffe's neck can reach 2 metres long",
+          "explanation": "A description must stay focused on the subject. All other sentences describe different animals — they do not belong in a giraffe description."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Improve this weak description by filling blanks with adjectives/verbs: 'The peacock is a ___ bird. It has ___ feathers. It ___ its tail in a ___ display.'",
+          "answer": "beautiful/colourful; long/shimmering/blue-green; spreads/fans; spectacular/dazzling. (Any precise adjective/verb is correct.)",
+          "explanation": "Adjectives describe appearance; vivid verbs describe behaviour. Both together create a complete picture."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Write a 4-sentence description of any animal you know well. Use the structure: what it is → appearance → behaviour → interesting fact.",
+          "answer": "Example (elephant): 'The elephant is the largest land animal on Earth. It has thick grey skin, large fan-shaped ears, and a long flexible trunk. It uses its trunk to drink, eat, and communicate with other elephants. An elephant can remember places and other elephants it met years ago.'",
+          "explanation": "Each sentence serves a purpose: naming, describing, behaviour, and fact. No sentence is wasted."
+        }
+      ],
+      "vocabulary": [
+        {"word": "description", "meaning": "writing that creates a clear picture of a person, place, or thing using specific details"},
+        {"word": "topic sentence", "meaning": "the first sentence of a paragraph that introduces the main idea of that paragraph"},
+        {"word": "precise", "meaning": "exact and accurate — precise language communicates clearly without ambiguity"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A longer description is always better.",
+          "correct": "A precise, well-chosen 4-sentence description can be better than a vague 10-sentence one. Quality of detail matters more than length — every sentence should add new, specific information."
+        }
+      ]
+    }
+  ]
+}

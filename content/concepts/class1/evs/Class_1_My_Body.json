@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "My Body",
+    "chapter_number": 4,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_mb_001",
+      "title": "External Parts of Our Body",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Our body has many external (outside) parts that we can see and touch. These include: head, neck, shoulders, arms, hands, fingers, chest, stomach, back, legs, feet, and toes. Each part has a specific use and helps us do different things.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "We use our hands to pick things up and write. We use our legs to walk and run. We use our eyes (on our head) to see. We use our ears to hear. Every part of the body has a job — none is useless!",
+          "key_concept": "Every external body part has a specific use and function"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Stand up. Touch your head, then your shoulders, then your knees, then your toes. Sing 'Head, Shoulders, Knees and Toes' to learn and remember body parts through action.",
+          "key_concept": "Touching and naming body parts connects names to real body locations"
+        }
+      ],
+      "learning_objectives": [
+        "Name the main external parts of the human body",
+        "State the use of at least 5 body parts",
+        "Identify body parts on a diagram or on their own body"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which part of the body do we use to smell? A) Eyes B) Ears C) Nose D) Tongue",
+          "answer": "C) Nose",
+          "explanation": "We smell things using our nose. Eyes are for seeing, ears for hearing, tongue for tasting."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "We use our ___ to walk, run, and jump.",
+          "answer": "legs",
+          "explanation": "Legs are the limbs that support our body and help us move from place to place."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name the body part used for each action: (a) writing (b) listening to music (c) kicking a ball",
+          "answer": "(a) hand/fingers (b) ears (c) foot/leg",
+          "explanation": "Hands write, ears hear, and feet/legs kick — each action uses a specific body part."
+        }
+      ],
+      "vocabulary": [
+        {"word": "external", "meaning": "on the outside — parts of the body we can see and touch"},
+        {"word": "limbs", "meaning": "the arms and legs of the body"},
+        {"word": "sense organ", "meaning": "a body part used to gather information — eyes, ears, nose, tongue, skin"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Fingers and toes are not important body parts.",
+          "correct": "Fingers help us grip, write, and feel. Toes help us balance when we stand and walk."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_mb_002",
+      "title": "Our Five Senses",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "We have five senses that help us understand the world around us. Sight (eyes) lets us see. Hearing (ears) lets us hear. Smell (nose) lets us smell. Taste (tongue) lets us taste. Touch (skin) lets us feel — hot, cold, soft, rough. Our senses work together to help us stay safe and enjoy life.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When you eat a mango: your EYES see its yellow colour, your NOSE smells its sweet fragrance, your TONGUE tastes its sweetness, your HANDS (SKIN) feel its smooth skin, and you might HEAR the sound of slurping juice! All five senses working together.",
+          "key_concept": "The five senses — sight, hearing, smell, taste, touch — help us experience everything"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Close your eyes. Your teacher places an object in your hand. Use TOUCH to feel it — is it hard or soft, rough or smooth, cold or warm? Now open your eyes and use SIGHT. Smell it. Which senses gave the most information?",
+          "key_concept": "Senses can be used one at a time to understand which provides what information"
+        }
+      ],
+      "learning_objectives": [
+        "Name the five senses and their corresponding sense organs",
+        "Understand what information each sense gives us",
+        "Appreciate the importance of protecting our sense organs"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which sense organ helps us hear music? A) Eyes B) Nose C) Ears D) Tongue",
+          "answer": "C) Ears",
+          "explanation": "We hear sounds — music, voices, alarms — using our ears."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "We use our ___ to taste whether food is sweet, sour, salty, or bitter.",
+          "answer": "tongue",
+          "explanation": "The tongue has taste buds that detect sweet, sour, salty, bitter, and spicy flavours."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name the sense used in each situation: (a) You know milk is sour. (b) You feel a thorn in your finger. (c) You see a car coming.",
+          "answer": "(a) Taste (b) Touch (c) Sight",
+          "explanation": "Taste detects sour milk, touch detects pain from a thorn, sight spots the approaching car."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sense", "meaning": "the ability to see, hear, smell, taste, or touch"},
+        {"word": "sense organ", "meaning": "a body part that collects information — eyes, ears, nose, tongue, skin"},
+        {"word": "taste", "meaning": "the sense that tells us how food or drink tastes — sweet, sour, salty, bitter"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Sight is the most important sense.",
+          "correct": "All five senses are important. People who are blind rely more on hearing and touch. Each sense provides unique, irreplaceable information."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_mb_003",
+      "title": "Keeping Our Body Clean and Healthy",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "We must take care of our body to stay healthy. Good hygiene habits include bathing daily, brushing teeth twice a day, washing hands before eating and after using the toilet, cutting nails, and washing hair regularly. Eating healthy food, drinking clean water, sleeping enough, and exercising also keep our body strong.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Priya wakes up, brushes her teeth, and bathes. She washes her hands before breakfast. After playing outside, she washes her hands again before eating. At night she brushes her teeth before sleeping. These habits protect her from germs and illness.",
+          "key_concept": "Daily hygiene habits protect us from germs and disease"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make a 'My Health Habits' checklist: Brush teeth ✓, Bath ✓, Wash hands before eating ✓, Eat vegetables ✓, Sleep 8 hours ✓. Tick each habit you did today. Which habits do you do every day?",
+          "key_concept": "A checklist makes healthy habits visible and builds self-awareness"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 5 hygiene habits that keep the body clean",
+        "Understand why washing hands is especially important",
+        "Connect healthy eating and sleep to a healthy body"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "When should we wash our hands? A) Only before dinner B) Once a week C) Before eating and after using the toilet D) Only when they look dirty",
+          "answer": "C) Before eating and after using the toilet",
+          "explanation": "Hands pick up germs easily. Washing before eating prevents germs entering the body. Washing after the toilet prevents spreading germs."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "We should brush our teeth ___ times a day — once in the morning and once at night.",
+          "answer": "two / 2",
+          "explanation": "Brushing twice a day removes food particles and prevents cavities and gum disease."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rohan never washes his hands before eating. What might happen to him?",
+          "answer": "He might get stomach infections, diarrhoea, or fall sick because of the germs on his hands entering his body through food.",
+          "explanation": "Unwashed hands carry germs and bacteria that cause stomach problems and infections when they enter the body."
+        }
+      ],
+      "vocabulary": [
+        {"word": "hygiene", "meaning": "keeping oneself and one's surroundings clean to prevent disease"},
+        {"word": "germs", "meaning": "tiny living things (bacteria, viruses) that can cause illness"},
+        {"word": "healthy", "meaning": "being free from illness and having a strong, well-functioning body"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Bathing once a week is enough.",
+          "correct": "We should bathe daily to remove sweat, dirt, and germs that accumulate on the skin every day."
+        }
+      ]
+    }
+  ]
+}

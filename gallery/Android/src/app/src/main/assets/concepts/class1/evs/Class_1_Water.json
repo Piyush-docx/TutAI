@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Water",
+    "chapter_number": 6,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_wa_001",
+      "title": "Uses of Water",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Water is essential for life. We use water for drinking, cooking, bathing, washing clothes and utensils, and watering plants. Animals also drink water. Crops need water to grow. Factories use water. Without water, no living thing can survive — it is our most precious resource.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In one morning, Kavya uses water to: brush her teeth, bathe, drink a glass of water, have porridge (cooked in water), and water the tulsi plant on the balcony. She has used water 5 times before 9 AM — that's how important it is!",
+          "key_concept": "Water is used many times every day for drinking, cooking, cleaning, and more"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "For one day, make a tally of every time you use water. Count at the end of the day. Which use was most common — drinking, bathing, or washing? How many litres do you think you used?",
+          "key_concept": "Tallying water use builds awareness of how much we depend on it"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 5 uses of water in daily life",
+        "Understand that all living things need water",
+        "Appreciate that water is a precious and limited resource"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these does NOT use water? A) Cooking B) Bathing C) Reading a book D) Watering plants",
+          "answer": "C) Reading a book",
+          "explanation": "Reading a book does not require water. Cooking, bathing, and watering plants all use water."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Without water, no living thing can ___.",
+          "answer": "survive / live",
+          "explanation": "All living things — plants, animals, and humans — need water to stay alive and function."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name three ways water is used outside the home (not for drinking or bathing).",
+          "answer": "Watering crops/farms, putting out fires, making electricity (dams), washing cars, factories/industries",
+          "explanation": "Water is used in agriculture (growing food), industry, and emergency services — far beyond the home."
+        }
+      ],
+      "vocabulary": [
+        {"word": "essential", "meaning": "absolutely necessary — cannot do without it"},
+        {"word": "resource", "meaning": "something valuable that we use, like water, land, or fuel"},
+        {"word": "survive", "meaning": "to stay alive — all living things need water to survive"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Water is available everywhere so we don't need to save it.",
+          "correct": "Clean, fresh water is limited. Many people in the world do not have enough clean water — we must save and not waste it."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_wa_002",
+      "title": "Sources of Water",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Water comes from different sources. Natural sources include rain, rivers, lakes, ponds, and underground water (wells). Man-made sources include taps (piped water supply), hand pumps, and tanks. Rain is the main source of all fresh water — it fills rivers, lakes, and underground water stores.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In a city, water comes through taps from a water treatment plant. In a village, people might use a well or a hand pump. Near a river, people use river water. All of these ultimately get their water from rain.",
+          "key_concept": "Water reaches us from natural sources like rain and rivers, and man-made systems like pipes and tanks"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Ask at home: Where does your drinking water come from? Is it tap water, bottled water, a well, or a tanker? Draw the path of water from its source to your glass.",
+          "key_concept": "Tracing water from source to home builds understanding of water systems"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 4 sources of water",
+        "Understand that rain is the primary source of all fresh water",
+        "Know the difference between natural and man-made water sources"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the primary (main) source of all fresh water on Earth? A) Rivers B) Wells C) Rain D) Taps",
+          "answer": "C) Rain",
+          "explanation": "Rain fills rivers, lakes, and underground water tables. All other fresh water sources depend on rainfall."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Water that flows underground and can be accessed by digging is found in ___.",
+          "answer": "wells",
+          "explanation": "Wells are dug to reach underground water stored in rock and soil layers."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two natural and two man-made sources of water.",
+          "answer": "Natural: river, lake (or rain, pond, ocean). Man-made: tap/pipeline, well, hand pump, water tank.",
+          "explanation": "Natural sources exist in nature; man-made sources are built by people to collect and distribute water."
+        }
+      ],
+      "vocabulary": [
+        {"word": "source", "meaning": "the place where something comes from — the source of water is where it originates"},
+        {"word": "river", "meaning": "a large natural stream of water that flows into a sea or lake"},
+        {"word": "well", "meaning": "a deep hole dug in the ground to reach underground water"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Tap water has always been tap water.",
+          "correct": "Tap water originally came from rain or rivers — it is collected, cleaned, and then supplied through pipes."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_wa_003",
+      "title": "Saving Water — Why and How",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Fresh, clean water is limited. We must save water so that there is enough for everyone — today and in the future. We can save water by turning off taps when not in use, taking short showers, fixing leaking pipes, reusing water for plants, and not playing with water wastefully.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A dripping tap wastes about 20 litres of water every day — that is what a person drinks in 10 days! Just turning off a tap properly saves a lot. Watering plants with leftover cooking water also helps. Small actions save big amounts.",
+          "key_concept": "Small water-saving habits prevent enormous amounts of waste"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Spot three places in your home where water is wasted (dripping tap, water left running, long bath). Write or draw one water-saving action for each. Share your 'Save Water Plan' with your family.",
+          "key_concept": "Identifying waste and planning solutions turns awareness into action"
+        }
+      ],
+      "learning_objectives": [
+        "Explain why saving water is important",
+        "List at least 3 ways to save water at home",
+        "Develop a sense of responsibility toward water conservation"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which action wastes water? A) Turning off the tap while brushing teeth B) Taking a quick shower C) Leaving the tap running while soaping hands D) Watering plants with leftover water",
+          "answer": "C) Leaving the tap running while soaping hands",
+          "explanation": "Leaving the tap running when not actively using the water wastes litres every minute."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A ___ tap should be repaired immediately to stop water from being wasted.",
+          "answer": "leaking / dripping",
+          "explanation": "A leaking tap can waste thousands of litres over a year — it must be fixed as soon as possible."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your school tap is left running after a child forgets to turn it off. What would you do?",
+          "answer": "Turn off the tap and tell a teacher. It is everyone's responsibility to save water.",
+          "explanation": "Saving water is a community responsibility. Turning off a running tap and alerting adults prevents waste."
+        }
+      ],
+      "vocabulary": [
+        {"word": "conservation", "meaning": "careful use and protection of natural resources to prevent waste"},
+        {"word": "waste", "meaning": "to use more of something than is needed, carelessly"},
+        {"word": "drip", "meaning": "a small drop of liquid falling slowly — a dripping tap wastes water drop by drop"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "One person saving water makes no difference.",
+          "correct": "If every person saves even a little water, the total saving is enormous. Every drop counts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Time",
+    "chapter_number": 7,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_time_001",
+      "title": "Reading the Clock — Hours and Half-Hours",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A clock has 12 numbers, a short hour hand, and a long minute hand. The hour hand points to the hour. When the minute hand points to 12, it is exactly o'clock (e.g., 3 o'clock = 3:00). When the minute hand points to 6, it is half-past (30 minutes past the hour). The clock face is a circle divided into 12 equal parts. The minute hand travels all 12 sections in 60 minutes (one full hour).",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's railway timetable is one of the largest in the world — over 13,000 trains and 8,000 stations. If a train departs at 7:30 (half past 7) and arrives at 11:00, the journey takes 3 hours 30 minutes. Train conductors, passengers, and station staff must all read the clock accurately. A wrong clock reading can mean missing a train — or causing an accident between two trains on the same track.",
+          "key_concept": "Clock reading is not just a school skill — railways, hospitals, and schools run on exact time, and being off by 30 minutes has real consequences"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw 6 clock faces on a page. Show these times: 3:00, 7:30, 12:00, 5:30, 9:00, 11:30. For each, draw BOTH the hour hand (short, pointing at the number) and the minute hand (long, pointing at 12 for o'clock, at 6 for half-past). Check with a partner.",
+          "key_concept": "Drawing clock hands forces students to understand the relationship between the number positions and the hands"
+        }
+      ],
+      "learning_objectives": [
+        "Read a clock face to the nearest hour and half-hour",
+        "Draw clock hands for any given o'clock or half-past time",
+        "Explain what the hour hand and minute hand each represent"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "The hour hand points between 4 and 5. The minute hand points to 6. What time is it? A) 4:30 B) 5:30 C) 4:00 D) 5:00",
+          "answer": "A) 4:30",
+          "explanation": "Minute hand at 6 = half past = 30 minutes. Hour hand between 4 and 5 = we are past 4 but before 5 = 4 hours. So: 4:30 (half past four)."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "At half past 8, the minute hand points to ___ and the time is written as ___.",
+          "answer": "6; 8:30",
+          "explanation": "Half past any hour: minute hand at 6 (= 30 minutes). Half past 8 = 8:30."
+        },
+        {
+          "type": "problem_solving",
+          "question": "School starts at 8:00 and lunch is at 12:30. How many hours and minutes is that? If school ends at 3:00, how long is the school day?",
+          "answer": "8:00 to 12:30 = 4 hours 30 minutes. 8:00 to 3:00 = 7 hours.",
+          "explanation": "Count from 8 to 12 = 4 hours, plus 30 more minutes = 4 h 30 min. From 8 to 3: count 8→9→10→11→12→1→2→3 = 7 steps = 7 hours."
+        }
+      ],
+      "vocabulary": [
+        {"word": "hour hand", "meaning": "the short hand on a clock that points to the current hour"},
+        {"word": "minute hand", "meaning": "the long hand on a clock that shows how many minutes past the hour"},
+        {"word": "half-past", "meaning": "30 minutes past the hour — when the minute hand points to 6"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The long hand shows hours and the short hand shows minutes.",
+          "correct": "The SHORT hand shows hours, the LONG hand shows minutes. The long hand moves faster — it goes around the clock once every hour, while the short hand takes 12 hours for one full circle."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_time_002",
+      "title": "Reading the Clock — Quarter-Hours and 5-Minute Intervals",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "The clock face has 12 numbers. Each number represents 5 minutes (because 60 minutes ÷ 12 = 5). When the minute hand points to 3 = 15 minutes (quarter past). When it points to 9 = 45 minutes (quarter to the next hour). Count by 5s to read any time: hand at 7 = 7 × 5 = 35 minutes past the hour. This is why the 5-times table is so useful — it is built into every clock.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Bus timetables in Indian cities often run on 15-minute intervals: 8:00, 8:15, 8:30, 8:45, 9:00. If you arrive at the stop at 8:20, the next bus comes at 8:30 — you wait 10 minutes. If you missed the 8:15 bus at 8:17, you wait 13 minutes for the 8:30. Reading 5-minute intervals on a clock is the difference between catching your bus or missing it.",
+          "key_concept": "5-minute clock intervals are real-world transport, meeting, and appointment times — imprecise clock reading causes missed buses and late arrivals"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Skip count exercise: point at each number on a clock starting from 12. Say: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60. Practice until automatic. Then: your teacher says a number from 1 to 12. You say the minutes. Number 8? → 40 minutes. Number 11? → 55 minutes.",
+          "key_concept": "The 5-times table and the clock are the same pattern — mastering one instantly transfers to the other"
+        }
+      ],
+      "learning_objectives": [
+        "Read a clock to the nearest 5 minutes",
+        "Use 'quarter past', 'half past', 'quarter to', and 'o'clock' correctly",
+        "Identify the minute value of each number on the clock face (each number = 5 minutes)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "The minute hand points to 9. What time is it if the hour hand is near 6? A) 6:45 B) 6:09 C) 9:06 D) 9:30",
+          "answer": "A) 6:45",
+          "explanation": "Minute hand at 9 = 9 × 5 = 45 minutes. Hour hand near 6 (almost at 7) = 6 hours. Time = 6:45, also called 'quarter to seven'."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Quarter past 3 = ___:___. Quarter to 5 = ___:___.",
+          "answer": "3:15; 4:45",
+          "explanation": "Quarter past = 15 minutes past = :15. Quarter to 5 = 15 minutes before 5 = 4:45."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A train departs at 7:15 and arrives at 9:45. How long is the journey?",
+          "answer": "7:15 to 9:45. From 7:15 to 9:15 = 2 hours. From 9:15 to 9:45 = 30 minutes. Total = 2 hours 30 minutes.",
+          "explanation": "Count hours first (7:15 → 9:15 = 2 h), then count remaining minutes (9:15 → 9:45 = 30 min). Total: 2 h 30 min."
+        }
+      ],
+      "vocabulary": [
+        {"word": "quarter past", "meaning": "15 minutes after the hour — when the minute hand points to 3"},
+        {"word": "quarter to", "meaning": "15 minutes before the next hour — when the minute hand points to 9"},
+        {"word": "interval", "meaning": "the amount of time between two events or clock readings"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "'Quarter to 5' means 25 minutes past 5.",
+          "correct": "'Quarter to 5' means 15 minutes BEFORE 5 = 4:45. 'To' means approaching the next hour, not past the current one."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_time_003",
+      "title": "Days, Months, and Years — The Calendar",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "1 minute = 60 seconds. 1 hour = 60 minutes. 1 day = 24 hours. 1 week = 7 days. 1 year = 12 months = 365 days (366 in a leap year). Months have 28–31 days. The knuckle trick: make a fist — knuckle peaks are 31-day months (Jan, Mar, May, Jul, Aug, Oct, Dec); valleys are short months (Feb, Apr, Jun, Sep, Nov). February has 28 days normally, 29 in leap years (every 4 years).",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India has 3 national holidays: Republic Day (26 Jan), Independence Day (15 Aug), Gandhi Jayanti (2 Oct). Schools plan their calendar around these. The Indian academic year runs April to March — not January to December like a calendar year. A school calendar is a practical application of months, weeks, and days — planning 220 school days across 12 months requires careful calendar mathematics.",
+          "key_concept": "Calendar reading is how we navigate every year — school schedules, birthdays, holidays, and exams are all calendar problems"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make a personal calendar for next month. Write the days of the week across the top. Fill in the dates. Mark: 3 upcoming events (teacher's day, a birthday, a holiday). Answer: How many Sundays? How many weeks in the month? How many days until your birthday?",
+          "key_concept": "Building a personal calendar converts abstract calendar facts into a personally meaningful planning tool"
+        }
+      ],
+      "learning_objectives": [
+        "Name the 12 months in order and know the number of days in each",
+        "Use a calendar to find dates, count days between events, and identify days of the week",
+        "Convert between days and weeks, and weeks and months (approximately)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How many days are there in March? A) 28 B) 29 C) 30 D) 31",
+          "answer": "D) 31",
+          "explanation": "March is the 3rd month. Knuckle trick: Jan (knuckle=31), Feb (valley=28), March (knuckle=31). Or: 'March is marching with 31 big steps.'"
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A leap year has ___ days. Leap years are divisible by ___. The next leap year after 2024 is ___.",
+          "answer": "366 days; 4; 2028",
+          "explanation": "Leap years add a day to February (29 days). They occur every 4 years: 2020, 2024, 2028..."
+        },
+        {
+          "type": "problem_solving",
+          "question": "School exams start on 15th March and end on 28th March. How many days are the exams? (March has 31 days.)",
+          "answer": "From 15th to 28th March = 28 − 15 + 1 = 14 days.",
+          "explanation": "Count inclusive: from day 15 to day 28 = 28 − 15 = 13 gaps, but we include both the start and end day = 14 days."
+        }
+      ],
+      "vocabulary": [
+        {"word": "leap year", "meaning": "a year with 366 days (February has 29 days) — occurs every 4 years to keep the calendar aligned with Earth's orbit"},
+        {"word": "decade", "meaning": "a period of 10 years"},
+        {"word": "century", "meaning": "a period of 100 years — the 21st century started in 2001"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All months have 30 days.",
+          "correct": "Months have different lengths: 28/29 (Feb), 30 (Apr, Jun, Sep, Nov), and 31 (Jan, Mar, May, Jul, Aug, Oct, Dec). Use the knuckle trick to remember."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "पापा जब बच्चे थे",
+    "chapter_number": 4,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c4_001",
+      "title": "संस्मरण — यादों की कहानी",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for संस्मरण — यादों की कहानी.",
+          "key_concept": "संस्मरण — यादों की कहानी"
+        }
+      ],
+      "learning_objectives": [
+        "संस्मरण — यादों की कहानी को समझना",
+        "संस्मरण — यादों की कहानी से जुड़े प्रश्नों के उत्तर देना",
+        "संस्मरण — यादों की कहानी को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for संस्मरण — यादों की कहानी",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "संस्मरण",
+          "meaning": "संस्मरण — यादों की कहानी से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "संस्मरण — यादों की कहानी को समझना कठिन है।",
+          "correct": "संस्मरण — यादों की कहानी को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c4_002",
+      "title": "पीढ़ियों का फ़र्क — तब और अब",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for पीढ़ियों का फ़र्क — तब और अब.",
+          "key_concept": "पीढ़ियों का फ़र्क — तब और अब"
+        }
+      ],
+      "learning_objectives": [
+        "पीढ़ियों का फ़र्क — तब और अब को समझना",
+        "पीढ़ियों का फ़र्क — तब और अब से जुड़े प्रश्नों के उत्तर देना",
+        "पीढ़ियों का फ़र्क — तब और अब को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for पीढ़ियों का फ़र्क — तब और अब",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "पीढ़ियों का फ़र्क",
+          "meaning": "पीढ़ियों का फ़र्क — तब और अब से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "पीढ़ियों का फ़र्क — तब और अब को समझना कठिन है।",
+          "correct": "पीढ़ियों का फ़र्क — तब और अब को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c4_003",
+      "title": "परिवार और रिश्ते — पापा से जुड़ाव",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for परिवार और रिश्ते — पापा से जुड़ाव.",
+          "key_concept": "परिवार और रिश्ते — पापा से जुड़ाव"
+        }
+      ],
+      "learning_objectives": [
+        "परिवार और रिश्ते — पापा से जुड़ाव को समझना",
+        "परिवार और रिश्ते — पापा से जुड़ाव से जुड़े प्रश्नों के उत्तर देना",
+        "परिवार और रिश्ते — पापा से जुड़ाव को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for परिवार और रिश्ते — पापा से जुड़ाव",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "परिवार और रिश्ते",
+          "meaning": "परिवार और रिश्ते — पापा से जुड़ाव से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "परिवार और रिश्ते — पापा से जुड़ाव को समझना कठिन है।",
+          "correct": "परिवार और रिश्ते — पापा से जुड़ाव को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c4_004",
+      "title": "हास्य और ममता — लेखन में भाव",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for हास्य और ममता — लेखन में भाव.",
+          "key_concept": "हास्य और ममता — लेखन में भाव"
+        }
+      ],
+      "learning_objectives": [
+        "हास्य और ममता — लेखन में भाव को समझना",
+        "हास्य और ममता — लेखन में भाव से जुड़े प्रश्नों के उत्तर देना",
+        "हास्य और ममता — लेखन में भाव को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for हास्य और ममता — लेखन में भाव",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "हास्य और ममता",
+          "meaning": "हास्य और ममता — लेखन में भाव से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "हास्य और ममता — लेखन में भाव को समझना कठिन है।",
+          "correct": "हास्य और ममता — लेखन में भाव को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c4_005",
+      "title": "शब्द-भंडार — बचपन और परिवार के शब्द",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for शब्द-भंडार — बचपन और परिवार के शब्द.",
+          "key_concept": "शब्द-भंडार — बचपन और परिवार के शब्द"
+        }
+      ],
+      "learning_objectives": [
+        "शब्द-भंडार — बचपन और परिवार के शब्द को समझना",
+        "शब्द-भंडार — बचपन और परिवार के शब्द से जुड़े प्रश्नों के उत्तर देना",
+        "शब्द-भंडार — बचपन और परिवार के शब्द को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for शब्द-भंडार — बचपन और परिवार के शब्द",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "शब्द-भंडार",
+          "meaning": "शब्द-भंडार — बचपन और परिवार के शब्द से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "शब्द-भंडार — बचपन और परिवार के शब्द को समझना कठिन है।",
+          "correct": "शब्द-भंडार — बचपन और परिवार के शब्द को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

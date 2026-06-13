@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "class": 4,
+    "subject": "Hindi",
+    "chapter": "पढ़क्कू की सूझ",
+    "chapter_number": 11,
+    "curriculum": "NCERT Rimjhim 4",
+    "grade_level": "Class 4",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "hin_class4_c11_001",
+      "title": "समस्या-समाधान — बुद्धि और युक्ति",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for समस्या-समाधान — बुद्धि और युक्ति.",
+          "key_concept": "समस्या-समाधान — बुद्धि और युक्ति"
+        }
+      ],
+      "learning_objectives": [
+        "समस्या-समाधान — बुद्धि और युक्ति को समझना",
+        "समस्या-समाधान — बुद्धि और युक्ति से जुड़े प्रश्नों के उत्तर देना",
+        "समस्या-समाधान — बुद्धि और युक्ति को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for समस्या-समाधान — बुद्धि और युक्ति",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "समस्या-समाधान",
+          "meaning": "समस्या-समाधान — बुद्धि और युक्ति से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "समस्या-समाधान — बुद्धि और युक्ति को समझना कठिन है।",
+          "correct": "समस्या-समाधान — बुद्धि और युक्ति को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c11_002",
+      "title": "हास्य कहानी की भाषा-शैली",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for हास्य कहानी की भाषा-शैली.",
+          "key_concept": "हास्य कहानी की भाषा-शैली"
+        }
+      ],
+      "learning_objectives": [
+        "हास्य कहानी की भाषा-शैली को समझना",
+        "हास्य कहानी की भाषा-शैली से जुड़े प्रश्नों के उत्तर देना",
+        "हास्य कहानी की भाषा-शैली को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for हास्य कहानी की भाषा-शैली",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "हास्य कहानी की भाषा-",
+          "meaning": "हास्य कहानी की भाषा-शैली से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "हास्य कहानी की भाषा-शैली को समझना कठिन है।",
+          "correct": "हास्य कहानी की भाषा-शैली को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c11_003",
+      "title": "पढ़ने का महत्त्व — साक्षरता और ज्ञान",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for पढ़ने का महत्त्व — साक्षरता और ज्ञान.",
+          "key_concept": "पढ़ने का महत्त्व — साक्षरता और ज्ञान"
+        }
+      ],
+      "learning_objectives": [
+        "पढ़ने का महत्त्व — साक्षरता और ज्ञान को समझना",
+        "पढ़ने का महत्त्व — साक्षरता और ज्ञान से जुड़े प्रश्नों के उत्तर देना",
+        "पढ़ने का महत्त्व — साक्षरता और ज्ञान को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for पढ़ने का महत्त्व — साक्षरता और ज्ञान",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "पढ़ने का महत्त्व",
+          "meaning": "पढ़ने का महत्त्व — साक्षरता और ज्ञान से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "पढ़ने का महत्त्व — साक्षरता और ज्ञान को समझना कठिन है।",
+          "correct": "पढ़ने का महत्त्व — साक्षरता और ज्ञान को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c11_004",
+      "title": "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ.",
+          "key_concept": "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ"
+        }
+      ],
+      "learning_objectives": [
+        "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ को समझना",
+        "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ से जुड़े प्रश्नों के उत्तर देना",
+        "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "पात्र-विश्लेषण",
+          "meaning": "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ को समझना कठिन है।",
+          "correct": "पात्र-विश्लेषण — पढ़क्कू की विशेषताएँ को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    },
+    {
+      "id": "hin_class4_c11_005",
+      "title": "मूल्य — बुद्धि और ज्ञान का सही उपयोग",
+      "difficulty": "easy",
+      "age_group": "9-10",
+      "explanation": "See authored lesson for detailed explanation.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "See authored lesson for मूल्य — बुद्धि और ज्ञान का सही उपयोग.",
+          "key_concept": "मूल्य — बुद्धि और ज्ञान का सही उपयोग"
+        }
+      ],
+      "learning_objectives": [
+        "मूल्य — बुद्धि और ज्ञान का सही उपयोग को समझना",
+        "मूल्य — बुद्धि और ज्ञान का सही उपयोग से जुड़े प्रश्नों के उत्तर देना",
+        "मूल्य — बुद्धि और ज्ञान का सही उपयोग को जीवन में लागू करना"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "See MCQ bank for मूल्य — बुद्धि और ज्ञान का सही उपयोग",
+          "answer": "See MCQ bank",
+          "explanation": "Practice via MCQ bank."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "मूल्य",
+          "meaning": "मूल्य — बुद्धि और ज्ञान का सही उपयोग से संबंधित मुख्य अवधारणा"
+        }
+      ],
+      "misconceptions": [
+        {
+          "wrong": "मूल्य — बुद्धि और ज्ञान का सही उपयोग को समझना कठिन है।",
+          "correct": "मूल्य — बुद्धि और ज्ञान का सही उपयोग को रोज़मर्रा के उदाहरणों से आसानी से समझा जा सकता है।"
+        }
+      ]
+    }
+  ]
+}

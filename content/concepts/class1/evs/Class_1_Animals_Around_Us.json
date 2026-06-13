@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Animals Around Us",
+    "chapter_number": 3,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_au_001",
+      "title": "Wild Animals and Pet Animals",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Animals can be wild or pet. Wild animals live in forests, jungles, or deserts and find their own food — like tigers, elephants, and deer. Pet animals live with humans at home or on farms and are cared for by people — like dogs, cats, cows, and hens.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Ramu's family has a dog named Moti — a pet animal. His neighbour has two cows for milk — also pet animals. In the forest near his village, tigers and foxes roam freely — these are wild animals. We see wild animals in zoos or forests, not at home.",
+          "key_concept": "Wild animals live freely in nature; pet animals live with and depend on humans"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sort these animals into two groups: Lion, Dog, Tiger, Cat, Elephant, Cow, Monkey, Hen. Group 1: Wild Animals. Group 2: Pet Animals. Then add one more animal to each group on your own.",
+          "key_concept": "Sorting animals by habitat builds classification skills"
+        }
+      ],
+      "learning_objectives": [
+        "Distinguish between wild and pet animals",
+        "Give at least two examples of each",
+        "Understand that pet animals are cared for by humans"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is a wild animal? A) Dog B) Cow C) Tiger D) Hen",
+          "answer": "C) Tiger",
+          "explanation": "Tigers live in forests and hunt for their own food — they are wild. Dogs, cows, and hens are pets."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Animals that live with humans and are taken care of by them are called ___ animals.",
+          "answer": "pet / domestic",
+          "explanation": "Pet or domestic animals depend on humans for food, shelter, and care."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two animals that give us milk.",
+          "answer": "Cow and goat (also buffalo, camel)",
+          "explanation": "Cows and goats are domestic animals kept mainly for their milk, which is used to make dairy products."
+        }
+      ],
+      "vocabulary": [
+        {"word": "wild animal", "meaning": "an animal that lives freely in nature and finds its own food"},
+        {"word": "pet animal", "meaning": "an animal kept by humans at home or on a farm and cared for"},
+        {"word": "domestic", "meaning": "tamed and kept by humans — another word for pet or farm animals"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All animals can be kept as pets.",
+          "correct": "Wild animals like tigers and elephants cannot and should not be kept as pets — they need to live in their natural habitat."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_au_002",
+      "title": "What Animals Eat",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Different animals eat different foods. Animals that eat only plants are called herbivores — like cows, rabbits, and deer. Animals that eat only other animals (meat) are called carnivores — like lions and eagles. Animals that eat both plants and meat are called omnivores — like dogs and humans.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A cow eats grass and hay — it is a herbivore. A lion hunts and eats deer — it is a carnivore. A crow eats grains, fruits, and sometimes small insects or scraps — it is an omnivore. What do you eat? Humans eat both plants and meat, so we are omnivores too!",
+          "key_concept": "Animals are classified by their food: herbivores, carnivores, omnivores"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Make three boxes: Herbivore, Carnivore, Omnivore. Sort: goat, eagle, monkey, sheep, wolf, bear, rabbit, fox. (Hint: monkey and bear eat both plants and animals.)",
+          "key_concept": "Sorting by diet reinforces the three feeding categories"
+        }
+      ],
+      "learning_objectives": [
+        "Define herbivore, carnivore, and omnivore",
+        "Give one example of each",
+        "Classify common animals by their diet"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A rabbit eats only grass and vegetables. It is a: A) Carnivore B) Omnivore C) Herbivore D) Insectivore",
+          "answer": "C) Herbivore",
+          "explanation": "Herbivores eat only plant matter. A rabbit eating grass and vegetables is a herbivore."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Animals that eat both plants and other animals are called ___.",
+          "answer": "omnivores",
+          "explanation": "Omnivores eat a mixed diet of plants and meat. Humans, dogs, crows, and bears are examples."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A lion eats deer and zebras. A deer eats grass. A crow eats grains and insects. Which is a carnivore, which is a herbivore, and which is an omnivore?",
+          "answer": "Lion = carnivore, Deer = herbivore, Crow = omnivore",
+          "explanation": "Lion eats only meat → carnivore. Deer eats only plants → herbivore. Crow eats both → omnivore."
+        }
+      ],
+      "vocabulary": [
+        {"word": "herbivore", "meaning": "an animal that eats only plants"},
+        {"word": "carnivore", "meaning": "an animal that eats only other animals (meat)"},
+        {"word": "omnivore", "meaning": "an animal that eats both plants and other animals"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Carnivores are dangerous so they are bad animals.",
+          "correct": "Carnivores play an important role in nature by maintaining balance. All animals — herbivores, carnivores, omnivores — are part of a healthy ecosystem."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_au_003",
+      "title": "Animal Homes",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Just like humans live in homes, animals also live in specific places called their habitat or home. Different animals live in different places: birds build nests, lions live in dens, fish live in water, rabbits live in burrows underground, and bees live in hives. Every animal's home suits its needs.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A sparrow builds a nest with twigs and grass in a tree — it is safe from predators up high. A rabbit digs a burrow in the ground — it is hidden and warm. A fish stays in water — it can only breathe there. Each home is perfectly suited to the animal.",
+          "key_concept": "An animal's home is suited to its needs for safety, warmth, and food"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Match the animal to its home: Lion → ___, Bird → ___, Fish → ___, Bee → ___, Rabbit → ___. Answers: den, nest, water/pond, hive, burrow.",
+          "key_concept": "Matching animals to homes reinforces habitat knowledge"
+        }
+      ],
+      "learning_objectives": [
+        "Name the homes of at least 5 common animals",
+        "Understand why animals live in specific places",
+        "Match animals to their correct habitats"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Where does a bee live? A) Burrow B) Den C) Hive D) Nest",
+          "answer": "C) Hive",
+          "explanation": "Bees live in hives — wax structures they build to store honey and raise young bees."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A rabbit lives in a hole in the ground called a ___.",
+          "answer": "burrow",
+          "explanation": "A burrow is an underground tunnel or hole dug by animals like rabbits and moles."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Why does a fish die when taken out of water?",
+          "answer": "Fish breathe using gills which only work in water. Out of water, they cannot get oxygen and die.",
+          "explanation": "Water is the natural habitat of fish — they are perfectly adapted to live there and cannot survive without it."
+        }
+      ],
+      "vocabulary": [
+        {"word": "habitat", "meaning": "the natural home or environment of an animal or plant"},
+        {"word": "nest", "meaning": "a home built by birds using twigs, grass, and leaves"},
+        {"word": "burrow", "meaning": "a hole or tunnel dug in the ground by an animal as its home"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Animals can live anywhere.",
+          "correct": "Each animal is adapted to its specific habitat. Taking an animal out of its natural habitat harms it."
+        }
+      ]
+    }
+  ]
+}

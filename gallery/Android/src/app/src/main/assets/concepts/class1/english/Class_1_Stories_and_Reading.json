@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "English",
+    "chapter": "Stories and Reading",
+    "chapter_number": 5,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "english_class1_sr_001",
+      "title": "Parts of a Story — Beginning, Middle, End",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Every story has three parts: a beginning, a middle, and an end. The beginning tells us who the story is about and where it happens. The middle tells us what happens — the problem or adventure. The end tells us how everything works out. Knowing these three parts helps us understand and retell any story.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The story of the tortoise and the hare: Beginning — a tortoise and a hare decide to race. Middle — the hare runs fast but stops to sleep; the tortoise walks slowly but steadily. End — the tortoise wins! Three clear parts.",
+          "key_concept": "Every story has a beginning (who/where), middle (what happens), and end (how it finishes)"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "After reading a story, draw three boxes. In box 1 (beginning) draw who is in the story. In box 2 (middle) draw the main thing that happens. In box 3 (end) draw how it ends. This is called a story map.",
+          "key_concept": "A story map with three boxes helps us understand and remember stories"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the beginning, middle, and end of a short story",
+        "Retell a story in order using 'first', 'then', 'finally'",
+        "Understand that stories have a problem and a solution"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In 'The Three Little Pigs', the wolf blows down the houses of straw and sticks. This is the: A) Beginning B) Middle C) End",
+          "answer": "B) Middle",
+          "explanation": "The wolf blowing down the houses is the main action — the problem in the story. That happens in the middle."
+        },
+        {
+          "type": "sequencing",
+          "question": "Put in order: (a) The pigs live happily in the brick house. (b) Three little pigs each build a house. (c) The wolf blows down the straw and stick houses.",
+          "answer": "b, c, a",
+          "explanation": "First (b) the pigs build houses, then (c) the wolf blows them down, finally (a) they live safely — beginning, middle, end."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The three parts of a story are beginning, ___, and end.",
+          "answer": "middle",
+          "explanation": "Beginning → Middle → End is the basic structure of every story."
+        }
+      ],
+      "vocabulary": [
+        {"word": "beginning", "meaning": "the start of a story — where we meet the characters and setting"},
+        {"word": "middle", "meaning": "the main part of the story where the problem or adventure happens"},
+        {"word": "end", "meaning": "the last part of the story — where the problem is solved"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A story can start with the problem.",
+          "correct": "In most simple stories, the beginning introduces the characters first, then the middle brings the problem."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_sr_002",
+      "title": "Characters and Setting",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Characters are the people, animals, or creatures in a story. The setting is where and when the story happens. Together, characters and setting help us picture the world of the story in our mind. Every good story has interesting characters and a clear setting.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In 'Goldilocks and the Three Bears': Characters = Goldilocks, Papa Bear, Mama Bear, Baby Bear. Setting = a forest and a cottage. The story takes place in the cottage in the middle of the forest.",
+          "key_concept": "Characters are who is in the story; setting is where and when it happens"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Read a short story. Then answer: Who is in the story? (characters) Where does it happen? (place in the setting) When does it happen — day or night, summer or winter? (time in the setting). Two questions reveal the whole world of the story.",
+          "key_concept": "Asking 'who?' finds characters; asking 'where/when?' finds the setting"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the main characters in a short story",
+        "Identify the setting (place and time) of a story",
+        "Describe a character using one or two adjectives"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In a story about a lion who lives in a jungle, the setting is: A) A city B) The jungle C) The ocean",
+          "answer": "B) The jungle",
+          "explanation": "The setting is where the story happens. The story says the lion lives in the jungle — that is the setting."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The people or animals in a story are called ___.",
+          "answer": "characters",
+          "explanation": "Everyone who appears in the story — person or animal — is a character."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Make up one character and one setting for a story. Example: 'A brave mouse' (character) 'in a big library' (setting).",
+          "answer": "Any creative answer, e.g. 'A kind elephant in a small village'",
+          "explanation": "Creating your own character and setting is the first step to writing your own story!"
+        }
+      ],
+      "vocabulary": [
+        {"word": "character", "meaning": "a person, animal, or creature in a story"},
+        {"word": "setting", "meaning": "the place and time where a story happens"},
+        {"word": "describe", "meaning": "to say what someone or something is like using details"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Setting is just the place.",
+          "correct": "Setting includes both the place AND the time — a dark forest at midnight is a very different setting from a bright forest in the morning."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_sr_003",
+      "title": "Reading with Understanding — Answering Questions",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "When we read a story or passage, we need to understand what it says. We show our understanding by answering questions. Some questions have answers that are directly in the text — just look for them. Other questions ask what we think — we use clues in the story plus our own ideas.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Story: 'Sonu found a puppy near the gate. He gave it some water and biscuits.' Question: What did Sonu give the puppy? Answer: Water and biscuits — this is directly in the text. Question: Do you think Sonu is kind? Answer: Yes — he helped the puppy, which is a kind thing to do (our thinking).",
+          "key_concept": "Some answers are in the text; others need thinking from clues"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Read a short passage. Then follow the FIND-THINK method: First FIND the answer — is it written in the passage? If yes, copy or point to it. If not, THINK — use clues to figure it out. This two-step method works for any comprehension question.",
+          "key_concept": "The FIND-THINK method: find the answer in the text, or think using clues"
+        }
+      ],
+      "learning_objectives": [
+        "Answer simple questions about a short passage (who, what, where, when)",
+        "Locate the answer in the text by reading it again carefully",
+        "Express a simple opinion about a story with a reason"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Passage: 'Tara went to the park with her mother. They ate mangoes under a tree.' Where did Tara go? A) School B) Park C) Market",
+          "answer": "B) Park",
+          "explanation": "The text says 'went to the park' — the answer is directly in the passage."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Passage: 'The baby elephant splashed in the river.' What was the elephant doing? It was ___ in the river.",
+          "answer": "splashing",
+          "explanation": "The word 'splashed' tells us what the elephant did — it was splashing. The answer is in the text."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Passage: 'Mia never shared her toys. One day she had no one to play with.' Why did Mia have no one to play with?",
+          "answer": "Because she never shared her toys, so other children did not want to play with her.",
+          "explanation": "The text gives the clue: not sharing led to being alone. We have to think and connect the two sentences."
+        }
+      ],
+      "vocabulary": [
+        {"word": "comprehension", "meaning": "understanding what you have read"},
+        {"word": "passage", "meaning": "a short piece of writing we read to understand and answer questions about"},
+        {"word": "opinion", "meaning": "what you personally think or feel about something"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The answer must always be one word.",
+          "correct": "Answers can be one word, a phrase, or a full sentence. Use as many words as needed to answer clearly."
+        }
+      ]
+    }
+  ]
+}

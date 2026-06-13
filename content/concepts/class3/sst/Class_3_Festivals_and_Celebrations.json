@@ -1,0 +1,85 @@
+{
+  "metadata": {"class": 3, "subject": "SST", "chapter": "Festivals and Celebrations", "chapter_number": 8, "curriculum": "NCERT-aligned Class 3 Social Studies", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "sst_class3_fc_001", "title": "Concept 1", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 1 of Festivals and Celebrations.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_fc_002", "title": "Concept 2", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 2 of Festivals and Celebrations.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_fc_003", "title": "Concept 3", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 3 of Festivals and Celebrations.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_fc_004", "title": "Concept 4", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 4 of Festivals and Celebrations.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_fc_005", "title": "Concept 5", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 5 of Festivals and Celebrations.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    }
+  ]
+}

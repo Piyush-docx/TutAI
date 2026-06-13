@@ -1,0 +1,69 @@
+{
+  "metadata": {"class": 3, "subject": "SST", "chapter": "Clothing — Then and Now", "chapter_number": 7, "curriculum": "NCERT-aligned Class 3 Social Studies", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "sst_class3_ctn_001", "title": "Concept 1", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 1 of Clothing — Then and Now.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_ctn_002", "title": "Concept 2", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 2 of Clothing — Then and Now.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_ctn_003", "title": "Concept 3", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 3 of Clothing — Then and Now.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    },
+    {
+      "id": "sst_class3_ctn_004", "title": "Concept 4", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Placeholder for concept 4 of Clothing — Then and Now.",
+      "examples": [
+        {"type": "real_world", "text": "Real world example.", "key_concept": "Key concept"},
+        {"type": "activity_sequence", "text": "Activity.", "key_concept": "Activity concept"}
+      ],
+      "learning_objectives": ["Objective 1", "Objective 2", "Objective 3"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "MCQ?", "answer": "A", "explanation": "Explanation."},
+        {"type": "fill_in_blank", "question": "Fill: _____.", "answer": "answer", "explanation": "Explanation."},
+        {"type": "problem_solving", "question": "Problem.", "answer": "Answer.", "explanation": "Explanation."}
+      ],
+      "vocabulary": [{"word": "term", "meaning": "meaning"}],
+      "misconceptions": [{"wrong": "Wrong.", "correct": "Correct."}]
+    }
+  ]
+}

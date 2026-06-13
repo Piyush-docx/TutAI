@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Food — From Farm to Table",
+    "chapter_number": 5,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_fft_001",
+      "title": "How Food Reaches Our Plate — The Food Chain",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "The food on our plate travels a long journey before reaching us. The journey is: farmer plants seeds → crops grow → farmer harvests → transported to market or factory → shop or mandi → our home kitchen → our plate. Many people work at every step — farmers, truck drivers, traders, shopkeepers, and cooks. We should value every person in this chain and avoid wasting food.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The rice in your lunch: a farmer in Punjab planted paddy seeds in June, watered and cared for the crop for 4 months, harvested in October, sold to a mill that removed the husk, which was then bagged, trucked to a warehouse, distributed to a shop near you, bought by your parent, and cooked this morning. About 8 months and 10 people for one bowl of rice.",
+          "key_concept": "Our food involves enormous effort from many people across months — wasting food wastes all their work"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Pick one food you ate today. Draw and label all the steps it went through before reaching your plate. How many people were involved? How far did it travel? After this exercise, how does thinking about food waste feel different?",
+          "key_concept": "Tracing food from farm to plate builds gratitude and reduces waste"
+        }
+      ],
+      "learning_objectives": [
+        "Describe the journey of food from farm to plate with at least 5 steps",
+        "Name the people involved at each step of the food journey",
+        "Explain why food waste is disrespectful to the effort of farmers and workers"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the first step in getting food to our plate? A) Cooking B) Shopping C) Farming — planting seeds D) Packaging in factories",
+          "answer": "C) Farming — planting seeds",
+          "explanation": "All food begins with farming. Farmers plant seeds, tend crops, and harvest — the very first step in the food journey."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "After harvesting, crops are transported to a ___ or factory before reaching the market.",
+          "answer": "warehouse / mandi / processing unit",
+          "explanation": "Harvested crops go to mandis (wholesale markets) or processing units before being distributed to retailers and consumers."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your classmate throws away half their lunch every day. Using what you know about the food journey, explain to them why this is a problem.",
+          "answer": "Each grain of rice or roti involved months of farming, many workers' labour, fuel for transport, and your family's money. Wasting food wastes all of that effort and money. Also, while millions of people go hungry, wasting food is unfair to them.",
+          "explanation": "Food waste has economic, environmental, and ethical dimensions — children who understand the food journey are more likely to avoid waste."
+        }
+      ],
+      "vocabulary": [
+        {"word": "harvest", "meaning": "to cut and collect crops from the field when they are ripe"},
+        {"word": "mandi", "meaning": "a wholesale market where farmers sell their crops to traders"},
+        {"word": "food chain (supply chain)", "meaning": "the series of steps and people involved in producing food and getting it from the farm to the consumer"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Food comes from supermarkets — the store is where food is made.",
+          "correct": "Supermarkets only sell food — they do not make it. All food originates on farms (crops or animals) and travels through many hands before reaching a store shelf."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_fft_002",
+      "title": "Food Groups and a Balanced Diet",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Food is grouped based on what nutrients it provides. The main food groups are: carbohydrates (energy — rice, wheat, potato), proteins (growth and repair — dal, eggs, meat, milk), fats (energy storage — ghee, oil, nuts), vitamins and minerals (protection — fruits and vegetables), and water and fibre (digestion). A balanced diet means eating the right amounts of all food groups every day — no single food group is enough on its own.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A typical balanced Indian meal — dal-chawal-sabzi-roti-salad — actually hits all food groups perfectly: Rice/roti = carbohydrates (energy). Dal = protein (growth). Sabzi = vitamins and minerals (protection). Ghee on roti = fat (energy reserve). Salad = fibre and vitamins. Adding a glass of milk or curd adds calcium. One simple thali — complete nutrition!",
+          "key_concept": "The traditional Indian thali is a near-perfect balanced meal when made with whole ingredients"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a plate and divide it into sections. Colour and label sections for: carbohydrates (half the plate), vegetables (quarter plate), protein (quarter plate), and a small portion for fats. Now plan your ideal balanced lunch using this plate model.",
+          "key_concept": "The plate model makes the abstract concept of a balanced diet visual and practical"
+        }
+      ],
+      "learning_objectives": [
+        "Name the 5 main food groups and one food from each",
+        "Explain what each food group does for the body",
+        "Design a balanced meal that includes all major food groups"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which food group helps our body grow muscles and repair tissue? A) Carbohydrates B) Fats C) Proteins D) Water",
+          "answer": "C) Proteins",
+          "explanation": "Proteins are the building blocks of muscles, skin, hair, and all organs. Dal, eggs, meat, nuts, and milk are excellent protein sources."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Rice, wheat, and potatoes belong to the ___ food group — they give us energy to move and think.",
+          "answer": "carbohydrates",
+          "explanation": "Carbohydrates are the body's primary energy source. They are broken down into glucose which fuels every cell, especially brain cells."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A child eats only rice and roti every day and nothing else. What problems might they face? Name 2 missing food groups and their effects.",
+          "answer": "Missing protein (dal, eggs) → weak muscles, poor growth. Missing vitamins/minerals (vegetables, fruits) → low immunity, skin problems. Missing fat → unable to absorb vitamins A, D, E, K. The body needs ALL food groups.",
+          "explanation": "Eating only one food group causes nutrient deficiencies — each group serves different essential functions that others cannot replace."
+        }
+      ],
+      "vocabulary": [
+        {"word": "nutrient", "meaning": "a substance in food that the body uses for energy, growth, and repair — like protein, carbohydrate, vitamins"},
+        {"word": "balanced diet", "meaning": "a diet containing the right amounts of all food groups needed for health"},
+        {"word": "deficiency", "meaning": "a shortage of a nutrient caused by not eating enough of it — can cause illness"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Fat is bad and should be completely avoided.",
+          "correct": "Healthy fats (from ghee, nuts, coconut) are essential — they store energy, protect organs, and help absorb vitamins A, D, E, and K. Only trans-fats and excessive saturated fats are harmful."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_fft_003",
+      "title": "Food Safety and Hygiene",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Eating unsafe or unhygienic food causes illnesses like food poisoning, diarrhoea, and typhoid. Safe food practices include: washing hands before handling food, washing fruits and vegetables before eating, storing food covered, not eating stale or spoiled food, drinking clean water, keeping the kitchen clean, and checking expiry dates on packaged food. Safe food keeps our body healthy.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "During summer, Mira ate cut fruit from an open street stall. By evening she had severe stomach pain and vomiting — food poisoning from bacteria on the uncovered, unrefrigerated fruit. Her brother who ate home-cooked food was fine. One unsafe food choice led to two days in bed — completely preventable with simple hygiene.",
+          "key_concept": "Food hygiene is not fussiness — bacteria on unsafe food can cause serious illness within hours"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "List 5 food safety habits you already practise and 2 you need to improve. Then create a 'Food Safety Poster' showing 4 rules for your kitchen wall. Include: washing hands, covering food, checking expiry dates, and drinking boiled/filtered water.",
+          "key_concept": "Making a poster reinforces habits and teaches others — communication multiplies impact"
+        }
+      ],
+      "learning_objectives": [
+        "List at least 6 food safety and hygiene practices",
+        "Explain what happens to food that is left uncovered — bacterial contamination",
+        "Know how to check if packaged food is safe — expiry dates, seal"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is an unsafe food practice? A) Washing vegetables before cooking B) Storing cooked food covered C) Eating from an open street stall in summer D) Drinking filtered water",
+          "answer": "C) Eating from an open street stall in summer",
+          "explanation": "Open food in summer attracts flies and bacteria. High temperatures accelerate bacterial growth. Street food can be safe if freshly prepared and hot — but cut fruit or chaat left uncovered is risky."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Before eating any fruit or vegetable, we should always ___ it under clean running water.",
+          "answer": "wash",
+          "explanation": "Fruits and vegetables may carry soil, pesticides, or bacteria on their surface. Washing removes these contaminants before eating."
+        },
+        {
+          "type": "problem_solving",
+          "question": "You find a packet of biscuits that expired 3 months ago. Your younger sibling wants to eat them. What do you do and why?",
+          "answer": "Do not let the sibling eat them. Expired food may have harmful bacteria or mould even if it looks fine. Throw the packet away and explain that expiry dates exist to protect our health.",
+          "explanation": "Expiry dates indicate when a manufacturer guarantees safety. After that date, the product may grow bacteria or lose nutritional value — consuming it risks illness."
+        }
+      ],
+      "vocabulary": [
+        {"word": "food poisoning", "meaning": "illness caused by eating food contaminated with harmful bacteria, viruses, or chemicals"},
+        {"word": "contamination", "meaning": "making something impure or unsafe by introducing harmful substances"},
+        {"word": "expiry date", "meaning": "the date printed on packaged food after which it should not be eaten"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "If food smells and looks fine, it is safe to eat even if it is expired.",
+          "correct": "Many dangerous bacteria (like Salmonella) do not change the smell, taste, or look of food. Appearance is not a reliable safety indicator — expiry dates and proper storage matter more."
+        }
+      ]
+    }
+  ]
+}

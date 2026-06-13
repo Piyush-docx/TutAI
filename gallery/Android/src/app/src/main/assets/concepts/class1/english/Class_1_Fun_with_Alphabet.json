@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "English",
+    "chapter": "Fun with Alphabet",
+    "chapter_number": 2,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "english_class1_fa_001",
+      "title": "Letters and Their Sounds (Phonics)",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Every letter of the English alphabet makes at least one sound. When we know the sound of each letter, we can read new words by sounding them out. This is called phonics. For example, A makes the sound /a/ as in 'ant', B makes /b/ as in 'ball'.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The letter S makes the sound /s/ like a snake: ssss. The letter M makes /m/ like humming: mmmm. The letter A makes /a/ like a doctor checking your throat: ahhh.",
+          "key_concept": "Each letter has its own sound — learning sounds helps us read words"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Say each sound as you point to the letter: A says /a/, B says /b/, C says /k/, D says /d/, E says /e/. Now blend two sounds together: /m/ + /a/ = 'ma'. You just read a syllable!",
+          "key_concept": "Blending sounds together makes syllables and words"
+        }
+      ],
+      "learning_objectives": [
+        "Say the sound each letter of the alphabet makes",
+        "Match letters to words that begin with that letter sound",
+        "Blend two letter sounds together to form a syllable"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word starts with the sound /b/? A) Ant B) Ball C) Cat",
+          "answer": "B) Ball",
+          "explanation": "Ball starts with B, which makes the /b/ sound. Ant starts with A, Cat with C."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The letter S sounds like a ___. (hissing snake / barking dog / ringing bell)",
+          "answer": "hissing snake",
+          "explanation": "S makes the /s/ sound — ssssss — just like a snake hissing."
+        },
+        {
+          "type": "sequencing",
+          "question": "Match the letter to the word that starts with its sound: M → ___, T → ___, F → ___",
+          "answer": "M → Mango, T → Tiger, F → Fish",
+          "explanation": "M makes /m/ (Mango), T makes /t/ (Tiger), F makes /f/ (Fish)."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sound", "meaning": "the noise a letter makes when you say it"},
+        {"word": "phonics", "meaning": "learning to read by matching letters to sounds"},
+        {"word": "blend", "meaning": "to join two sounds together smoothly"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The name of the letter and its sound are the same.",
+          "correct": "Letter names (like 'aitch' for H) are different from sounds (/h/ as in 'hat'). We use the sound, not the name, to read."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_fa_002",
+      "title": "Alphabet Order — A to Z",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "The 26 English letters always go in a fixed order called alphabetical order. This order goes: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. Knowing this order helps us find words in a dictionary and understand sequences.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In a dictionary, 'apple' comes before 'ball' because A comes before B in the alphabet. In a class register, children's names are often listed A-Z: Aisha, Bhavna, Charu... Alphabetical order is used everywhere.",
+          "key_concept": "Alphabetical order is the agreed sequence of all 26 English letters"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sing the ABC song: A-B-C-D-E-F-G, H-I-J-K-L-M-N-O-P, Q-R-S-T-U-V, W-X-Y-and-Z. Now close your eyes and say which letter comes after F. (G!) Which comes before D? (C!)",
+          "key_concept": "The ABC song helps remember order; we can also identify neighbours of letters"
+        }
+      ],
+      "learning_objectives": [
+        "Recite the alphabet from A to Z in order",
+        "Identify which letter comes before or after a given letter",
+        "Understand that alphabetical order is used to organise information"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "The letter that comes after P is ___.",
+          "answer": "Q",
+          "explanation": "In the alphabet, the order is ...O, P, Q, R... so Q comes after P."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which letter comes before M? A) N B) L C) K",
+          "answer": "B) L",
+          "explanation": "The alphabet goes ...K, L, M, N... so L comes before M."
+        },
+        {
+          "type": "sequencing",
+          "question": "Put these letters in order: D, A, C, B → ___, ___, ___, ___",
+          "answer": "A, B, C, D",
+          "explanation": "Alphabetical order: A comes first, then B, C, D."
+        }
+      ],
+      "vocabulary": [
+        {"word": "alphabet", "meaning": "the 26 letters of English in their fixed order, A to Z"},
+        {"word": "order", "meaning": "a sequence — things arranged one after another in a fixed way"},
+        {"word": "dictionary", "meaning": "a book where words are listed in alphabetical order with their meanings"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Letters can be in any order.",
+          "correct": "Letters have one fixed alphabetical order from A to Z. This order never changes."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_fa_003",
+      "title": "Words Beginning with Each Letter",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Every letter starts many different words. Learning one word for each letter helps us remember the letter and its sound. For example: A for Apple, B for Ball, C for Cat. These are called keyword associations.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look around your classroom. You can find words for many letters: D for Desk, C for Chair, W for Window, B for Board, F for Fan. The things around you help you remember the letters.",
+          "key_concept": "Real objects in the environment connect letter sounds to meaning"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Play 'I spy': I spy something beginning with /d/ — Door! I spy something beginning with /w/ — Window! Taking turns spotting things by their starting sound builds phonics skills.",
+          "key_concept": "The 'I spy' game links starting sounds to real objects"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least one word starting with each letter of the alphabet",
+        "Identify the starting letter of a spoken word",
+        "Use letter-word associations to practise the alphabet"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word starts with the letter T? A) Mango B) Tiger C) Fish",
+          "answer": "B) Tiger",
+          "explanation": "Tiger starts with T. Mango starts with M, Fish starts with F."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Apple starts with the letter ___.",
+          "answer": "A",
+          "explanation": "The first letter in 'apple' is A. A for Apple is a classic letter-word pair."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Think of one word for each letter: E → ___, G → ___, H → ___",
+          "answer": "Any correct words e.g. E → Elephant, G → Goat, H → Hat",
+          "explanation": "Many words start with each letter. Elephant, Goat, Hat are common examples for E, G, H."
+        }
+      ],
+      "vocabulary": [
+        {"word": "beginning", "meaning": "the first part — the starting letter of a word"},
+        {"word": "keyword", "meaning": "a word chosen to help you remember a letter, like 'Apple' for A"},
+        {"word": "association", "meaning": "linking two things together in your mind to help remember them"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only one word starts with each letter.",
+          "correct": "Hundreds of words start with every letter. We just learn one keyword to remember the sound."
+        }
+      ]
+    }
+  ]
+}

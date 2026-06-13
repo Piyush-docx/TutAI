@@ -1,0 +1,85 @@
+{
+  "metadata": {"class": 3, "subject": "SST", "chapter": "My Family — Roles and Relationships", "chapter_number": 1, "curriculum": "NCERT-aligned Class 3 Social Studies", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "sst_class3_mf_001", "title": "Nuclear and Joint Families", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "A NUCLEAR FAMILY has only parents and their children. A JOINT FAMILY includes grandparents, parents, children, uncles, aunts, and cousins living together. Joint families offer shared support, elder wisdom, and lower costs. Nuclear families offer independence. Both are valid and common across India.",
+      "examples": [
+        {"type": "real_world", "text": "In rural Punjab, a joint family of 15 members farms together — sharing labour, equipment, and income. In Mumbai, a nuclear family of 4 lives in a flat — parents work, children study, grandparents back in the village connected via video call.", "key_concept": "Both family types have strengths suited to different contexts"},
+        {"type": "activity_sequence", "text": "Draw two boxes: write 'Nuclear Family' in one and list the members. Write 'Joint Family' in the other and list members. Think: what are 2 advantages of each type?", "key_concept": "Comparing family types builds critical thinking about social structures"}
+      ],
+      "learning_objectives": ["Distinguish between nuclear and joint families", "List advantages of each family type", "Understand why family structures vary across India"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "A family with grandparents, parents, and children all living together is called: A) Nuclear  B) Joint  C) Single  D) Extended school", "answer": "B) Joint", "explanation": "A joint family (संयुक्त परिवार) has multiple generations under one roof — common in rural India."},
+        {"type": "fill_in_blank", "question": "A family with only parents and their children is called a _____ family. A family with grandparents, uncles, aunts, and cousins is called a _____ family.", "answer": "nuclear; joint", "explanation": "Nuclear = small; joint = multiple generations and relatives living together."},
+        {"type": "problem_solving", "question": "Riya's grandmother fell ill. Riya lives in a nuclear family far from her grandparents. What challenges might the family face? How would a joint family handle this differently?", "answer": "Nuclear family challenge: no one nearby to care for grandmother; parents may need to travel or hire help. Joint family advantage: multiple adults present can take turns caring for the elder without disrupting daily life.", "explanation": "Joint families provide built-in support systems — especially valuable in illness and emergencies."}
+      ],
+      "vocabulary": [{"word": "nuclear family", "meaning": "parents and their children living together"}, {"word": "joint family", "meaning": "multiple generations and relatives living under one roof"}],
+      "misconceptions": [{"wrong": "Joint families only exist in villages.", "correct": "Joint families exist in cities too — many urban Indian families maintain joint family setups even in small flats, valuing the support system."}]
+    },
+    {
+      "id": "sst_class3_mf_002", "title": "Roles and Responsibilities of Family Members", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Every family member has roles (what they do) and responsibilities (what they must do to contribute). Grandparents share wisdom and stories. Parents earn, manage home, and nurture. Older siblings help younger ones. Children study, help at home, and respect elders. These roles can be shared — in modern India, both parents often work and fathers cook. What matters is that everyone contributes.",
+      "examples": [
+        {"type": "real_world", "text": "Kalpana Chawla's family: her father worked, her mother managed the home, and Kalpana — supported by her family — became India's first woman in space. Family support enabled her extraordinary achievement.", "key_concept": "Family roles, when shared well, enable each member to thrive"},
+        {"type": "activity_sequence", "text": "Make a 'Family Roles Chart': write each family member's name and list 3 things they do for the family. Then discuss: is there any job done by only one person that others could help with?", "key_concept": "Recognising and appreciating what each family member contributes"}
+      ],
+      "learning_objectives": ["State the role of each family member", "Understand shared responsibility in a family", "Appreciate contributions of all family members"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Who traditionally manages the household in many Indian families? A) Only the father  B) Only children  C) The mother/homemaker  D) Grandfather only", "answer": "C) The mother/homemaker", "explanation": "In many Indian families, the mother manages the home — though today both parents increasingly share responsibilities."},
+        {"type": "fill_in_blank", "question": "Grandparents contribute _____ to the family. Parents contribute _____. Children contribute _____.", "answer": "wisdom, experience, and childcare; earning, home management, love and discipline; studying, helping at home, respecting elders", "explanation": "Each generation has unique contributions — no role is unimportant."},
+        {"type": "problem_solving", "question": "Both of Arjun's parents work full-time. List 5 ways Arjun (age 8) and his elder sister (age 12) can help the family without being asked.", "answer": "Examples: wash their own plates, keep their room tidy, help set the table, remind parents of appointments, read a story to a younger sibling, water plants, fold clean laundry.", "explanation": "Children contributing to household work builds responsibility and reduces parents' burden."}
+      ],
+      "vocabulary": [{"word": "role", "meaning": "the function or job a person has in the family or society"}, {"word": "responsibility", "meaning": "a duty that one is expected to fulfil"}],
+      "misconceptions": [{"wrong": "Cooking and cleaning are only women's jobs.", "correct": "Household chores are family responsibilities shared by all members — both men and women can and should contribute to running the home."}]
+    },
+    {
+      "id": "sst_class3_mf_003", "title": "Family Rules and Values", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Every family has RULES (specific expected behaviours: homework before TV, bedtime at 9 PM) and VALUES (deep beliefs guiding behaviour: honesty, respect, kindness). Values are learned in the family and shape how we treat the world. Core Indian family values: Ahimsa (non-violence), Satya (truth), Seva (service), respect for elders, compassion. The saying 'charity begins at home' means values we learn in our family shape our character.",
+      "examples": [
+        {"type": "real_world", "text": "Gandhi's family instilled values of truth and simplicity in him — his mother Putlibai's devotion and fasting shaped his philosophy of ahimsa and satya that transformed a nation.", "key_concept": "Family values, when deeply lived, can change the world"},
+        {"type": "activity_sequence", "text": "Ask a grandparent or parent: 'What is the most important value our family has?' Write it down and discuss why that value matters for the family and for life.", "key_concept": "Intergenerational transmission of values through conversation"}
+      ],
+      "learning_objectives": ["Distinguish between family rules and family values", "Name core values common in Indian families", "Understand how values are passed across generations"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which of these is a family VALUE (not just a rule)? A) Bedtime at 9 PM  B) Honesty — always tell the truth  C) No TV during meals  D) Shoes off at the door", "answer": "B) Honesty", "explanation": "Honesty is a deep moral value that guides all behaviour. Bedtime and no-TV rules are specific rules — useful but not values."},
+        {"type": "fill_in_blank", "question": "The Sanskrit phrase 'Vasudhaiva Kutumbakam' means '_____'. This reflects India's family value of _____.", "answer": "the whole world is one family; universal love and compassion", "explanation": "From the Maha Upanishad — this phrase captures India's ideal that all humanity is one family."},
+        {"type": "problem_solving", "question": "Priya found ₹100 on the road. Nobody saw her pick it up. What should she do, and which family value guides this?", "answer": "Priya should try to return the money to its owner or hand it to the police. The value guiding this is Satya (honesty/truthfulness) — doing the right thing even when no one is watching.", "explanation": "Honesty practised in small situations builds character for larger ethical challenges in life."}
+      ],
+      "vocabulary": [{"word": "value", "meaning": "a deep belief about what is right and important, guiding all behaviour"}, {"word": "ahimsa", "meaning": "non-violence — not harming any living being in thought, word, or deed"}],
+      "misconceptions": [{"wrong": "Rules and values are the same thing.", "correct": "Rules are specific instructions ('no screen time after 8 PM'). Values are deep beliefs ('kindness matters') that generate many rules. Values last a lifetime; specific rules may change."}]
+    },
+    {
+      "id": "sst_class3_mf_004", "title": "How Families Change Over Time", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Families change through births (new members added), deaths (members lost), marriages (new members join), and migration (members move away). Historically, Indian families were large joint families. Industrialisation and urbanisation split many into nuclear families. Technology now reconnects scattered families — video calls let grandparents in villages watch grandchildren grow. In 100 years, the typical Indian family transformed, yet love and bonds remain.",
+      "examples": [
+        {"type": "real_world", "text": "A family tree over 4 generations: Great-grandparents (10 children, farming in a village) → Grandparents (some in cities) → Parents (nuclear family, Mumbai) → You (connected to all via WhatsApp). Each generation adapted to their world.", "key_concept": "Families are dynamic — they adapt to social and economic changes"},
+        {"type": "activity_sequence", "text": "Interview a grandparent: 'How many people lived in your house when you were my age?' Compare their answer to your household now. What changed and why?", "key_concept": "Oral history reveals how families and society change over generations"}
+      ],
+      "learning_objectives": ["Name events that cause families to change", "Explain how urbanisation changed Indian family structures", "Understand that family bonds persist despite structural changes"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which event ADDS a new member to a family? A) Moving to a new city  B) Birth of a baby or marriage  C) Buying a new TV  D) Changing schools", "answer": "B) Birth or marriage", "explanation": "Births and marriages add new members — families grow and reorganise across generations."},
+        {"type": "fill_in_blank", "question": "When people move from villages to cities for jobs, it is called _____. This often changes joint families into _____ families.", "answer": "migration / urbanisation; nuclear", "explanation": "Rural-urban migration takes young adults away from extended family — creating nuclear family units in cities."},
+        {"type": "problem_solving", "question": "Rohan's grandfather says 'When I was young, 15 people lived in our house. Now only 4 of us live here.' Explain why this change happened in India over the last 50 years.", "answer": "Urbanisation: young people moved to cities for jobs; smaller city homes cannot accommodate joint families; independent lifestyles in cities; migration separated extended families. Many maintained bonds through visits and festivals.", "explanation": "Economic and social changes — not loss of values — drove the shift from joint to nuclear families."}
+      ],
+      "vocabulary": [{"word": "migration", "meaning": "movement of people from one place to another"}, {"word": "urbanisation", "meaning": "the process of more people moving to and living in cities"}],
+      "misconceptions": [{"wrong": "Nuclear families don't care about extended family.", "correct": "Nuclear and joint family are structural differences — not emotional ones. Nuclear family members often maintain deep bonds with grandparents, cousins, and relatives through visits, festivals, and technology."}]
+    },
+    {
+      "id": "sst_class3_mf_005", "title": "Making a Family Tree", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "A FAMILY TREE is a diagram showing family relationships across generations. Start with yourself at the bottom. Add parents one level up. Add grandparents above them. Add siblings beside yourself; aunts/uncles as parents' siblings. In Indian tradition, the 'vanshavali' (family lineage record) traces ancestry. The 'gotra' system links families through a common ancestor. Making a family tree develops understanding of lineage, relationships, and family identity.",
+      "examples": [
+        {"type": "real_world", "text": "Priests (purohits) in Rajasthan and Maharashtra maintain handwritten family trees (vanshavali) going back 10–15 generations — consulted during weddings to ensure families are not too closely related and to establish identity.", "key_concept": "Family trees serve cultural, social, and practical purposes in Indian tradition"},
+        {"type": "activity_sequence", "text": "On a sheet of paper: draw a box for yourself at the bottom. Draw two boxes above (father, mother). Draw four boxes above those (both sets of grandparents). Add siblings beside yourself. Label with names and relationships.", "key_concept": "Creating a personal family tree reinforces understanding of family relationships"}
+      ],
+      "learning_objectives": ["Create a simple family tree showing at least 3 generations", "Use correct relationship terms (maternal/paternal)", "Understand the cultural significance of family lineage"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "In a family tree, the OLDEST generation is placed: A) At the bottom  B) At the top  C) In the middle  D) On the sides", "answer": "B) At the top", "explanation": "Family trees grow downward — oldest ancestors at the top, youngest generation at the bottom."},
+        {"type": "fill_in_blank", "question": "Your mother's brother is called _____ (Hindi: _____). Your father's sister is called _____ (Hindi: _____).", "answer": "maternal uncle (mama/मामा); paternal aunt (bua/बुआ)", "explanation": "Indian languages have specific terms for each family relationship — far more precise than English 'uncle' and 'aunt'."},
+        {"type": "problem_solving", "question": "Draw a family tree for this family: Grandparents Ramesh and Sunita have two children — Anita and Vikram. Anita married Suresh and has a daughter Maya. Vikram married Priya and has a son Arjun. Show all relationships.", "answer": "Top: Ramesh + Sunita. Below: Anita + Suresh (left), Vikram + Priya (right). Bottom: Maya (under Anita/Suresh), Arjun (under Vikram/Priya). Maya and Arjun are cousins.", "explanation": "Family trees make abstract relationships visible and understandable."}
+      ],
+      "vocabulary": [{"word": "vanshavali", "meaning": "family lineage record in Indian tradition — traces ancestry across generations"}, {"word": "gotra", "meaning": "ancestral clan lineage tracing back to a common ancestor, in Hindu tradition"}],
+      "misconceptions": [{"wrong": "A family tree only goes back 2 generations.", "correct": "Family trees can go back many generations — some Indian families trace lineage (vanshavali) back 15+ generations through written records maintained by priests."}]
+    }
+  ]
+}

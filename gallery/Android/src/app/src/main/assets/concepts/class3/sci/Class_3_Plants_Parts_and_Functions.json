@@ -1,0 +1,53 @@
+{
+  "metadata": {"class": 3, "subject": "Science", "chapter": "Plants — Parts and Functions", "chapter_number": 1, "curriculum": "NCERT-aligned Class 3 Science", "grade_level": "Class 3", "content_format_version": "1.0"},
+  "concepts": [
+    {
+      "id": "sci_class3_ppf_001", "title": "Roots, Stems, and Leaves — Structure and Function", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Every plant has three main vegetative parts — roots, stem, and leaves. ROOTS grow underground, anchor the plant, and absorb water and minerals through root hair cells. STEMS transport water upward (xylem) and food downward (phloem) and hold leaves toward sunlight. LEAVES are flat food factories with chlorophyll that captures sunlight and stomata for gas exchange.",
+      "examples": [
+        {"type": "real_world", "text": "The mango tree: roots grip soil firmly during storms, the trunk carries up to 40 litres of water daily, and broad leaves trap sunlight to make sugar that feeds the whole tree and its fruit.", "key_concept": "Each plant part has a distinct function that keeps the whole plant alive"},
+        {"type": "activity_sequence", "text": "Gently pull out a small plant (like grass). Observe: fibrous roots at the bottom, a thin stem, and flat green leaves. Touch the underside of a leaf with a magnifying glass to spot tiny stomata dots.", "key_concept": "Identifying root, stem, and leaf on a real plant"}
+      ],
+      "learning_objectives": ["Name the three main vegetative parts of a plant", "State the function of roots, stems, and leaves", "Identify stomata and explain their role"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which part of the plant absorbs water and minerals from the soil? A) Leaves  B) Stem  C) Roots  D) Flowers", "answer": "C) Roots", "explanation": "Root hair cells have large surface area to absorb water and minerals from soil."},
+        {"type": "fill_in_blank", "question": "The green colour of leaves is due to a pigment called _____. Tiny pores on the leaf surface are called _____.", "answer": "chlorophyll; stomata", "explanation": "Chlorophyll captures light energy. Stomata regulate gas exchange (CO₂ in, O₂ out)."},
+        {"type": "problem_solving", "question": "A plant is kept in a dark room for a week. What will happen to its leaves and why?", "answer": "Leaves turn yellow and the plant weakens because without light, chlorophyll breaks down and photosynthesis stops — no food is produced.", "explanation": "Leaves need sunlight to make food. Darkness prevents photosynthesis, causing the plant to starve."}
+      ],
+      "vocabulary": [{"word": "root hair cells", "meaning": "tiny extensions on roots that absorb water and minerals"}, {"word": "chlorophyll", "meaning": "green pigment in leaves that captures sunlight"}, {"word": "stomata", "meaning": "tiny pores on leaf surface for gas exchange"}],
+      "misconceptions": [{"wrong": "Roots only hold the plant in place.", "correct": "Roots also absorb water and minerals — without this function, the plant cannot make food or survive."}]
+    },
+    {
+      "id": "sci_class3_ppf_002", "title": "Flowers and Fruits — Reproduction", "difficulty": "easy", "age_group": "8-9",
+      "explanation": "Flowers are the reproductive organs of plants. STAMEN (male) produces pollen; PISTIL (female) contains eggs. POLLINATION transfers pollen to pistil via bees, butterflies, wind, or water. After fertilisation, the ovary develops into a FRUIT containing seeds. Fruits protect seeds and help dispersal — animals eat fruits and scatter seeds; wind carries light seeds; water floats coconuts.",
+      "examples": [
+        {"type": "real_world", "text": "Sunflower: hundreds of tiny flowers attract bees that carry pollen. Each fertilised ovule becomes a sunflower seed pressed to make edible sunflower oil. India is a major sunflower producer.", "key_concept": "Pollination leads to fruit and seed formation"},
+        {"type": "activity_sequence", "text": "Cut a tomato or mango open. Count the seeds inside. Notice how the fleshy fruit surrounds the seeds — this is the ripened ovary protecting the seeds.", "key_concept": "Fruit = ripened ovary; seeds inside"}
+      ],
+      "learning_objectives": ["Identify stamen and pistil in a flower", "Explain pollination and fertilisation", "Describe how fruits help in seed dispersal"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which agent of pollination visits flowers to collect nectar? A) Earthworm  B) Honeybee  C) Fish  D) Mushroom", "answer": "B) Honeybee", "explanation": "Bees collect nectar and accidentally carry pollen from flower to flower — vital pollination service."},
+        {"type": "fill_in_blank", "question": "The male part of a flower that produces pollen is called _____. After fertilisation, the _____ develops into a fruit.", "answer": "stamen; ovary", "explanation": "Stamen = male reproductive organ. Ovary swells after fertilisation to form the fruit."},
+        {"type": "problem_solving", "question": "A farmer notices that his apple trees produce very few fruits. Bees in the area have disappeared. How are these two facts connected?", "answer": "Bees are pollinators — without them, pollen is not transferred from flower to flower, so fertilisation cannot occur and no fruits form.", "explanation": "Pollination by bees is essential for fruit formation in apple trees."}
+      ],
+      "vocabulary": [{"word": "stamen", "meaning": "male part of flower that produces pollen"}, {"word": "pistil", "meaning": "female part of flower containing the ovary with eggs"}, {"word": "pollination", "meaning": "transfer of pollen from stamen to pistil"}],
+      "misconceptions": [{"wrong": "All fruits are sweet and edible.", "correct": "Botanically, a fruit is any structure that develops from a fertilised flower ovary — this includes tomatoes, cucumbers, and peas, which we often call 'vegetables'."}]
+    },
+    {
+      "id": "sci_class3_ppf_003", "title": "Photosynthesis — How Plants Make Food", "difficulty": "medium", "age_group": "8-9",
+      "explanation": "Photosynthesis: Carbon dioxide + Water → Glucose + Oxygen (in sunlight, using chlorophyll). Plants absorb CO₂ through stomata and water through roots. Chlorophyll captures sunlight energy to drive this reaction. Glucose is the plant's food. Oxygen is released as a by-product — the oxygen we breathe! Without photosynthesis, there would be no food and no oxygen on Earth.",
+      "examples": [
+        {"type": "real_world", "text": "A single large tree produces enough oxygen for about 4 people per year. India's Western Ghats forests are called 'green lungs' — their billions of leaves photosynthesise continuously, producing oxygen and absorbing CO₂.", "key_concept": "Photosynthesis sustains all life on Earth"},
+        {"type": "activity_sequence", "text": "Place an aquatic plant (like Hydrilla) in a beaker of water in sunlight. Watch tiny oxygen bubbles rise from the leaves — this is photosynthesis happening in real time!", "key_concept": "Oxygen bubbles prove photosynthesis is occurring"}
+      ],
+      "learning_objectives": ["Write the word equation for photosynthesis", "Identify raw materials and products of photosynthesis", "Explain why plants are called producers"],
+      "practice_exercises": [
+        {"type": "multiple_choice", "question": "Which gas do plants release during photosynthesis? A) Carbon dioxide  B) Oxygen  C) Nitrogen  D) Hydrogen", "answer": "B) Oxygen", "explanation": "Photosynthesis splits water molecules and releases oxygen — the oxygen in Earth's atmosphere comes from plants."},
+        {"type": "fill_in_blank", "question": "Photosynthesis uses _____ and _____ as raw materials and produces _____ and _____.", "answer": "carbon dioxide; water; glucose; oxygen", "explanation": "CO₂ + H₂O + sunlight + chlorophyll → glucose + O₂"},
+        {"type": "problem_solving", "question": "Why do plants kept in dark rooms eventually die even if watered regularly?", "answer": "Without sunlight, photosynthesis cannot occur — no glucose is produced for energy. The plant starves and dies despite having water.", "explanation": "Sunlight is essential — it provides energy to convert CO₂ and water into glucose."}
+      ],
+      "vocabulary": [{"word": "photosynthesis", "meaning": "process by which plants make food using sunlight, CO₂, and water"}, {"word": "glucose", "meaning": "sugar produced by photosynthesis — the plant's food"}, {"word": "producer", "meaning": "organism that makes its own food (all green plants)"}],
+      "misconceptions": [{"wrong": "Plants get their food from the soil.", "correct": "Plants MAKE their own food through photosynthesis. Soil provides only water and minerals — not food. This is why plants are called producers."}]
+    }
+  ]
+}

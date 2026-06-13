@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Measurement",
+    "chapter_number": 6,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_mea_001",
+      "title": "Measuring Length — cm and m",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Length is how long something is. We use centimetres (cm) for small objects — a pencil, a book. We use metres (m) for larger lengths — a room, a hallway. 1 metre = 100 centimetres. A ruler measures in cm. A measuring tape is used for metres. Always start measuring from 0 on the ruler, not from the edge. Reading: the number the object ends at = its length.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "An average Class 2 student is about 115–125 cm tall. 125 cm = 1 metre 25 cm = 1.25 m. The Gateway of India in Mumbai is 26 metres tall — that is 2,600 cm. A cricket pitch is exactly 20.12 metres (2012 cm) long. Standard measurements matter: if a cricket pitch were 19 metres, every batting record in history would be invalid.",
+          "key_concept": "Standard units (cm, m) exist because measurements must be consistent everywhere — a metre in Chennai is exactly the same as a metre in London"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Measure 5 objects in the classroom using a ruler (in cm): pencil, textbook width, desk width, window height, door width. Record in a table. Convert all to mm (× 10). Which object is closest to 1 metre? Which is shortest? Order all 5 in ascending order.",
+          "key_concept": "Real measurement practice builds intuition for scale — students develop a sense of how long a centimetre actually is"
+        }
+      ],
+      "learning_objectives": [
+        "Measure objects to the nearest cm using a ruler",
+        "Convert between cm and m (know that 100 cm = 1 m)",
+        "Choose the appropriate unit (cm or m) for measuring different objects"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which unit is best for measuring the length of a classroom? A) cm B) mm C) m D) km",
+          "answer": "C) m",
+          "explanation": "A classroom is typically 6–10 metres long. Saying 700 cm is technically correct but awkward — metres are the natural unit for room-scale lengths."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "250 cm = ___ m and ___ cm. And 3 m 45 cm = ___ cm.",
+          "answer": "2 m 50 cm; 345 cm",
+          "explanation": "250 ÷ 100 = 2 m remainder 50 cm. For 3 m 45 cm: 3 × 100 + 45 = 345 cm."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Kavya is 1 m 18 cm tall. Her brother is 94 cm tall. Who is taller, and by how much?",
+          "answer": "Kavya is taller. Convert: Kavya = 118 cm. Brother = 94 cm. Difference: 118 − 94 = 24 cm taller.",
+          "explanation": "Convert to same units (cm) before comparing. 1 m 18 cm = 118 cm. Then subtract to find the difference."
+        }
+      ],
+      "vocabulary": [
+        {"word": "centimetre (cm)", "meaning": "a unit of length equal to one-hundredth of a metre — the distance of about one fingertip width"},
+        {"word": "metre (m)", "meaning": "the standard unit of length — 100 centimetres; about the height of a door handle from the floor"},
+        {"word": "ruler", "meaning": "a flat tool with centimetre and millimetre markings used to measure short lengths"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "You measure from the edge of the ruler.",
+          "correct": "Always align the object with the 0 mark on the ruler. The edge and the 0 mark are often different — measuring from the edge gives an inaccurate reading."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_mea_002",
+      "title": "Measuring Weight — kg and g",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Weight tells us how heavy something is. Grams (g) are used for light objects — a biscuit, a letter. Kilograms (kg) are used for heavier things — a bag of rice, a person. 1 kg = 1000 g. A balance scale shows which side is heavier. A weighing scale gives the exact weight. An empty bag has zero weight — objects only have weight if they have matter.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A 5-rupee coin weighs about 6 grams. A 500 ml water bottle weighs about 500 grams (close to half a kg). A school bag full of books typically weighs 4–6 kg. The maximum weight limit for a Class 2 student's school bag recommended by NCERT is 2.5 kg — most bags exceed this, which causes spinal problems in children. Measurement of weight has real health implications.",
+          "key_concept": "Weight measurement is not just academic — overloaded school bags cause documented spinal injury in Indian children"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Using a balance scale: place a 100 g weight on one side. Add small objects (erasers, pencils, coins) to the other side until they balance. You have now measured 100 g worth of objects. Estimate each object's weight first, then check. Was your estimate close?",
+          "key_concept": "Balancing physically builds intuition for weight — students develop a sense of how heavy a gram and kilogram actually feel"
+        }
+      ],
+      "learning_objectives": [
+        "Use the correct unit (g or kg) for everyday objects",
+        "Convert between g and kg (1 kg = 1000 g)",
+        "Compare weights and solve simple problems involving weight"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A bag of rice weighs 5 kg. How many grams is this? A) 500 g B) 5000 g C) 50 g D) 5 g",
+          "answer": "B) 5000 g",
+          "explanation": "1 kg = 1000 g. So 5 kg = 5 × 1000 = 5000 g."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "3 kg 400 g = ___ g. And 2500 g = ___ kg and ___ g.",
+          "answer": "3400 g; 2 kg 500 g",
+          "explanation": "3 × 1000 + 400 = 3400 g. For 2500: 2500 ÷ 1000 = 2 kg remainder 500 g."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A vegetable seller has 2 kg 500 g of tomatoes and 1 kg 750 g of onions. What is the total weight? Give the answer in kg and g.",
+          "answer": "2 kg 500 g + 1 kg 750 g. Add g: 500 + 750 = 1250 g = 1 kg 250 g. Add kg: 2 + 1 + 1 (carried) = 4 kg. Total: 4 kg 250 g.",
+          "explanation": "Add grams first. 1250 g = 1 kg 250 g, carry 1 kg. Then add kg: 2 + 1 + 1 = 4 kg."
+        }
+      ],
+      "vocabulary": [
+        {"word": "gram (g)", "meaning": "a unit of weight — a small paper clip weighs about 1 gram"},
+        {"word": "kilogram (kg)", "meaning": "a unit of weight equal to 1000 grams — a litre of water weighs about 1 kg"},
+        {"word": "balance scale", "meaning": "a device that compares the weight of two objects — the heavier side goes down"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Weight and mass mean the same thing.",
+          "correct": "Technically they are different (mass is the amount of matter; weight is the force of gravity). But in everyday life and at Class 2 level, both words are used interchangeably to mean 'how heavy something is'."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_mea_003",
+      "title": "Measuring Capacity — L and mL",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Capacity is how much a container can hold. Millilitres (mL) are used for small amounts — a teaspoon holds about 5 mL. Litres (L) are used for larger amounts — a water bottle holds 1 L. 1 litre = 1000 millilitres. Water, milk, juice, and cooking oil are all measured in litres and millilitres.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A standard glass holds 200–250 mL. A typical water bottle is 1 litre = 1000 mL = about 4 glasses. UNICEF recommends that every person needs at least 2 litres (2000 mL) of water per day for basic health. In Chennai's 2019 water crisis, many families received only 10–20 litres per day total — for drinking, cooking, and washing. Understanding litres makes water scarcity real and concrete.",
+          "key_concept": "Capacity measurement is how we understand water usage, medicine dosages, cooking recipes, and fuel — it is not abstract"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Pouring experiment: use different containers — a cup, a bowl, a bottle. Guess how many cups fit in the bowl and how many cups fill the bottle. Test by pouring. Record your estimates and actuals. Convert your answers to mL if each cup = 200 mL.",
+          "key_concept": "Estimation before measurement builds capacity intuition — students develop a feel for what a litre actually looks like"
+        }
+      ],
+      "learning_objectives": [
+        "Use the correct unit (mL or L) for everyday liquids",
+        "Convert between mL and L (1 L = 1000 mL)",
+        "Compare capacities and solve simple word problems"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which holds more? A) A 500 mL bottle B) Half a litre C) They are equal D) Cannot compare",
+          "answer": "C) They are equal",
+          "explanation": "Half a litre = 500 mL. A 500 mL bottle = 500 mL. They are exactly equal — same quantity, different descriptions."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A doctor prescribes 5 mL of medicine 3 times a day. Total daily medicine = ___ mL. In a week = ___ mL.",
+          "answer": "15 mL per day; 105 mL per week",
+          "explanation": "3 × 5 = 15 mL per day. 7 × 15 = 105 mL per week. Capacity calculation in medicine is life-critical — too much or too little can harm patients."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A family uses 3 litres of milk per day. How many litres per week? How many mL per week?",
+          "answer": "3 × 7 = 21 litres per week. 21 × 1000 = 21,000 mL per week.",
+          "explanation": "Multiply by 7 for a week. Then convert: × 1000 for mL."
+        }
+      ],
+      "vocabulary": [
+        {"word": "capacity", "meaning": "the maximum amount a container can hold — measured in millilitres or litres"},
+        {"word": "millilitre (mL)", "meaning": "a tiny unit of liquid volume — a teaspoon holds about 5 mL"},
+        {"word": "litre (L)", "meaning": "the standard unit of liquid volume — a standard water bottle holds 1 litre"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A taller container always holds more liquid.",
+          "correct": "A tall, narrow container may hold less than a short, wide container. Capacity depends on ALL dimensions — height AND width AND depth. Always measure to know."
+        }
+      ]
+    }
+  ]
+}

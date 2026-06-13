@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "Math",
+    "chapter": "Numbers from Ten to Twenty",
+    "chapter_number": 5,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "tens_class1_001",
+      "title": "Recognising and Naming Numbers 10 to 20",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "After 9 comes 10, then 11, 12, and so on up to 20. These are bigger numbers that come after the single-digit numbers we already know. Ten is a special number because it has a one and a zero.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A cricket team has 11 players. There are 12 months in a year. A fortnight is 14 days. A school class might have 20 students. These are all numbers from 10 to 20.",
+          "key_concept": "Numbers 10 to 20 appear in everyday life"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Count on your fingers from 1 to 10. When you reach 10, both hands are full. To count 11, add one toe. 12 is two toes. Continue until you reach 20 using 10 fingers and 10 toes.",
+          "key_concept": "10 to 20 are the numbers that come after all fingers are used"
+        }
+      ],
+      "learning_objectives": [
+        "Recognise and name numbers from 10 to 20",
+        "Count a group of 10 to 20 objects accurately",
+        "Write the numbers 10 to 20 in order"
+      ],
+      "practice_exercises": [
+        {
+          "type": "sequencing",
+          "question": "Fill in the missing numbers: 10, ___, 12, ___, 14, ___, 16, ___, 18, ___, 20",
+          "answer": "11, 13, 15, 17, 19",
+          "explanation": "The numbers go up by one each time: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20."
+        },
+        {
+          "type": "matching",
+          "question": "Match: a cricket team has ___ players; a year has ___ months; a fortnight has ___ days",
+          "answer": "11 players, 12 months, 14 days",
+          "explanation": "These are common real-life uses of numbers in the 10–20 range."
+        },
+        {
+          "type": "comparison",
+          "question": "Which is more: 15 or 18?",
+          "answer": "18",
+          "explanation": "18 comes after 15 in the counting order, so 18 is more than 15."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The number after 13 is ___. The number before 20 is ___.",
+          "answer": "14, 19",
+          "explanation": "Counting on: after 13 comes 14. Counting back: before 20 is 19."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "11 is written as two 1s with no meaning",
+          "clarification": "In 11, the first digit 1 represents one ten, and the second digit 1 represents one unit. Together they make eleven. Each digit in a number has a specific value based on its position."
+        }
+      ],
+      "related_concepts": ["tens_class1_002", "tens_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Ten (10)",
+          "definition": "The number after nine; it has a 1 and a 0 and represents one full group of ten"
+        },
+        {
+          "term": "Eleven (11)",
+          "definition": "The number after ten; one ten and one more"
+        },
+        {
+          "term": "Twenty (20)",
+          "definition": "The number after nineteen; two groups of ten"
+        },
+        {
+          "term": "Digit",
+          "definition": "A single number symbol (0–9) used to write numbers"
+        }
+      ]
+    },
+    {
+      "id": "tens_class1_002",
+      "title": "Ten as a Group",
+      "difficulty": "medium",
+      "age_group": "6-7",
+      "explanation": "Ten is a very important number. We can group ten objects together and call it one ten. Numbers from 11 to 19 all have one ten plus some extra ones. This is the beginning of understanding place value.",
+      "examples": [
+        {
+          "type": "visual_description",
+          "text": "Think of 10 pencils bundled together with a rubber band. That bundle is one ten. Now add 3 loose pencils. You have one ten and three ones, which is 13 (thirteen).",
+          "key_concept": "Numbers 11–19 are made of one ten and some ones"
+        },
+        {
+          "type": "real_world",
+          "text": "A shopkeeper has 10 biscuits in a packet and 5 loose ones. He has 1 ten and 5 ones — that is 15 biscuits altogether. If he has 10 in a packet and 8 loose ones, that is 18 biscuits.",
+          "key_concept": "Grouping by tens makes larger numbers easier to understand"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that ten is a complete group",
+        "Decompose numbers 11–19 as one ten and some ones",
+        "Count objects by first making a group of ten"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "16 = 1 ten and ___ ones. 13 = 1 ten and ___ ones. 19 = 1 ten and ___ ones.",
+          "answer": "6, 3, 9",
+          "explanation": "Each of these numbers has one group of ten plus some extra ones. 16 = 10 + 6, 13 = 10 + 3, 19 = 10 + 9."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A box has 10 chocolates. Asha takes 4 more from a jar. How many chocolates does she have altogether?",
+          "answer": "14",
+          "explanation": "10 chocolates + 4 more = 14. One ten and four ones make fourteen."
+        },
+        {
+          "type": "matching",
+          "question": "Match: 1 ten + 7 ones = ?, 1 ten + 2 ones = ?, 1 ten + 5 ones = ?",
+          "answer": "17, 12, 15",
+          "explanation": "Adding the ones to 10 gives the teen number: 10+7=17, 10+2=12, 10+5=15."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Counting past 10 is just continuing with bigger single digits",
+          "clarification": "After 9, the digits start over but we use two digits. The first digit tells us how many tens, and the second digit tells us how many ones. 14 means 1 ten and 4 ones, not a single large digit."
+        }
+      ],
+      "related_concepts": ["tens_class1_001", "tens_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Ones",
+          "definition": "Single units; the individual objects not grouped into tens"
+        },
+        {
+          "term": "Tens",
+          "definition": "Groups of ten; the ten in a two-digit number"
+        },
+        {
+          "term": "Place value",
+          "definition": "The value of a digit based on where it sits in a number; tens place or ones place"
+        },
+        {
+          "term": "Group",
+          "definition": "Objects collected together; here, a group of 10"
+        }
+      ]
+    },
+    {
+      "id": "tens_class1_003",
+      "title": "Ordering and Comparing Numbers 10 to 20",
+      "difficulty": "medium",
+      "age_group": "6-7",
+      "explanation": "Just like numbers 1 to 9, we can put numbers 10 to 20 in order and compare them. A number that comes later in counting is bigger. A number that comes earlier is smaller.",
+      "examples": [
+        {
+          "type": "visual_description",
+          "text": "Imagine a number line from 10 to 20. The numbers get bigger as you move to the right: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. 16 is to the right of 12, so 16 is bigger than 12.",
+          "key_concept": "On a number line, numbers to the right are bigger"
+        },
+        {
+          "type": "real_world",
+          "text": "In a queue, student number 17 is further back than student number 13. There are more students in front of number 17. So 17 is greater than 13.",
+          "key_concept": "Greater numbers represent more; they come later in counting order"
+        }
+      ],
+      "learning_objectives": [
+        "Arrange numbers from 10 to 20 in order from smallest to largest",
+        "Compare two numbers and say which is greater and which is smaller",
+        "Find the number that comes before and after a given number in the 10–20 range"
+      ],
+      "practice_exercises": [
+        {
+          "type": "sequencing",
+          "question": "Arrange in order from smallest to largest: 17, 11, 20, 14, 16",
+          "answer": "11, 14, 16, 17, 20",
+          "explanation": "We place numbers as they appear on the number line from left to right: 11, 14, 16, 17, 20."
+        },
+        {
+          "type": "comparison",
+          "question": "Which is smaller: 13 or 18?",
+          "answer": "13",
+          "explanation": "13 comes before 18 in the counting order, so 13 is smaller than 18."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The number just before 15 is ___. The number just after 19 is ___.",
+          "answer": "14, 20",
+          "explanation": "Counting in order: 14 comes before 15. 20 comes after 19."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Two children scored points in a game. Anil scored 16 and Priya scored 19. Who scored more?",
+          "answer": "Priya",
+          "explanation": "19 is greater than 16. Priya scored more points."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "A two-digit number is always bigger than a one-digit number regardless of what it is",
+          "clarification": "This is actually true for 10 and above compared to 1–9. But within two-digit numbers, we still need to compare. 12 is less than 19 even though both have two digits."
+        }
+      ],
+      "related_concepts": ["tens_class1_001", "tens_class1_002"],
+      "vocabulary": [
+        {
+          "term": "Greater than",
+          "definition": "A number that is bigger; comes later in the counting order"
+        },
+        {
+          "term": "Less than",
+          "definition": "A number that is smaller; comes earlier in the counting order"
+        },
+        {
+          "term": "Number line",
+          "definition": "A line where numbers are placed in order from smallest to largest"
+        },
+        {
+          "term": "Order",
+          "definition": "Arranging numbers from smallest to largest or largest to smallest"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "learning_outcomes": [
+      "Students can recognise, name, and write numbers from 10 to 20",
+      "Students understand that teen numbers are made of one ten and some ones",
+      "Students can count objects grouped into a ten plus ones",
+      "Students can compare and order numbers in the 10–20 range"
+    ],
+    "difficulty_progression": [
+      "easy: Naming and sequencing numbers 10–20",
+      "medium: Decomposing teen numbers into tens and ones; comparing two numbers",
+      "hard: Word problems involving counting, comparing, and ordering 10–20"
+    ],
+    "time_on_topic": "60–90 minutes across 3–4 sessions",
+    "prerequisites": "Numbers from One to Nine (Chapter 2), Addition (Chapter 3)",
+    "next_topic": "Time (Chapter 6)"
+  }
+}

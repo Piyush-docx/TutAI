@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Money",
+    "chapter_number": 8,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_mon_001",
+      "title": "Indian Coins and Notes — Identifying and Counting",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "India uses the Rupee (₹) and Paise (p). 100 paise = 1 rupee. Coins: ₹1, ₹2, ₹5, ₹10, ₹20. Notes: ₹10, ₹20, ₹50, ₹100, ₹200, ₹500, ₹2000. When paying, we count notes and coins of the same value together. To find total money: add up all notes (largest first), then all coins. Change = amount paid − price.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's demonetisation in November 2016 removed ₹500 and ₹1000 notes from circulation overnight. Millions of people had to recount their savings in smaller denominations. Families calculated: 'If I have ₹5,000 in ₹500 notes, how many ₹100 notes is that?' (50 notes). Within 3 months, new ₹500 and ₹2000 notes were introduced. Money literacy — knowing denominations and counting them — became a survival skill for every Indian family.",
+          "key_concept": "Knowing denomination values and how to combine them is financial literacy — a life skill, not just classroom math"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Play 'shopkeeper': set price tags (₹7, ₹15, ₹23, ₹48). Customer pays with notes/coins. Shopkeeper calculates change. Swap roles. Rule: always use the fewest possible coins and notes to pay. This builds efficient denomination selection.",
+          "key_concept": "Using the fewest coins/notes requires combining denominations strategically — a real-world mental math skill"
+        }
+      ],
+      "learning_objectives": [
+        "Identify all current Indian coins and notes and their values",
+        "Count a collection of notes and coins to find the total",
+        "Choose the correct denomination combination to pay an exact amount"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which combination makes exactly ₹47? A) Two ₹20 + one ₹5 + two ₹1 B) One ₹50 − three ₹1 C) Four ₹10 + seven ₹1 D) Both A and C",
+          "answer": "D) Both A and C",
+          "explanation": "A: 20+20+5+1+1 = 47. ✓ C: 40+7 = 47. ✓ B: 50−3 = 47 but you cannot subtract when paying."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "You have three ₹10 notes, two ₹5 coins, and four ₹1 coins. Total = ₹___.",
+          "answer": "₹44",
+          "explanation": "3 × 10 = 30. 2 × 5 = 10. 4 × 1 = 4. Total: 30 + 10 + 4 = 44."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rohan wants to buy a pencil for ₹6 and a sharpener for ₹9. He has one ₹20 note. How much change will he get? What coins/notes might the shopkeeper give as change?",
+          "answer": "Total cost: 6 + 9 = ₹15. Change: 20 − 15 = ₹5. Change = one ₹5 coin.",
+          "explanation": "Add prices first (₹15), subtract from ₹20 = ₹5 change. The shopkeeper would give one ₹5 coin."
+        }
+      ],
+      "vocabulary": [
+        {"word": "denomination", "meaning": "the face value of a coin or note — ₹10, ₹50, ₹100 are different denominations"},
+        {"word": "change", "meaning": "money returned when you pay more than the price — change = amount paid − price"},
+        {"word": "rupee (₹)", "meaning": "the basic unit of Indian currency — divided into 100 paise"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A bigger coin is always worth more.",
+          "correct": "A ₹1 coin is physically larger than a ₹2 coin in India. Face value (the printed number) determines worth, not physical size."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_mon_002",
+      "title": "Adding and Subtracting Money",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Money addition and subtraction uses the same column method as other numbers, but we keep track of the ₹ (rupee) symbol. Always align rupees under rupees. If paise are involved, treat them like decimal places (100 paise = 1 rupee). Simple problems: add prices to find total; subtract from the amount paid to find change.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A vegetable vendor's morning sales: tomatoes ₹45, onions ₹32, potatoes ₹28. Total earnings: 45 + 32 + 28 = ₹105. A kirana store owner does this calculation for every item sold — adding receipts and subtracting costs to find profit. Every business in India, from a chai stall to a company, uses money addition and subtraction as its most basic financial operation.",
+          "key_concept": "Money arithmetic is the foundation of every business transaction — profit = total sales − total costs"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Design your own 'class tuck shop' menu (5 items, priced ₹2 to ₹30). Write 4 word problems using your menu: (a) total for 2 items, (b) change from ₹50, (c) how much more X costs than Y, (d) how many of item Z can you buy with ₹40.",
+          "key_concept": "Creating problems is harder than solving them — designing a money menu forces students to think about all problem types simultaneously"
+        }
+      ],
+      "learning_objectives": [
+        "Add two or three prices to find the total cost",
+        "Subtract price from amount paid to find change",
+        "Solve comparison problems (how much more/less)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A book costs ₹75 and a pen costs ₹18. How much do they cost together? A) ₹57 B) ₹83 C) ₹93 D) ₹103",
+          "answer": "C) ₹93",
+          "explanation": "75 + 18. Ones: 5 + 8 = 13, write 3 carry 1. Tens: 7 + 1 + 1 = 9. Answer: ₹93."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Priya paid ₹100 for items costing ₹37 and ₹29. Change = ₹100 − (₹___ + ₹___) = ₹100 − ₹___ = ₹___.",
+          "answer": "₹37 + ₹29 = ₹66; ₹100 − ₹66 = ₹34",
+          "explanation": "First add total cost: 37 + 29 = 66. Then change: 100 − 66 = 34."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Aarav has ₹60. He buys a notebook for ₹25 and a pencil box for ₹28. Can he also buy an eraser for ₹8? Show working.",
+          "answer": "Spent so far: 25 + 28 = ₹53. Remaining: 60 − 53 = ₹7. Eraser costs ₹8. Since 7 < 8, he CANNOT buy the eraser. He is ₹1 short.",
+          "explanation": "Step 1: total spent. Step 2: remaining. Step 3: compare remaining to eraser price. ₹7 < ₹8 → cannot buy."
+        }
+      ],
+      "vocabulary": [
+        {"word": "price", "meaning": "the amount of money required to buy something"},
+        {"word": "total cost", "meaning": "the sum of all prices when buying multiple items"},
+        {"word": "profit", "meaning": "money earned above the original cost — selling price minus cost price"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Change is the total amount paid, not the difference.",
+          "correct": "Change = amount paid − total cost. If you pay ₹100 for ₹73 of goods, change = ₹27, NOT ₹100."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_mon_003",
+      "title": "Simple Budgeting — Needs vs Wants",
+      "difficulty": "medium",
+      "age_group": "7-8",
+      "explanation": "A budget is a plan for how to spend money. It compares how much money you have with how much things cost. Needs are essential: food, clothes, school supplies. Wants are desirable but not essential: toys, sweets, games. A good budget covers needs first, then wants if money remains. Saving means spending less than you have — the leftover money is savings.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's central government makes a Union Budget every year (presented in Parliament on February 1). It decides how much to spend on schools, hospitals, roads, and defence — and how much to collect in taxes. A family budget is the same idea at a smaller scale: monthly income, monthly expenses, and hopefully savings. The difference between a family that saves and one that doesn't is often the discipline to separate needs from wants.",
+          "key_concept": "Budgeting is not just a math concept — it is the financial habit that determines whether a family grows wealthier or poorer over time"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "You get ₹50 pocket money. Make a budget: list items you could buy (prices given). Mark each as N (need) or W (want). Plan your spending: buy all needs first. How much is left for wants? What is your savings? Compare with a classmate — who saved more, and why?",
+          "key_concept": "Making real spending decisions with a limited budget is how financial literacy is practised — not learned from a textbook"
+        }
+      ],
+      "learning_objectives": [
+        "Distinguish between needs and wants with examples",
+        "Make a simple budget: list income, list expenses, calculate savings",
+        "Understand that saving = income − expenses"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these is a NEED (essential), not a want? A) A toy car B) Sweets C) School notebook D) A video game",
+          "answer": "C) School notebook",
+          "explanation": "A school notebook is needed for learning — it is essential. Toy cars, sweets, and video games are enjoyable but not essential for daily life or education."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Weekly pocket money = ₹80. Spent on needs = ₹55. Spent on wants = ₹18. Savings = ₹___.",
+          "answer": "₹7",
+          "explanation": "80 − 55 − 18 = 7. Or: total spent = 55 + 18 = 73. Savings = 80 − 73 = 7."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Sunita has ₹100. Needs: notebook ₹25, pencil ₹8, eraser ₹5. Wants: chocolate ₹15, stickers ₹12. How much does she save if she buys only needs? If she buys both needs and all wants?",
+          "answer": "Needs total: 25 + 8 + 5 = ₹38. Savings (needs only): 100 − 38 = ₹62. Wants total: 15 + 12 = ₹27. Savings (all): 100 − 38 − 27 = ₹35.",
+          "explanation": "Buying only needs saves ₹62; buying all wants too saves ₹35. The difference (₹27) is how much the wants cost."
+        }
+      ],
+      "vocabulary": [
+        {"word": "budget", "meaning": "a plan for earning and spending money — listing income, expenses, and savings"},
+        {"word": "needs", "meaning": "things that are essential for daily life — food, shelter, clothing, school supplies"},
+        {"word": "savings", "meaning": "money that is not spent — income minus total expenses; money kept for the future"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Saving money means not spending at all.",
+          "correct": "Saving means spending LESS than you earn. You can spend on both needs and wants and still save — as long as total spending is less than income."
+        }
+      ]
+    }
+  ]
+}

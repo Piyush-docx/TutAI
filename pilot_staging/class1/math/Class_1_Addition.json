@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "Math",
+    "chapter": "Addition",
+    "chapter_number": 3,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "addition_class1_001",
+      "title": "Adding One More",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Adding one more to a number gives the next number. When one more thing joins a group, the total becomes one bigger. This is the simplest kind of addition.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "There are 2 parrots on a tree. One more parrot joins. Now there are 3 parrots. There are 4 children playing. One more child joins. Now there are 5 children.",
+          "key_concept": "Adding one more always gives the next number in the counting order"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Put 3 pencils on the table. Add 1 more pencil. Count all the pencils: 1, 2, 3, 4. You now have 4 pencils. Adding one more to 3 gives 4.",
+          "key_concept": "We can add one more by counting on one step"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that adding one more gives the next number",
+        "Add 1 to any number from 1 to 8 and state the result",
+        "Use the idea of one more in real-life situations"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "5 birds are sitting on a wire. One more lands. Now there are ___ birds.",
+          "answer": "6",
+          "explanation": "5 plus 1 more equals 6. Adding one more to 5 gives the next number, which is 6."
+        },
+        {
+          "type": "sequencing",
+          "question": "Fill in the pattern: 1+1=___, 2+1=___, 3+1=___, 4+1=___",
+          "answer": "2, 3, 4, 5",
+          "explanation": "Adding one more always moves to the next number: 1→2, 2→3, 3→4, 4→5."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Meena has 7 stickers. Her friend gives her 1 more. How many stickers does Meena have now?",
+          "answer": "8",
+          "explanation": "7 + 1 = 8. One more than 7 is 8."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "There are 6 flowers in a vase. One more is added. How many flowers are there now? A) 5 B) 7 C) 8",
+          "answer": "B) 7",
+          "explanation": "6 + 1 = 7. Adding one more to 6 gives 7."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Adding one more means starting the count again from one",
+          "clarification": "You do not need to recount from the beginning. You just count on: if you have 5, the next number is 6. Adding one more always moves exactly one step forward in the counting order."
+        }
+      ],
+      "related_concepts": ["addition_class1_002", "addition_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Add",
+          "definition": "To put two or more groups together to find the total"
+        },
+        {
+          "term": "One more",
+          "definition": "The number that comes right after; adding 1 to a number"
+        },
+        {
+          "term": "Total",
+          "definition": "The result after adding; how many there are altogether"
+        }
+      ]
+    },
+    {
+      "id": "addition_class1_002",
+      "title": "Adding Two Groups Together",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Addition means joining two groups to find how many altogether. We write it using the plus sign (+) and the equals sign (=). For example, 2 cows and 1 cow together make 3 cows.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "2 cows and 1 cow is equal to 3 cows. 3 children and 2 children is equal to 5 children. We write this as 2 + 1 = 3 and 3 + 2 = 5.",
+          "key_concept": "The plus sign joins two groups; the equals sign shows the total"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Put 4 red beads on one side and 3 blue beads on the other. Push them together. Count all the beads: 1, 2, 3, 4, 5, 6, 7. So 4 + 3 = 7.",
+          "key_concept": "Joining the two groups and counting all gives the total"
+        }
+      ],
+      "learning_objectives": [
+        "Join two groups of objects and count the total",
+        "Write addition sentences using + and = correctly",
+        "Solve addition problems with totals up to 9"
+      ],
+      "practice_exercises": [
+        {
+          "type": "problem_solving",
+          "question": "There are 3 red balls and 4 blue balls in a box. How many balls are there altogether?",
+          "answer": "7",
+          "explanation": "3 + 4 = 7. Join the two groups and count: 1, 2, 3 (red), 4, 5, 6, 7 (blue). Total is 7."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "6 + 2 = ___ and 5 + 3 = ___",
+          "answer": "8, 8",
+          "explanation": "6 + 2: count on 2 from 6 → 7, 8. So 6 + 2 = 8. 5 + 3: count on 3 from 5 → 6, 7, 8. So 5 + 3 = 8."
+        },
+        {
+          "type": "matching",
+          "question": "Match the addition to its answer: 3+2, 4+2, 3+3. Answers: 5, 6, 6",
+          "answer": "3+2=5, 4+2=6, 3+3=6",
+          "explanation": "3+2: start at 3, count on 2 → 4, 5. Answer is 5. 4+2: start at 4, count on 2 → 5, 6. Answer is 6. 3+3: start at 3, count on 3 → 4, 5, 6. Answer is 6."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Raj has 5 marbles. His sister gives him 2 more. Write the addition sentence and find the total.",
+          "answer": "5 + 2 = 7",
+          "explanation": "Raj starts with 5 marbles. 2 more are added. 5 + 2 = 7. He now has 7 marbles."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "The order of the two numbers in addition changes the answer",
+          "clarification": "3 + 4 is the same as 4 + 3. Both equal 7. The order does not matter in addition — you always get the same total."
+        }
+      ],
+      "related_concepts": ["addition_class1_001", "addition_class1_003"],
+      "vocabulary": [
+        {
+          "term": "Plus (+)",
+          "definition": "The symbol that means we are adding two numbers together"
+        },
+        {
+          "term": "Equals (=)",
+          "definition": "The symbol that means the two sides have the same value"
+        },
+        {
+          "term": "Altogether",
+          "definition": "The total when all groups are joined; the answer to an addition"
+        },
+        {
+          "term": "Sum",
+          "definition": "The result of adding two or more numbers"
+        }
+      ]
+    },
+    {
+      "id": "addition_class1_003",
+      "title": "Adding Zero",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Zero means none or nothing. When we add zero to a number, the number stays the same. Adding nothing does not change the amount.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "You have 3 balloons. No more balloons arrive. You still have 3 balloons. 3 + 0 = 3. A jar has 7 biscuits. You put no more biscuits in. The jar still has 7 biscuits. 7 + 0 = 7.",
+          "key_concept": "Adding zero never changes the number"
+        },
+        {
+          "type": "analogy",
+          "text": "Imagine a piggy bank with 5 rupees. If you add no coins at all, the piggy bank still has 5 rupees. Adding zero is like doing nothing.",
+          "key_concept": "Zero is nothing; adding nothing leaves the number unchanged"
+        }
+      ],
+      "learning_objectives": [
+        "Understand that zero means none or nothing",
+        "Know that adding zero to any number leaves it unchanged",
+        "Solve addition problems involving zero"
+      ],
+      "practice_exercises": [
+        {
+          "type": "fill_in_blank",
+          "question": "4 + 0 = ___, 0 + 9 = ___, 7 + 0 = ___",
+          "answer": "4, 9, 7",
+          "explanation": "Adding zero never changes the number. 4 + 0 = 4, 0 + 9 = 9, 7 + 0 = 7."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "A basket has 6 oranges. No more oranges are added. How many oranges are in the basket? A) 0 B) 6 C) 7",
+          "answer": "B) 6",
+          "explanation": "6 + 0 = 6. Adding nothing means the number stays at 6."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Priya has 0 sweets. Her mother gives her 5 sweets. How many sweets does Priya have now?",
+          "answer": "5",
+          "explanation": "0 + 5 = 5. Starting with nothing and getting 5 gives a total of 5."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "misconception": "Adding zero makes the number smaller",
+          "clarification": "Zero means nothing is added. The number stays exactly the same. 8 + 0 = 8, not 7 or 0."
+        }
+      ],
+      "related_concepts": ["addition_class1_001", "addition_class1_002"],
+      "vocabulary": [
+        {
+          "term": "Zero (0)",
+          "definition": "The number that means none or nothing; there are no objects in the group"
+        },
+        {
+          "term": "Nothing",
+          "definition": "Not any; an empty amount equal to zero"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "learning_outcomes": [
+      "Students understand that adding one more gives the next number",
+      "Students can join two groups and write an addition sentence",
+      "Students know that adding zero leaves a number unchanged",
+      "Students can solve addition problems with totals up to 9"
+    ],
+    "difficulty_progression": [
+      "easy: Adding one more; adding zero",
+      "medium: Joining two groups and writing + and = sentences",
+      "hard: Missing number problems (__ + 3 = 7); real-world word problems"
+    ],
+    "time_on_topic": "60–90 minutes across 3–4 sessions",
+    "prerequisites": "Numbers from One to Nine (Chapter 2)",
+    "next_topic": "Subtraction"
+  }
+}

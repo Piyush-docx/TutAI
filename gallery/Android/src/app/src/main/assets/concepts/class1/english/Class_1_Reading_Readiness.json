@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "English",
+    "chapter": "Reading Readiness",
+    "chapter_number": 1,
+    "curriculum": "NCERT 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "english_class1_rr_001",
+      "title": "Looking at Pictures and Telling Stories",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Before we read words, we learn to read pictures. A picture tells us a story — who is in it, what they are doing, and where they are. Looking carefully at pictures helps us understand the world and prepares us to understand stories and books.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Look at a picture of a girl playing with a ball in a garden. Who is in the picture? A girl. What is she doing? Playing. Where is she? In a garden. You just told the whole story from the picture!",
+          "key_concept": "Pictures carry meaning — who, what, and where"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Open your textbook to the first picture. Point to each person and say what they are doing. Then make up one sentence: 'The boy is running.' You are reading the picture like a story.",
+          "key_concept": "Describing a picture builds early reading skills"
+        }
+      ],
+      "learning_objectives": [
+        "Look at a picture carefully and describe what is happening",
+        "Identify who, what, and where from a picture",
+        "Make up a simple sentence about a picture"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "In a picture, a woman is cooking food in a kitchen. What is she doing? A) Sleeping B) Cooking C) Running",
+          "answer": "B) Cooking",
+          "explanation": "The picture shows her near a stove with food — she is cooking."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A picture shows a dog under a tree. The dog is ___ the tree.",
+          "answer": "under",
+          "explanation": "The dog is below the tree, so we say it is under the tree."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Look at any picture in your book. Say one sentence about it starting with 'The ___'.",
+          "answer": "Any correct sentence describing the picture, e.g. 'The boy is eating.'",
+          "explanation": "Using 'The' to start helps form a complete, proper sentence."
+        }
+      ],
+      "vocabulary": [
+        {"word": "picture", "meaning": "a drawing or photo that shows something"},
+        {"word": "story", "meaning": "a series of events told or shown in order"},
+        {"word": "describe", "meaning": "to say what you see or know about something"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A picture is just decoration.",
+          "correct": "A picture carries information and tells us a story, just like words do."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_rr_002",
+      "title": "Recognising Letters — Big and Small",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Every letter has two forms — a capital (big) letter and a small letter. Capital letters look different from small letters, but they make the same sound. We use capital letters at the start of names and sentences, and small letters for the rest of the word.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The letter A is written as 'A' (capital) and 'a' (small). Both say the same sound. Your name starts with a capital letter — like 'Rani' starts with big R.",
+          "key_concept": "Capital and small letters are pairs — same sound, different shape"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Write the letter B on your slate. Now write the small b below it. They look different but they are the same letter. Practice with C-c, D-d, E-e.",
+          "key_concept": "Practice matching capital to small letters builds letter recognition"
+        }
+      ],
+      "learning_objectives": [
+        "Recognise all 26 capital letters of the English alphabet",
+        "Match each capital letter to its small form",
+        "Know that names and sentences start with a capital letter"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is the small form of the letter M? A) m B) n C) w",
+          "answer": "A) m",
+          "explanation": "Capital M and small m are the same letter. M becomes m in small form."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The small form of the letter G is ___.",
+          "answer": "g",
+          "explanation": "Capital G and small g are a pair. Names like 'Geeta' start with capital G."
+        },
+        {
+          "type": "sequencing",
+          "question": "Match the capitals to their small forms: A, B, C → ___, ___, ___",
+          "answer": "a, b, c",
+          "explanation": "Each capital letter has one small partner: A→a, B→b, C→c."
+        }
+      ],
+      "vocabulary": [
+        {"word": "capital", "meaning": "the big form of a letter, like A, B, C"},
+        {"word": "alphabet", "meaning": "all 26 letters of English in order from A to Z"},
+        {"word": "letter", "meaning": "one of the 26 symbols we use to write English words"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Capital and small letters are different letters.",
+          "correct": "They are the same letter — just written in two different sizes and shapes."
+        }
+      ]
+    },
+    {
+      "id": "english_class1_rr_003",
+      "title": "Listening and Speaking — Sounds Around Us",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "English is first a spoken language. Before we read and write, we listen and speak. Every letter makes a sound. Listening carefully to words helps us learn to read them later. We can also hear sounds around us — birds, bells, rain — and describe them with words.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Close your eyes. Listen. You might hear a fan, birds chirping, or children playing. Each of these sounds has a word in English — 'whirr', 'tweet', 'laugh'. Matching sounds to words is early reading.",
+          "key_concept": "Sounds in the world connect to words in language"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Say the word 'cat'. Now listen for the three sounds: /k/ - /a/ - /t/. Clap once for each sound. Three claps for 'cat'. This is called sounding out.",
+          "key_concept": "Words are made of separate sounds we can hear and count"
+        }
+      ],
+      "learning_objectives": [
+        "Listen carefully and identify familiar sounds",
+        "Match sounds to words",
+        "Say words clearly and identify individual sounds in short words"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A dog makes which sound? A) Moo B) Woof C) Tweet",
+          "answer": "B) Woof",
+          "explanation": "Dogs bark and say 'woof'. Cows say 'moo' and birds say 'tweet'."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The word 'bus' has ___ sounds.",
+          "answer": "3",
+          "explanation": "B-U-S has three sounds: /b/, /u/, /s/. Clap as you say each one."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Say the word 'map' slowly. How many sounds do you hear? Clap for each.",
+          "answer": "3 sounds — /m/, /a/, /p/",
+          "explanation": "MAP = /m/ + /a/ + /p/ = 3 sounds. This is called phoneme counting."
+        }
+      ],
+      "vocabulary": [
+        {"word": "sound", "meaning": "what you hear when you listen"},
+        {"word": "listen", "meaning": "to pay attention to what you hear"},
+        {"word": "speak", "meaning": "to say words out loud"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Reading is just about looking at letters.",
+          "correct": "Reading starts with listening — learning the sounds letters make comes before reading words."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "English",
+    "chapter": "Unit 5 — Mr. Nobody",
+    "chapter_number": 5,
+    "curriculum": "NCERT Marigold 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "eng_class2_u5_001",
+      "title": "Simple Past Tense",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Simple past tense describes completed actions in the past. Regular verbs: add -ed (walk → walked, play → played, jump → jumped). Irregular verbs must be memorised: go → went, see → saw, eat → ate, break → broke, write → wrote, take → took. Past tense is used to tell stories, describe history, and report events.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India became independent on 15 August 1947. Jawaharlal Nehru SPOKE the 'Tryst with Destiny' speech. Thousands GATHERED at Red Fort. The flag WAS hoisted. All of these are past tense — describing a completed historical event. Every history book, news report about past events, and personal memory uses past tense. Without past tense, we cannot describe or learn from history.",
+          "key_concept": "Past tense is how humans record and transmit history — without it, we could only describe what is happening now"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Irregular verb memory game: 15 verb cards (present form). Match them to 15 cards (past form). Round 1: go/went, see/saw, eat/ate. Round 2: break/broke, write/wrote, take/took. Round 3: run/ran, sit/sat, give/gave, come/came, get/got. Say each pair aloud 3 times. Test yourself without looking.",
+          "key_concept": "Irregular verbs cannot be derived from rules — they must be memorised through repeated practice, and games make that practice memorable"
+        }
+      ],
+      "learning_objectives": [
+        "Form regular past tense by adding -ed (with spelling adjustments for -e endings and consonant doubling)",
+        "Use 15 common irregular past tense verbs correctly",
+        "Write a short narrative paragraph entirely in past tense"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is the past tense of 'break'? A) breaked B) broke C) broken D) broked",
+          "answer": "B) broke",
+          "explanation": "Break is an irregular verb: break → broke (past) → broken (past participle). 'Breaked' and 'broked' are not real words."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Yesterday, I ___ (go) to school. I ___ (see) my friend. We ___ (play) cricket. I ___ (eat) lunch and ___ (come) home.",
+          "answer": "went; saw; played; ate; came",
+          "explanation": "go→went, see→saw (irregular); play→played (regular); eat→ate (irregular); come→came (irregular)."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Rewrite in past tense: 'Mr. Nobody breaks the cups, tears the books, and takes all the toys. Nobody sees him do it.'",
+          "answer": "Mr. Nobody broke the cups, tore the books, and took all the toys. Nobody saw him do it.",
+          "explanation": "break→broke, tear→tore, take→took, see→saw — all irregular verbs that cannot take -ed."
+        }
+      ],
+      "vocabulary": [
+        {"word": "simple past tense", "meaning": "the verb form used for completed actions in the past — walked, went, saw"},
+        {"word": "irregular verb", "meaning": "a verb whose past tense form does not follow the -ed rule and must be memorised"},
+        {"word": "regular verb", "meaning": "a verb that forms its past tense by adding -ed — walk→walked, play→played"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "All past tense verbs end in -ed.",
+          "correct": "Only regular verbs end in -ed. Irregular verbs have unpredictable past forms: go→went, see→saw, eat→ate. English has hundreds of common irregular verbs."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u5_002",
+      "title": "Prepositions — Words That Show Position and Relationship",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A preposition shows the relationship between a noun/pronoun and another word in the sentence. Common prepositions of place: in, on, under, above, below, behind, between, beside, near, through. Common prepositions of time: at, on, in (at 6 o'clock, on Monday, in January). Prepositions are usually followed by a noun (the object of the preposition).",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "A treasure map uses prepositions: 'Walk under the bridge. Turn right at the banyan tree. Dig between the two large rocks. The treasure is hidden inside the hollow log.' Without prepositions, there is no map — no way to describe location. Navigation apps like Google Maps translate prepositions into visual directions. Architects, surgeons, and pilots use positional prepositions constantly in their work.",
+          "key_concept": "Prepositions describe the physical world — where things are and when things happen. They are the vocabulary of space and time"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Preposition scavenger hunt: your teacher places 5 objects in different positions in the room. Your task: write a sentence for each using a different preposition of place. Object 1: eraser under the desk. Object 2: book on the chair. Object 3: bag behind the door. Now give your sentences to a partner — can they find each object from your description alone?",
+          "key_concept": "If your preposition sentence lets someone find the object without seeing it, the preposition is correct and precise"
+        }
+      ],
+      "learning_objectives": [
+        "Identify prepositions in sentences and state what relationship they show",
+        "Use prepositions of place (in, on, under, behind, between, beside) correctly",
+        "Use prepositions of time (at, on, in) with the correct context"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which preposition correctly completes: 'The cat sat ___ the mat.'? A) behind B) on C) between D) inside",
+          "answer": "B) on",
+          "explanation": "'On the mat' means the cat is resting on the surface of the mat. This is the classic English example of a preposition of place."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Fill in the correct preposition: My birthday is ___ March. School starts ___ 8 AM. We have a holiday ___ Monday.",
+          "answer": "in March; at 8 AM; on Monday",
+          "explanation": "Time prepositions: IN for months/years/seasons. AT for specific clock times. ON for days and dates."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Describe where Mr. Nobody hid things using 5 different prepositions of place: The ball, the key, the book, the pen, and the cat.",
+          "answer": "Example: 'Mr. Nobody hid the ball UNDER the bed. He put the key INSIDE the drawer. He left the book BEHIND the door. He placed the pen BETWEEN two cushions. The cat sat BESIDE the window.' (Any logical, varied prepositions are correct.)",
+          "explanation": "Using 5 different prepositions demonstrates range. Using the same preposition 5 times shows limited vocabulary."
+        }
+      ],
+      "vocabulary": [
+        {"word": "preposition", "meaning": "a word that shows the relationship between a noun/pronoun and another word — in, on, under, beside, between"},
+        {"word": "preposition of place", "meaning": "a preposition that shows WHERE something is — in, on, under, above, behind, beside"},
+        {"word": "preposition of time", "meaning": "a preposition that shows WHEN something happens — at (6 AM), on (Monday), in (March)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Prepositions of time are random and must be guessed.",
+          "correct": "There is a clear rule: AT for precise times (at 3 PM, at noon), ON for days and dates (on Tuesday, on 26 January), IN for longer periods (in March, in 2024, in winter)."
+        }
+      ]
+    },
+    {
+      "id": "eng_class2_u5_003",
+      "title": "Responsibility — Understanding the Theme of a Poem",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A theme is the central message or lesson of a story or poem. It is different from the plot (what happens). The theme of 'Mr. Nobody' is that blaming others ('Mr. Nobody') instead of taking responsibility is dishonest and cowardly. Themes connect literature to life — they make stories meaningful beyond their words. Good readers ask: 'What is the author trying to tell me about life?'",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "India's Panchayati Raj system is built on the idea that communities are responsible for local decisions. The Mahabharata's theme includes personal responsibility and the consequences of choices. When India's COVID-19 vaccination programme succeeded, it was because millions of individuals accepted responsibility for protecting themselves and others. The theme of 'Mr. Nobody' — personal responsibility — is one of the most important lessons in human culture across all religions and philosophies.",
+          "key_concept": "Themes in literature reflect universal human values — 'Mr. Nobody' teaches the same lesson that all ethical traditions teach: own your mistakes"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Theme detective: after reading 'Mr. Nobody', answer these questions: (1) What does Mr. Nobody do in the poem? (2) Who is Mr. Nobody really? (3) Why do people blame Mr. Nobody? (4) What would happen if everyone took responsibility for their own actions? Your answers to question 4 reveal the theme.",
+          "key_concept": "Theme emerges from asking 'so what?' after reading — the literal events point to a deeper message about human behaviour"
+        }
+      ],
+      "learning_objectives": [
+        "Define 'theme' and distinguish it from 'plot'",
+        "Identify the theme of 'Mr. Nobody' and explain it in one sentence",
+        "Connect the poem's theme to a real-life situation"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "The theme of 'Mr. Nobody' is best described as: A) Ghosts break things in houses B) It is important to take responsibility for our actions C) Nobody can be blamed for accidents D) Children should not play indoors",
+          "answer": "B) It is important to take responsibility for our actions",
+          "explanation": "The plot is about things breaking and nobody admitting fault. The THEME — the deeper message — is about personal responsibility and the dishonesty of blaming others."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The ___ of a poem is WHAT happens. The ___ is WHY it matters or what message the author sends.",
+          "answer": "plot; theme",
+          "explanation": "Plot = the sequence of events. Theme = the underlying message or lesson about life that those events illustrate."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Give a real-life example where 'Mr. Nobody' behaviour happens. What would happen if the person responsible owned up instead of blaming 'nobody'?",
+          "answer": "Example: 'Someone at home breaks a glass but says nobody did it. If they admitted it, the glass could be cleaned up safely, and people would trust them more. Blaming nobody keeps the mess and builds distrust.' (Any realistic scenario showing consequence of taking vs avoiding responsibility is correct.)",
+          "explanation": "Connecting a poem's theme to real life is the final step in comprehension — from text to world."
+        }
+      ],
+      "vocabulary": [
+        {"word": "theme", "meaning": "the central message or lesson of a story or poem — what the author wants the reader to understand about life"},
+        {"word": "plot", "meaning": "the sequence of events in a story — what actually happens"},
+        {"word": "responsibility", "meaning": "the duty to take ownership of one's actions and their consequences"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The theme is the topic — so the theme of 'Mr. Nobody' is 'accidents'.",
+          "correct": "The TOPIC is accidents. The THEME is the message about those accidents: 'People should take responsibility rather than blame an invisible Mr. Nobody.' Theme is always a statement about life, not just a subject."
+        }
+      ]
+    }
+  ]
+}

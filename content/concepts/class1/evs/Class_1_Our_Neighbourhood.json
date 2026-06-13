@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 1,
+    "subject": "EVS",
+    "chapter": "Our Neighbourhood",
+    "chapter_number": 7,
+    "curriculum": "NCERT Aaspass 2024",
+    "grade_level": "Class 1",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class1_on_001",
+      "title": "People in Our Neighbourhood",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Our neighbourhood is the area around where we live. It includes people who live nearby and helpers who serve our community — like the shopkeeper, doctor, postman, teacher, police officer, and garbage collector. Each person in the neighbourhood plays an important role in making life safe and comfortable for everyone.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "In Tara's neighbourhood: the doctor at the clinic treats sick people, the shopkeeper sells groceries, the postman delivers letters, the police officer keeps the area safe, and the garbage collector keeps the street clean. All work together to make the neighbourhood function.",
+          "key_concept": "Every community helper has a specific role that helps the whole neighbourhood"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Draw a map of your neighbourhood. Mark 5 places: your home, a shop, a school, a hospital or clinic, and a park. Then write the name of one person who works at each place.",
+          "key_concept": "Drawing a neighbourhood map builds spatial and social awareness"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 5 community helpers and their jobs",
+        "Understand how different helpers serve the neighbourhood",
+        "Show appreciation for the work community helpers do"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Who treats sick people in the neighbourhood? A) Postman B) Doctor C) Shopkeeper D) Teacher",
+          "answer": "B) Doctor",
+          "explanation": "A doctor diagnoses illnesses and gives medicine to treat sick people."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The person who delivers letters and parcels to our homes is called a ___.",
+          "answer": "postman",
+          "explanation": "The postman is a community helper who delivers letters, parcels, and important documents."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name two things a police officer does to help the neighbourhood.",
+          "answer": "Any two: keeps peace and order, catches criminals, helps in emergencies, manages traffic, protects people",
+          "explanation": "Police officers protect communities by maintaining law and order and responding to emergencies."
+        }
+      ],
+      "vocabulary": [
+        {"word": "neighbourhood", "meaning": "the area close to where you live — nearby homes, shops, and places"},
+        {"word": "community", "meaning": "a group of people living in the same area and sharing resources"},
+        {"word": "helper", "meaning": "a person who does a job that helps others in the community"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Only doctors and teachers are important helpers.",
+          "correct": "Every community helper is equally important. A garbage collector keeping streets clean is just as vital as a doctor keeping people healthy."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_on_002",
+      "title": "Places in Our Neighbourhood",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Our neighbourhood has many important places. These include: schools (for learning), hospitals and clinics (for health), shops and markets (for buying food and things), parks (for playing), post offices (for sending letters), police stations (for safety), and places of worship (temples, mosques, churches, gurudwaras). Each place serves the needs of the community.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When Sahil's mother is sick, she goes to the clinic. When they need vegetables, they go to the market. When Sahil wants to play, he goes to the park. When his father needs to send a parcel, he goes to the post office. Different needs → different places.",
+          "key_concept": "Different community places serve different needs of the people"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Sort these places by their purpose: School, Hospital, Market, Park, Temple, Police Station. Then answer: Which place would you go if you were (a) sick? (b) needed vegetables? (c) wanted to play?",
+          "key_concept": "Matching needs to community places builds functional community knowledge"
+        }
+      ],
+      "learning_objectives": [
+        "Name at least 5 places in a neighbourhood and their purposes",
+        "Match a need to the correct community place",
+        "Understand that communities share public spaces and facilities"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Where would you go if you broke your leg? A) School B) Market C) Hospital D) Post office",
+          "answer": "C) Hospital",
+          "explanation": "A hospital has doctors and equipment to treat injuries and illnesses."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A ___ is a public place in the neighbourhood where children can play safely.",
+          "answer": "park",
+          "explanation": "Parks are open public spaces with swings and open ground for children and adults to exercise and relax."
+        },
+        {
+          "type": "problem_solving",
+          "question": "You need to buy vegetables, your friend needs to borrow books, and your grandmother wants to pray. Name the three places each person should go.",
+          "answer": "You → market/vegetable shop. Friend → library. Grandmother → temple/place of worship.",
+          "explanation": "Different community places serve different needs — markets, libraries, and places of worship all serve the neighbourhood."
+        }
+      ],
+      "vocabulary": [
+        {"word": "market", "meaning": "a place where people buy and sell goods like food, clothes, and household items"},
+        {"word": "hospital", "meaning": "a place where sick or injured people are treated by doctors and nurses"},
+        {"word": "library", "meaning": "a place where people can read and borrow books"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "We only need a school and a hospital in a neighbourhood.",
+          "correct": "A neighbourhood needs many types of places — for food, play, worship, safety, and communication — to serve all the needs of its people."
+        }
+      ]
+    },
+    {
+      "id": "evs_class1_on_003",
+      "title": "Being a Good Neighbour",
+      "difficulty": "easy",
+      "age_group": "6-7",
+      "explanation": "Being a good neighbour means being kind, helpful, and respectful to the people who live near us. Good neighbours greet each other, help in times of need, keep the shared areas clean, avoid making too much noise, and respect each other's space. A good neighbourhood is built by good neighbours.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When Anil's elderly neighbour Mrs Sharma is ill, Anil's mother sends food. When there is a water shortage, families share their stored water. During a festival, neighbours celebrate together. These acts of kindness make the neighbourhood a warm, safe community.",
+          "key_concept": "Small acts of kindness and respect create a caring neighbourhood"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Think of one kind thing you can do for a neighbour this week — like saying good morning, helping carry something, or not littering in shared spaces. Do it and write or draw what happened.",
+          "key_concept": "Acting on values builds character and community bonds"
+        }
+      ],
+      "learning_objectives": [
+        "List three qualities of a good neighbour",
+        "Understand that keeping shared spaces clean is everyone's responsibility",
+        "Show empathy by thinking about the impact of our actions on neighbours"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which behaviour makes someone a good neighbour? A) Playing loud music late at night B) Throwing rubbish in the common area C) Greeting neighbours and keeping shared spaces clean D) Ignoring everyone",
+          "answer": "C) Greeting neighbours and keeping shared spaces clean",
+          "explanation": "Greeting people is respectful and keeping common areas clean is a shared responsibility — both are good neighbour behaviours."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A good neighbour keeps the ___ areas like staircases and parks clean and tidy.",
+          "answer": "shared / common",
+          "explanation": "Shared spaces belong to everyone in the community — all residents are responsible for keeping them clean."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your neighbour is sick and lives alone. What are two things you could do to help?",
+          "answer": "Any two: bring food, check on them, buy medicines, inform a family member, keep noise low",
+          "explanation": "Good neighbours look out for each other, especially in difficult times like illness."
+        }
+      ],
+      "vocabulary": [
+        {"word": "neighbour", "meaning": "a person who lives next to or near you"},
+        {"word": "respect", "meaning": "treating someone with care and consideration"},
+        {"word": "community", "meaning": "a group of people living in the same area and sharing spaces and resources"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "What I do at home is my business and does not affect neighbours.",
+          "correct": "Actions like loud noise, littering in common areas, and blocking passages directly affect neighbours. In a community, our actions impact others."
+        }
+      ]
+    }
+  ]
+}

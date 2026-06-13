@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "Math",
+    "chapter": "Shapes and Space",
+    "chapter_number": 5,
+    "curriculum": "NCERT Joyful Mathematics Class 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "math_class2_shp_001",
+      "title": "2D Shapes — Properties of Triangles, Rectangles, Squares, and Circles",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "2D (flat) shapes: Triangle — 3 sides, 3 corners (vertices). Rectangle — 4 sides, 4 corners, opposite sides equal, all angles 90°. Square — 4 equal sides, 4 corners, all angles 90° (a special rectangle). Circle — no straight sides, no corners, perfectly round. Counting sides and corners is how we identify shapes — two shapes with the same count are likely the same family.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Indian architecture is full of 2D shapes: the Indian flag's Ashoka Chakra is a circle. A samosa cross-section is a triangle. A brick's face is a rectangle. A floor tile is often a square. The Stop sign (octagon — 8 sides) is carefully chosen because an 8-sided shape is immediately recognisable even at a distance, and different from all other signs (which are rectangles or circles).",
+          "key_concept": "Shape properties are not abstract — architects, engineers, and designers choose shapes because each property (sides, angles, symmetry) serves a purpose"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Shape hunt: walk around the classroom and find 2 examples each of triangle, rectangle, square, and circle. Record what each example is (e.g., door = rectangle). Discuss: why do doors use rectangles? Why are coins circles? Why are warning signs triangles?",
+          "key_concept": "Shapes are chosen deliberately — their properties make them fit for specific uses"
+        }
+      ],
+      "learning_objectives": [
+        "Name and describe properties (sides and corners) of triangles, rectangles, squares, and circles",
+        "Classify objects by their 2D shape",
+        "Explain why a square is a special type of rectangle"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which shape has 4 equal sides and 4 right angles? A) Rectangle B) Triangle C) Square D) Circle",
+          "answer": "C) Square",
+          "explanation": "A rectangle has 4 right angles but opposite sides equal (not all 4 equal). A square has all 4 sides equal AND 4 right angles. A square is a special rectangle."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A triangle has ___ sides and ___ corners. A circle has ___ corners.",
+          "answer": "3 sides, 3 corners; 0 corners",
+          "explanation": "Triangle = 3 sides + 3 corners. A circle has no corners (vertices) or straight sides — it is a curve."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Is a square a rectangle? Give 2 reasons for your answer.",
+          "answer": "YES. (1) A square has 4 sides and 4 right angles — the definition of a rectangle. (2) A square's opposite sides are equal (each pair = all 4 sides equal). A square meets ALL the requirements of a rectangle, plus the bonus that all 4 sides are equal.",
+          "explanation": "All squares are rectangles, but not all rectangles are squares. A rectangle is a square only when all 4 sides are equal."
+        }
+      ],
+      "vocabulary": [
+        {"word": "vertex (vertices)", "meaning": "a corner point of a shape — where two sides meet"},
+        {"word": "right angle", "meaning": "a 90-degree angle — the angle in the corner of a square or rectangle, like the corner of a book"},
+        {"word": "2D shape", "meaning": "a flat shape with only length and width — no depth or thickness"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A square is not a rectangle because it looks different.",
+          "correct": "A square IS a rectangle — it satisfies all rectangle properties (4 sides, 4 right angles, opposite sides equal). It just has the additional property of all 4 sides equal."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_shp_002",
+      "title": "3D Shapes — Cube, Cuboid, Cylinder, Cone, and Sphere",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "3D shapes have length, width, and height (depth). Cube: 6 square faces, 12 edges, 8 corners. Cuboid: 6 rectangular faces. Cylinder: 2 circular faces, 1 curved surface. Cone: 1 circular face, 1 curved surface, 1 pointed tip. Sphere: 1 curved surface, no flat face, no edges, no corners. The flat faces of 3D shapes are 2D shapes.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "An ice-cream cone is exactly a cone. A kulfi is a cone shape too. A cricket ball is a sphere. A tin of dal is a cylinder. A Rubik's cube is — exactly — a cube. A brick is a cuboid. 3D shapes are the shapes of every physical object you can touch. Understanding 3D shapes is literally understanding the physical world.",
+          "key_concept": "Every physical object is a 3D shape or a combination of them — geometry is not abstract, it is the mathematics of the real world"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Collect empty boxes and containers: shoe box (cuboid), tin (cylinder), ice-cream cone (cone), ball (sphere). Trace each flat face on paper — what 2D shape do you get? Count the faces, edges, and corners of each 3D shape and record in a table.",
+          "key_concept": "Tracing faces reveals the relationship between 3D shapes and their 2D cross-sections — a core spatial reasoning skill"
+        }
+      ],
+      "learning_objectives": [
+        "Name and describe 5 common 3D shapes with their faces, edges, and corners",
+        "Match everyday objects to their 3D shape names",
+        "Identify what 2D shapes form the faces of 3D shapes"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "A cricket ball is shaped like a: A) Cube B) Cylinder C) Sphere D) Cone",
+          "answer": "C) Sphere",
+          "explanation": "A sphere is a perfectly round 3D shape with no flat faces, no edges, and no corners. A cricket ball rolls in every direction because it is a sphere."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A cube has ___ faces, ___ edges, and ___ corners.",
+          "answer": "6 faces, 12 edges, 8 corners",
+          "explanation": "A cube: top + bottom + 4 sides = 6 faces. Each face shares edges with 4 others, giving 12 edges. 4 corners on top + 4 corners on bottom = 8 corners."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Name ONE shape that can roll and ONE shape that cannot roll. Explain why in terms of their 3D shape properties.",
+          "answer": "Rolls: sphere or cylinder. Cannot roll: cube or cuboid. A sphere rolls because its curved surface has no flat parts to stop it. A cube has flat faces so it slides/tips but does not roll smoothly.",
+          "explanation": "Rolling requires a curved surface all around (sphere) or along the length (cylinder). Flat faces cause the shape to tip and stop."
+        }
+      ],
+      "vocabulary": [
+        {"word": "face", "meaning": "a flat surface of a 3D shape — a cube has 6 square faces"},
+        {"word": "edge", "meaning": "the line where two faces of a 3D shape meet"},
+        {"word": "3D shape", "meaning": "a shape with three dimensions — length, width, and height (not flat)"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "A cylinder has no corners, so it has no vertices.",
+          "correct": "This is correct! A cylinder has 0 vertices (corners), 0 edges, 2 flat circular faces, and 1 curved surface. Not all 3D shapes have corners."
+        }
+      ]
+    },
+    {
+      "id": "math_class2_shp_003",
+      "title": "Symmetry and Patterns",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "A shape has symmetry if one half is the mirror image of the other. The line that divides a shape into two identical halves is called the line of symmetry. A square has 4 lines of symmetry. A rectangle has 2. A circle has infinite lines of symmetry. An equilateral triangle has 3. Symmetry is everywhere in nature — leaves, butterflies, flowers — and in all man-made design.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "The Indian national emblem (Ashoka's Lion Capital) is perfectly symmetrical — fold it down the middle and both sides match. The Taj Mahal is famously symmetrical — its left and right sides are mirror images. Symmetry signals beauty and balance — this is why nearly all logos, flags, and monuments use it. Our own faces are approximately symmetrical.",
+          "key_concept": "Symmetry is not just a geometric concept — it is the mathematical language of beauty and balance in design"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Fold and cut: take a square piece of paper, fold in half, cut a shape along the fold. Unfold — the cut shape is symmetrical. Now try folding a rectangle in both directions and in diagonal — does it always give symmetry? Which folds produce symmetry?",
+          "key_concept": "Folding is the physical test of symmetry — if you can fold a shape so both halves match, the fold line is a line of symmetry"
+        }
+      ],
+      "learning_objectives": [
+        "Identify the line of symmetry in simple shapes and drawings",
+        "Count the lines of symmetry in a square, rectangle, circle, and equilateral triangle",
+        "Complete a half-shape given one side to draw the symmetric half"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How many lines of symmetry does a square have? A) 1 B) 2 C) 4 D) 0",
+          "answer": "C) 4",
+          "explanation": "A square has: 2 lines through midpoints of opposite sides (horizontal and vertical) + 2 diagonals = 4 lines of symmetry total."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "A butterfly's wings are an example of ___ symmetry — the left wing is a ___ image of the right wing.",
+          "answer": "line symmetry; mirror image",
+          "explanation": "Butterflies have one line of symmetry running down the centre of their body. Each wing is the mirror image of the other."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Does the letter 'H' have a line of symmetry? If yes, how many? What about the letter 'F'?",
+          "answer": "H has 2 lines of symmetry: one horizontal, one vertical. F has 0 lines of symmetry — folding in any direction gives unequal halves.",
+          "explanation": "Applying symmetry to letters is how students extend the concept from shapes to language — and start noticing symmetry everywhere."
+        }
+      ],
+      "vocabulary": [
+        {"word": "symmetry", "meaning": "a property where one half of a shape is the mirror image of the other half"},
+        {"word": "line of symmetry", "meaning": "a line that divides a shape into two identical, mirror-image halves"},
+        {"word": "mirror image", "meaning": "an identical but reversed copy — like your reflection in a mirror"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Any line through the centre of a shape is a line of symmetry.",
+          "correct": "Only lines that divide the shape into two identical mirror halves are lines of symmetry. A rectangle's diagonal does NOT produce two mirror halves — the triangles formed are congruent but not mirror images in the symmetry sense."
+        }
+      ]
+    }
+  ]
+}

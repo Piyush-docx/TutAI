@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "name": "Qwen3.5-0.8B-LiteRT",
+      "modelId": "GabrieleConte/Qwen3.5-0.8B-LiteRT",
+      "modelFile": "qwen35_mm_q8_ekv2048.litertlm",
+      "commitHash": "766ec4afaaeeda64da162c458bac1efc0d27cf9e",
+      "description": "Qwen 3.5 0.8B offline tutor model, quantized to q8 with 2048-token KV cache. Runs fully offline on-device via LiteRT-LM.",
+      "sizeInBytes": 1159757824,
+      "minDeviceMemoryInGb": 4,
+      "runtimeType": "litert_lm",
+      "localModelFilePathOverride": "/sdcard/Android/data/com.google.aiedge.gallery/files/qwen35/qwen35_mm_q8_ekv2048.litertlm",
+      "llmSupportImage": false,
+      "capabilities": [],
+      "defaultConfig": {
+        "topK": 40,
+        "topP": 0.95,
+        "temperature": 1.0,
+        "maxTokens": 1024,
+        "accelerators": "cpu,gpu"
+      },
+      "taskTypes": [
+        "llm_chat"
+      ],
+      "bestForTaskTypes": [
+        "llm_chat"
+      ],
+      "capabilityToTaskTypes": {}
+    }
+  ]
+}

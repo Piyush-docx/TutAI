@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "class": 2,
+    "subject": "EVS",
+    "chapter": "Earth and Environment",
+    "chapter_number": 10,
+    "curriculum": "NCERT Aaspass 2 2024",
+    "grade_level": "Class 2",
+    "content_format_version": "1.0"
+  },
+  "concepts": [
+    {
+      "id": "evs_class2_ee_001",
+      "title": "Our Earth — Land, Water, and Air",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Earth has three main components — land (lithosphere), water (hydrosphere), and air (atmosphere). Land includes mountains, plains, deserts, and forests. Water covers 71% of Earth's surface in oceans, seas, rivers, and lakes. Air surrounds Earth in layers and contains oxygen (21%), nitrogen (78%), and other gases. All three — land, water, air — are essential for life. Damaging any one of them harms all living things.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "When a factory releases smoke into the air (air pollution), acid rain forms and falls on land and water (damaging trees and fish). When a river is polluted with factory chemicals (water pollution), people who drink that water get sick, and crops irrigated with it absorb toxins. The three systems — land, water, air — are interconnected. Polluting one pollutes all three.",
+          "key_concept": "Land, water, and air are not separate systems — pollution in one spreads to all others"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Observe your surroundings for signs of: (a) air pollution — smog, vehicle exhaust, burning. (b) water pollution — dirty rivers, plastic in drains. (c) land pollution — garbage dumps, plastic litter. Write what you see. Which type of pollution is most visible in your area? What is causing it?",
+          "key_concept": "Observing real pollution in your own environment makes environmental science personal and urgent"
+        }
+      ],
+      "learning_objectives": [
+        "Name and describe Earth's three main components (land, water, air)",
+        "Explain how pollution in one component affects the others",
+        "Describe the composition of air (approximate % of oxygen and nitrogen)"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What percentage of Earth's surface is covered by water? A) 29% B) 50% C) 71% D) 90%",
+          "answer": "C) 71%",
+          "explanation": "About 71% of Earth is covered by oceans, seas, rivers, and lakes. This is why Earth looks blue from space — the 'Blue Planet'."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "The air around Earth is called the ___. It contains about 78% nitrogen and 21% ___.",
+          "answer": "atmosphere; oxygen",
+          "explanation": "The atmosphere is Earth's protective layer of gases. Oxygen (21%) is what living things breathe. Nitrogen (78%) is essential for plants. The remaining 1% includes carbon dioxide, argon, and water vapour."
+        },
+        {
+          "type": "problem_solving",
+          "question": "A city plans to cut down a large forest to build a housing complex. What environmental problems could this cause? List 3.",
+          "answer": "Any 3: (1) Increased air pollution — fewer trees to absorb CO₂. (2) Soil erosion and flooding — roots no longer hold soil. (3) Loss of animal habitat. (4) Reduced rainfall — forests generate local rain cycles. (5) Groundwater depletion — trees slow water absorption into soil.",
+          "explanation": "Forests perform many ecological functions simultaneously. Cutting them creates cascading problems — this is why deforestation is a global environmental crisis."
+        }
+      ],
+      "vocabulary": [
+        {"word": "lithosphere", "meaning": "the solid outer layer of Earth — rocks, soil, mountains, and the ocean floor"},
+        {"word": "hydrosphere", "meaning": "all the water on Earth — oceans, rivers, lakes, ice caps, and groundwater"},
+        {"word": "atmosphere", "meaning": "the layers of gases surrounding Earth — it contains the air we breathe and protects us from harmful radiation"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "The sky IS the atmosphere.",
+          "correct": "The atmosphere extends about 10,000 km above Earth — far higher than the sky we see. The sky (blue colour) is just the lower atmosphere (troposphere) scattering sunlight. Most weather happens in the lowest 12 km."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ee_002",
+      "title": "Pollution — Types, Causes, and Effects",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Pollution means harmful substances entering our natural environment. Air pollution: vehicle exhaust, factory smoke, burning garbage — causes breathing problems and smog. Water pollution: plastic, factory chemicals, sewage in rivers — kills fish and makes water unsafe. Soil/land pollution: plastic waste, chemical fertilisers, garbage dumping — makes soil infertile. Noise pollution: loud vehicles, construction, loudspeakers — causes stress and hearing damage. All pollution ultimately harms human health.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Delhi's winter air quality often reaches 'severe' levels — AQI (Air Quality Index) above 400 (safe is below 50). Schools close, outdoor sports are cancelled, hospitals fill with breathing patients. A single Delhi winter day of severe smog is equivalent to smoking 20 cigarettes. The cause: millions of vehicles, crop stubble burning in Punjab, and industrial emissions. One city's pollution, multiple causes — and everyone pays the price.",
+          "key_concept": "Air pollution in Indian cities is a public health emergency — not an abstract environmental concern"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Experiment: Take two white cloth pieces. Leave one inside the house and one near a busy road for 24 hours. Compare the two. The outdoor cloth will have visible dark particles — that is particulate matter from air pollution settling on surfaces. Imagine breathing that every day.",
+          "key_concept": "A visible demonstration of air pollution makes the invisible tangible and alarming"
+        }
+      ],
+      "learning_objectives": [
+        "Define and give examples of air, water, soil, and noise pollution",
+        "Explain the health effects of each type of pollution",
+        "Connect daily activities (plastic use, vehicle emissions) to specific pollution types"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of these causes water pollution? A) Planting trees B) Throwing plastic bags in rivers C) Cycling to school D) Using solar panels",
+          "answer": "B) Throwing plastic bags in rivers",
+          "explanation": "Plastic in rivers does not decompose — it breaks into microplastics that fish eat and eventually enter human food chains. It also blocks waterways."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Loud, unwanted sound that disturbs people is called ___ pollution and can damage hearing over time.",
+          "answer": "noise",
+          "explanation": "Noise above 85 decibels (like loud construction or traffic) causes stress and can permanently damage hearing with repeated exposure."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your family uses plastic bags every time they shop. Explain the journey of one plastic bag from your home to becoming an ocean problem.",
+          "answer": "Plastic bag thrown in dustbin → sent to landfill where it blows into storm drains → drain carries it to a river → river carries it to the sea → ocean currents concentrate it in garbage patches → fish eat microplastics → you eat the fish → microplastics enter your body. One bag's journey from kitchen to your plate.",
+          "explanation": "Tracing the full journey of a single plastic bag reveals the interconnectedness of human behaviour and ocean health — and why switching to cloth bags matters."
+        }
+      ],
+      "vocabulary": [
+        {"word": "pollution", "meaning": "the introduction of harmful substances into the natural environment — air, water, or soil"},
+        {"word": "AQI (Air Quality Index)", "meaning": "a number that measures how clean or polluted the air is — 0–50 is good, above 300 is hazardous"},
+        {"word": "microplastics", "meaning": "tiny plastic particles smaller than 5mm that result from the breakdown of larger plastic items — found in oceans, fish, and human blood"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Pollution only affects animals and plants — not humans directly.",
+          "correct": "Pollution directly harms humans: air pollution causes lung disease, water pollution causes cholera and typhoid, soil pollution contaminates food, noise pollution causes hearing loss. Humans are not separate from the environment."
+        }
+      ]
+    },
+    {
+      "id": "evs_class2_ee_003",
+      "title": "Protecting Our Environment — What Can We Do?",
+      "difficulty": "easy",
+      "age_group": "7-8",
+      "explanation": "Everyone — including Class 2 students — can protect the environment. The 3 Rs: Reduce (use less), Reuse (use again), Recycle (turn waste into new products). Other actions: plant trees, use cloth bags instead of plastic, save water and electricity, walk or cycle for short distances, avoid burning garbage, compost kitchen waste, and speak up when you see someone polluting. Small individual actions, multiplied by millions of people, create real change.",
+      "examples": [
+        {
+          "type": "real_world",
+          "text": "Greta Thunberg started striking for climate action at age 15. Jadav Payeng planted trees alone for 37 years and created a forest larger than Central Park in Assam — single-handedly bringing back deer, elephants, and tigers. Licypriya Kangujam, from Manipur, became India's youngest climate activist at age 8. Age is not a barrier — action is what matters.",
+          "key_concept": "Children and individuals have caused real environmental change — you do not need to be an adult or a scientist to act"
+        },
+        {
+          "type": "activity_sequence",
+          "text": "Start a class 'Green Pledge Board'. Each student writes one specific action they will take for 30 days (not vague like 'save the planet' — specific like 'I will use a cloth bag every time I go to the market'). After 30 days, report back: Did you do it? What was hard? What changed?",
+          "key_concept": "Specific, measurable pledges are more likely to become habits than vague environmental promises"
+        }
+      ],
+      "learning_objectives": [
+        "Explain the 3 Rs (Reduce, Reuse, Recycle) with specific examples",
+        "List at least 6 actions a child can personally take to protect the environment",
+        "Understand that individual action, while not enough alone, is a necessary part of solving environmental problems"
+      ],
+      "practice_exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which of the 3 Rs is most important — the one that prevents waste from being created at all? A) Recycle B) Reuse C) Reduce D) All are equal",
+          "answer": "C) Reduce",
+          "explanation": "Reduce is the most impactful R — not creating waste in the first place is better than reusing or recycling. Recycling still uses energy and resources — it is better than landfill but worse than not producing waste."
+        },
+        {
+          "type": "fill_in_blank",
+          "question": "Turning kitchen vegetable peels and food scraps into natural fertiliser for plants is called ___.",
+          "answer": "composting",
+          "explanation": "Composting converts organic kitchen waste into rich plant food — reducing landfill waste and providing free fertiliser. About 50% of household waste can be composted."
+        },
+        {
+          "type": "problem_solving",
+          "question": "Your school canteen uses plastic cups and plates every day. Suggest 3 eco-friendly alternatives and explain why each is better.",
+          "answer": "Any 3: (1) Steel cups and plates — reusable indefinitely, no waste. (2) Paper plates from recycled material — biodegradable. (3) Leaf plates (dona) — completely natural, compostable. (4) Students bring their own tiffin — zero waste. Each alternative eliminates daily plastic waste that takes 400 years to decompose.",
+          "explanation": "Systemic changes (changing what the canteen uses) have much more impact than individual choices — this is why advocating for change at the school or community level matters."
+        }
+      ],
+      "vocabulary": [
+        {"word": "reduce", "meaning": "to use less of something — the most effective way to prevent waste"},
+        {"word": "reuse", "meaning": "to use something again instead of throwing it away after one use"},
+        {"word": "compost", "meaning": "a mixture of decayed organic material (like food scraps and leaves) used to enrich soil"}
+      ],
+      "misconceptions": [
+        {
+          "wrong": "Recycling solves the plastic problem completely.",
+          "correct": "Only about 9% of all plastic ever produced has been recycled. Recycling is better than landfill but is not a complete solution. Reducing plastic use in the first place is far more effective."
+        }
+      ]
+    }
+  ]
+}
